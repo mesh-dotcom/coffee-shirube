@@ -9,7 +9,7 @@ const LONG_TERMS = '（ここまで前文）'.repeat(40);
 
 const SHOP_A = [
   { title: 'Ethiopia Gesha Village Natural', handle: 'eth-gesha', product_type: 'Coffee', tags: ['浅煎り'],
-    body_html: '<p>生産国: エチオピア<br>地域: ベンチ・マジ<br>農園: ゲシャ・ビレッジ農園<br>品種: Gesha / 精製: Natural / 標高: 1,900-2,100m</p><p>フレーバー：ジャスミン、ピーチ</p>',
+    body_html: '<p>生産国: エチオピア<br>地域: ベンチ・マジ<br>農園: ゲシャ・ビレッジ農園<br>品種: Gesha、エチオピア原種 / 精製: Natural / 標高: 1,900-2,100m</p><p>フレーバー：ジャスミン、ピーチ</p>',
     variants: [
       { option1: '豆のまま', option2: '100g', price: '3000', available: true },
       { option1: '粉に挽く', option2: '100g', price: '3000', available: true },
@@ -36,7 +36,7 @@ const PAGE_SPEC = `<title>MONTE VERDE</title><header><a href="/">TOP</a></header
 <h2>よく一緒に買われている商品</h2></main><footer><table><tr><th>エリア</th><td>送料</td></tr></table></footer>`;
 
 const ANSWERS = {
-  'Ethiopia Gesha Village Natural': { country: 'エチオピア\n', region: 'ベンチ・マジ', maker: 'ゲシャ・ビレッジ農園\n', maker_kind: '農園\n', varieties: ['ゲシャ'], process_groups: ['ナチュラル\n'], altitude: '1,900–2,100m', roast: '浅煎り\n', notes: ['ジャスミン\n', 'ピーチ'] },
+  'Ethiopia Gesha Village Natural': { country: 'エチオピア\n', region: 'ベンチ・マジ', maker: 'ゲシャ・ビレッジ農園\n', maker_kind: '農園\n', varieties: ['ゲシャ種', 'エチオピア原種'], process_groups: ['ナチュラル\n'], altitude: '1,900–2,100m', roast: '浅煎り\n', notes: ['ジャスミン\n', 'ピーチ'] },
   'Colombia El Paraíso Geisha Thermal': { country: 'コロンビア', region: 'カウカ', maker: 'エル・パライソ', maker_kind: '農園', varieties: ['Geisha'], process_groups: ['アナエロビック'], process_note: 'ダブルアナエロビック' },
   'Mystery Lot': { country: 'ペルー', notes: ['キャラメル'] },
   'Long Notes Lot': { country: 'ルワンダ', notes: ['ジャスミン', '完熟した赤いりんごのようなジューシーな果実感が広がる', 'カシス。'], process_note: '収穫したチェリーを72時間タンクで発酵させてからアフリカンベッドで乾燥' },

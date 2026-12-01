@@ -80,6 +80,9 @@ for (const [name, html] of [
   ['お試しシングルオリジンセレクション', '<p>生産国：エチオピア</p>'],
   ['FUGLEN COFFEE CLUB - INTERNATIONAL SHIPPING', '<p>Kenya</p>'],
 ]) assert.equal(R(name, html).is_coffee_beans, false, `豆1種類ではない: ${name}`);
+// コールドブリューのパック（何個入り）も豆ではない。「コールドブリュー用」の豆は外さない
+for (const name of ['コールドブリューパック 8個入り', 'COLD BREW PACK - ETHIOPIA']) assert.equal(R(name, '<p>生産国：エチオピア</p>').is_coffee_beans, false, `豆ではない: ${name}`);
+for (const name of ['エチオピア コールドブリュー用', 'Cold Brew Ethiopia Guji', 'エチオピア 個性派ロット 200g']) assert.equal(R(name, '<p>生産国：エチオピア</p>').is_coffee_beans, true, `豆: ${name}`);
 assert.equal(R('ベラ・ドノヴァン', '<p>原産地域：エチオピア</p>', { tags: 'eGift対応, label2:_ブレンド' }).single_origin, false, '商品名に書かなくても、タグがブレンドならブレンド');
 assert.equal(R('エチオピア・ハンベラ', '<p>原産地域：エチオピア</p>', { tags: 'label2:_シングルオリジン, ブレンドにも' }).single_origin, true, 'シングルオリジンのタグがあれば、そちらを信じる');
 assert.equal(R('ケニア サゲイニ', '<p>生産国：ケニア</p>', { tags: 'オレンジ, グレープ' }).is_coffee_beans, true, '風味のタグは豆のまま');
@@ -92,11 +95,23 @@ for (const [title, type] of [['ストーンマグ（グレー）', ''], ['トラ
 for (const title of ['コロンビア マグダレナ ウォッシュト', 'カップ・オブ・エクセレンス ホンジュラス 1位', 'Cup of Excellence #3 Brazil', 'カップオブエクセレンス グアテマラ', 'エチオピア グジ']) {
   assert.equal(looksLikeGoods(title, 'Coffee Beans'), false, `豆: ${title}`);
 }
+// 本（単行本、著者名のあとの「著」）もグッズとして外す。「著名」のような言葉の入った豆の商品名は外さない
+for (const title of ['『珈琲のきほん』見本 花子 著 (単行本)', 'コーヒーの手帖　見本太郎 著']) assert.equal(looksLikeGoods(title, 'Coffee'), true, `本: ${title}`);
+assert.equal(looksLikeGoods('エチオピア 著名な精製所のロット', 'Coffee Beans'), false, '「著名」は本の「著」ではない');
 assert.equal(R('ケニア SL28種', '').is_coffee_beans, true, '品種名の「28種」は飲み比べではない');
 assert.equal(R('スタイルのある一杯', '<p>おいしい豆</p>').country, null, '「スタイル」をタイと読まない');
 assert.equal(R('インドネシア マンデリン', '<p>スマトラ式</p>').country, 'インドネシア', '「インドネシア」をインドと読まない');
 x = extractByRules({ name: 'グァテマラ エル・インヘルト | B店', text: htmlToText('<p>¥1,800 / 200g</p><p>SOLD OUT</p>'), variants: null });
 assert.deepEqual([x.country, x.product_name, x.price_yen, x.grams, x.sold_out], ['グアテマラ', 'グァテマラ エル・インヘルト', 1800, 200, true], 'Shopify 以外のページ');
+// 品種の区切り方：辞書にある名前を「・」で区切って書いたもの（ティモール・ハイブリッド）は、1つの品種として辞書の表記で読む。
+// つないでも辞書に無い並び（ブルボン・カトゥーラ）は、これまでどおり品種ごとに分ける
+const V = (value) => R('コロンビア サンプル', `<p>品種：${value}</p>`).varieties;
+assert.deepEqual(V('ティピカ、ティモール・ハイブリッド'), ['ティピカ', 'ティモールハイブリッド'], '「ティモール」と「ハイブリッド」に分けない');
+assert.deepEqual(V('ティピカ・ティモール・ハイブリッド'), ['ティピカ', 'ティモールハイブリッド'], '「・」で並べた中でも、辞書にある名前はつなぐ');
+assert.deepEqual(V('Typica, Timor Hybrid'), ['ティピカ', 'ティモールハイブリッド'], '英語で書いてあっても同じ表記');
+assert.deepEqual(V('ピンク・ブルボン'), ['ピンクブルボン'], '「ピンク」を品種にしない');
+assert.deepEqual(V('ブルボン・カトゥーラ・アララ'), ['ブルボン', 'カトゥーラ', 'アララ'], '辞書に無い品種も、並びは分ける');
+assert.deepEqual(V('エチオピア原種'), ['エチオピア原種']);
 
 // 実際のお店の書き方に合わせた読み取り（中身は作りもの。書き方だけをまねている）
 // 1) 説明は文章だけで、仕様欄は商品ページにだけあるお店
