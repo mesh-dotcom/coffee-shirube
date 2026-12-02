@@ -139,7 +139,7 @@
     "used": "2026-11-28"
   },
   "lightup:simbi-rwanda-2026": {
-    "sig": "ef57888cb6846b0ed40da8f6",
+    "sig": "8ff3116adc7e9b3e7b5dca7d",
     "spec": "dfcaa8a90569239accc47d30",
     "data": {
       "is_coffee_beans": true,
@@ -168,8 +168,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-22",
-    "used": "2026-11-22"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "lightup:sakura-brazil": {
     "sig": "56b8dbcc0a2bc25f32471259",
@@ -959,7 +959,7 @@
     "used": "2026-11-28"
   },
   "onibus:rwanda-rulindo-juru-ws": {
-    "sig": "c87cd09d45f4f6256cbc6720",
+    "sig": "29965aeea1025e7c542e9507",
     "spec": "82c750a2b48e5bc7eb36653e",
     "data": {
       "is_coffee_beans": true,
@@ -990,8 +990,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "onibus:el-salvador-familia-diaz-la-mina": {
     "sig": "78921d64f5bb2dde5cfd7929",
@@ -1029,7 +1029,7 @@
     "used": "2026-11-28"
   },
   "onibus:honduras-nelsonmoreno-catuai": {
-    "sig": "88b86df91e668b701e5bb986",
+    "sig": "1207c6de4b2ee859983dca1e",
     "spec": "437faf1cce433a3b971ec2ab",
     "data": {
       "is_coffee_beans": true,
@@ -1059,11 +1059,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "onibus:ethiopia-chewa-muradi-honey": {
-    "sig": "3af42445790bd75a418387c5",
+    "sig": "3499450c4e1e4288d5c30c26",
     "spec": "68cffd470487105284125526",
     "data": {
       "is_coffee_beans": true,
@@ -1094,11 +1094,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "onibus:el-salvador-fito-montiel-2026": {
-    "sig": "8f8aa78fd27d4a218b2555c6",
+    "sig": "9cf60576654463230d21e77b",
     "spec": "265b90a7647d3d1b6cd6dd1f",
     "data": {
       "is_coffee_beans": true,
@@ -1129,8 +1129,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "onibus:peru-buena-vista-geisha": {
     "sig": "14856e8704e3d15eca2a1e6d",
@@ -1862,7 +1862,7 @@
     "used": "2026-11-28"
   },
   "lightup:luckybag2027": {
-    "sig": "5636ae18c47f8f2640c5d337",
+    "sig": "a58f97e142ba76e59df59aea",
     "spec": "436947104874b1d3b30a0fdb",
     "data": {
       "is_coffee_beans": false,
@@ -1888,8 +1888,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "glitch:colombia-el-paraiso-lychee": {
     "sig": "21fd5783a9b6cb0b2aaa4e61",
@@ -2581,7 +2581,7 @@
     "used": "2026-11-28"
   },
   "woodberry:vegan-stollen": {
-    "sig": "8c88cfe47b61709c7930d6b3",
+    "sig": "6dbe58b33e8a1b787620d5eb",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -2610,8 +2610,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "woodberry:el-colorido_fh": {
     "sig": "d0a0c79f03a41d90de6d46e5",
@@ -8648,5 +8648,31 @@
     },
     "page": "2026-12-01",
     "used": "2026-12-01"
+  },
+  "lightup:testroast": {
+    "sig": "892edcac6e47de3214f003f4",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   }
 }
