@@ -2581,7 +2581,7 @@
     "used": "2026-11-28"
   },
   "woodberry:vegan-stollen": {
-    "sig": "6dbe58b33e8a1b787620d5eb",
+    "sig": "763ce8add9317e3a306c6c25",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -2610,8 +2610,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-02",
-    "used": "2026-12-02"
+    "page": "2026-12-04",
+    "used": "2026-12-04"
   },
   "woodberry:el-colorido_fh": {
     "sig": "d0a0c79f03a41d90de6d46e5",
