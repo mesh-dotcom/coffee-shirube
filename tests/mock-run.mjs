@@ -49,7 +49,7 @@ assert.equal(out.contact, 'https://github.com/me/coffee-shirube/issues', 'お問
 const eth = beans['a:eth-gesha'];
 assert.deepEqual([eth.price, eth.grams, eth.from], [3000, 100, true], '豆のまま・最小容量の価格');
 assert.equal(eth.maker, 'ゲシャ・ビレッジ', '「農園」を外す');
-assert.deepEqual(eth.varieties, ['ゲイシャ'], 'Gesha→ゲイシャ');
+assert.deepEqual(eth.varieties, ['ゲイシャ', 'エチオピア原種'], 'Gesha→ゲイシャ。「エチオピア原種」の「種」は名前の一部なので外さない');
 assert.deepEqual([eth.country, eth.region, eth.makerKind, eth.roast, eth.processGroups, eth.altitude, eth.notes], ['エチオピア', 'ベンチ・マジ', '農園', '浅煎り', ['ナチュラル'], '1,900–2,100m', ['ジャスミン', 'ピーチ']], 'ルールで見出しから読み取る');
 assert.equal(eth.ad, 'affiliate', 'アフィリエイトのお店の豆には印が付く');
 assert.equal(eth.checkedAt, todayJST, '確かめた日が入る');
@@ -290,6 +290,7 @@ const c3 = Object.fromEntries(readJ(path.join(dir3, 'beans.json')).beans.map((x)
 assert.match(read(logC), /^api record_bean claude-haiku-5-5$/m, 'claude では Haiku 5.5 で読む');
 const e3 = c3['a:eth-gesha'];
 assert.deepEqual([e3.country, e3.makerKind, e3.roast, e3.processGroups, e3.notes], ['エチオピア', '農園', '浅煎り', ['ナチュラル'], ['ジャスミン', 'ピーチ']], 'Claude の値の末尾の改行を落とす');
+assert.deepEqual(e3.varieties, ['ゲイシャ', 'エチオピア原種'], '品種の「ゲシャ種」の「種」は外してゲイシャに、「エチオピア原種」の「種」は残す');
 assert.deepEqual(c3['a:long-notes'].notes, ['ジャスミン'], '長い文や句点のある風味は載せない');
 assert.ok(!c3['a:glass']);
 const logT3 = path.join(dir3, 'reqT.log');

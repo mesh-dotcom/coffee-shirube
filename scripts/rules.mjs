@@ -1,7 +1,7 @@
 // API を使わずに、商品ページの文章から事実の項目を読み取る（決まった見出しと言葉の辞書で探す）
 // 読み取れなかった項目は空のまま。推測では埋めない。
 // 実際のお店の書き方（英語の見出し、「English（カタカナ）」の併記、表、商品ページだけにある仕様欄）に合わせてある。
-export const RULES_VERSION = 'r3'; // 読み取りのルールを変えたら上げる（キャッシュが作り直される）
+export const RULES_VERSION = 'r5'; // 読み取りのルールを変えたら上げる（キャッシュが作り直される）
 
 const nfkc = (s) => String(s ?? '').normalize('NFKC');
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -143,6 +143,11 @@ function sweep(dict, text) {
 }
 // 文の中から辞書の言葉を、出てきた順に返す
 const scan = (dict, text) => sweep(dict, nfkc(text).toLowerCase()).names;
+
+// 「ティモール・ハイブリッド」のように、辞書にある1つの品種の名前を「・」で区切って書いたものは、つないで読む。
+// つないでも辞書に無い「ティピカ・ブルボン」のような並びは、そのまま品種ごとに分ける
+const VARIETY_KATA = new Set(VARIETIES.flatMap(([name, aliases]) => [name, ...aliases]).filter((a) => new RegExp(`^[${KATA}]+$`).test(a)));
+const joinVarietyNames = (value) => value.replace(new RegExp(`([${KATA}]+)・(?=([${KATA}]+))`, 'g'), (m, a, b) => (VARIETY_KATA.has(a + b) ? a : m));
 
 // 風味ではない使われ方（コーヒーチェリー、ハニープロセス、品種名のオレンジブルボンなど）を除いてから風味の言葉を拾う
 const NOT_FLAVOR = /コーヒーチェリー|coffee cherr(y|ies)|チェリー[をのが](収穫|選別|乾燥|摘|果肉|状態)|(ブラック|レッド|イエロー|ホワイト|ゴールデン)ハニー|ハニー(プロセス|製法|精製)|(black|red|yellow|white|golden) honey|honey process(ed)?|ワイン酵母|wine yeast/gi;
@@ -407,7 +412,7 @@ function makerOfTitle(title) {
 }
 
 /* ---------- 豆かどうか ---------- */
-const NOT_BEANS = /(ドリップバッグ|ドリップパック|コーヒーバッグ|コーヒーパック|ティーバッグ|ティーパック|ディップ|dip ?style|dip ?bags?|\d+\s*bags?\b|[×x]\s*\d+\s*パック|カフェオレベース|リキッド|ボトル|缶コーヒー|インスタント|カプセル|capsule|カクテル|cocktail|drip ?bags?|coffee ?bags?|tea ?bags?|セット|\bset\b|飲み比べ|アソート|assort|詰め合わせ|セレクション|サンプラー|sampler|\btrio\b|トリオ|ギフト|\bgift\b|定期便|定期購入|サブスク|subscription|coffee ?club|コーヒークラブ|生豆|green (coffee|beans?)|福袋|みくじ|bundle|チケット|ticket|ワークショップ|workshop|セミナー|seminar|レッスン|(?<![a-z0-9])[2-9]\s*種)/i;
+const NOT_BEANS = /(ドリップバッグ|ドリップパック|コーヒーバッグ|コーヒーパック|ティーバッグ|ティーパック|ブリュー\s?(パック|バッグ)|ディップ|dip ?style|dip ?bags?|\d+\s*bags?\b|[×x]\s*\d+\s*パック|\d+\s*個入|カフェオレベース|リキッド|ボトル|缶コーヒー|インスタント|カプセル|capsule|カクテル|cocktail|drip ?bags?|coffee ?bags?|tea ?bags?|brew ?(packs?|bags?)|セット|\bset\b|飲み比べ|アソート|assort|詰め合わせ|セレクション|サンプラー|sampler|\btrio\b|トリオ|ギフト|\bgift\b|定期便|定期購入|サブスク|subscription|coffee ?club|コーヒークラブ|生豆|green (coffee|beans?)|福袋|みくじ|bundle|チケット|ticket|ワークショップ|workshop|セミナー|seminar|レッスン|(?<![a-z0-9])[2-9]\s*種)/i;
 const COFFEE_CUE = /(コーヒー|珈琲|coffee|豆|bean|焙煎|roast|エスプレッソ|espresso|シングルオリジン|single origin)/i;
 const BLEND = /(ブレンド|blend)/i;
 const SINGLE = /(シングルオリジン|single ?origin)/i;
@@ -449,8 +454,9 @@ export function extractByRules(item) {
 
   let varieties = [];
   if (fields.variety) {
-    const known = scan(DICT.variety, fields.variety);
-    const rest = fields.variety.split(/[、,/・&+()]|\s+and\s+/i).map((t) => t.trim().replace(/(?<=[ァ-ヶーA-Za-z0-9])種$/, '')).filter((t) => t && [...t].length <= 20 && !scan(DICT.variety, t).length);
+    const value = joinVarietyNames(fields.variety);
+    const known = scan(DICT.variety, value);
+    const rest = value.split(/[、,/・&+()]|\s+and\s+/i).map((t) => t.trim().replace(/(?<=[ァ-ヶーA-Za-z0-9])種$/, '')).filter((t) => t && [...t].length <= 20 && !scan(DICT.variety, t).length);
     varieties = [...known, ...rest];
   }
   if (!varieties.length) varieties = scan(DICT.variety, `${title}\n${text}`);

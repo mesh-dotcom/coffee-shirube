@@ -225,6 +225,9 @@ const SYNONYMS = {
   'グァテマラ': 'グアテマラ', 'ホンデュラス': 'ホンジュラス', 'エルサルバトール': 'エルサルバドル',
 };
 const key = (s) => String(s).normalize('NFKC').toLowerCase().replace(/[\s・･\-‐–—_.()（）]/g, '').replace(/種$/, '');
+// 品種の末尾の「種」は、カタカナ・英数字のあとだけ外す（ゲイシャ種 → ゲイシャ、SL28種 → SL28）。
+// 「エチオピア原種」「在来種」の「種」は名前の一部なので残す（scripts/rules.mjs の読み取りと同じ決まり）
+const VARIETY_SUFFIX = /(?<=[ァ-ヶーA-Za-z0-9])種$/;
 function tidy(s, { stripSuffix } = {}) {
   if (s == null) return null;
   let t = String(s).normalize('NFKC').trim();
@@ -291,7 +294,7 @@ function toBean(shop, item, x, price) {
     makerKind: x.maker ? x.maker_kind : null,
     producer: clip(tidy(x.producer), LIMITS.producer),
     station: clip(tidy(x.station), LIMITS.station),
-    varieties: (x.varieties || []).map((v) => clip(tidy(v, { stripSuffix: /種$/ }), 30)).filter(Boolean),
+    varieties: (x.varieties || []).map((v) => clip(tidy(v, { stripSuffix: VARIETY_SUFFIX }), 30)).filter(Boolean),
     processGroups: (x.process_groups || []).filter((p) => PROCESS.includes(p)),
     processNote: clip(tidy(x.process_note), LIMITS.processNote),
     altitude: clip(tidy(x.altitude), LIMITS.altitude),
