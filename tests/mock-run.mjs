@@ -372,5 +372,8 @@ if (hasGit) {
   assert.ok(!r.ok && /更新されていません/.test(r.out), '収集が止まっていたら知らせる');
 }
 
+/* ---------- 豆の販売情報DB ---------- */
+console.log(execFileSync('node', ['tests/db-run.mjs'], { env: baseEnv, encoding: 'utf8' }));
+
 for (const p of dirs) if (existsSync(p)) rmSync(p, { recursive: true, force: true });
 console.log('すべてのチェックに通りました');

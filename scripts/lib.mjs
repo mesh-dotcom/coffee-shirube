@@ -295,6 +295,9 @@ export async function listShopify(shop) {
         title: [v.option1, v.option2, v.option3].filter((x) => x && x !== 'Default Title').join(' / ') || v.title || '',
         price: Math.round(parseFloat(v.price)),
         available: v.available !== false,
+        // ここから下は豆の販売情報DBだけが使う（同じ一覧に入っている項目で、取得は増えない）
+        id: v.id ?? null,
+        compareAt: Number.isFinite(parseFloat(v.compare_at_price)) ? Math.round(parseFloat(v.compare_at_price)) : null, // セール前の価格
       }));
       out.push({
         key: `${shop.id}:${p.handle}`,
@@ -304,6 +307,8 @@ export async function listShopify(shop) {
         tags: Array.isArray(p.tags) ? p.tags.join(', ') : String(p.tags || ''),
         text: htmlToText(p.body_html).slice(0, 6000), // 読み取りに使うだけで、保存はしない
         variants,
+        productId: p.id ?? null, // 豆の販売情報DB用
+        publishedAt: p.published_at || null, // 豆の販売情報DB用（お店が商品を公開した日時。新入荷の目安）
       });
     }
     if (products.length < 250) break;
@@ -321,9 +326,11 @@ export function gramsOf(title) {
   return /^kg$/i.test(m[2]) ? Math.round(n * 1000) : Math.round(n);
 }
 
+// 挽いた粉の選択肢か（「粉に挽く」「中挽き」「ドリップ用」など）
+export const isGround = (t) => /(粉|挽|ground|ドリップ用|エスプレッソ用|ペーパー用|フレンチプレス用)/i.test(t);
+
 // 「豆のまま」かつ在庫ありのうち、一番小さい容量の価格を代表にする
 export function pickPrice(variants) {
-  const isGround = (t) => /(粉|挽|ground|ドリップ用|エスプレッソ用|ペーパー用|フレンチプレス用)/i.test(t);
   let vs = variants.filter((v) => v.available && v.price > 0);
   const whole = vs.filter((v) => !isGround(v.title));
   if (whole.length) vs = whole;

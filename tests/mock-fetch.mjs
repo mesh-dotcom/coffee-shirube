@@ -8,12 +8,12 @@ const redirected = (res, url) => { Object.defineProperty(res, 'url', { value: ur
 const LONG_TERMS = '（ここまで前文）'.repeat(40);
 
 const SHOP_A = [
-  { title: 'Ethiopia Gesha Village Natural', handle: 'eth-gesha', product_type: 'Coffee', tags: ['浅煎り'],
+  { title: 'Ethiopia Gesha Village Natural', handle: 'eth-gesha', product_type: 'Coffee', tags: ['浅煎り'], id: 101, published_at: '2026-01-10T10:00:00+09:00',
     body_html: '<p>生産国: エチオピア<br>地域: ベンチ・マジ<br>農園: ゲシャ・ビレッジ農園<br>品種: Gesha / 精製: Natural / 標高: 1,900-2,100m</p><p>フレーバー：ジャスミン、ピーチ</p>',
     variants: [
-      { option1: '豆のまま', option2: '100g', price: '3000', available: true },
-      { option1: '粉に挽く', option2: '100g', price: '3000', available: true },
-      { option1: '豆のまま', option2: '200g', price: '5600', available: true },
+      { id: 1001, option1: '豆のまま', option2: '100g', price: '3000', compare_at_price: '3500', available: true },
+      { id: 1002, option1: '粉に挽く', option2: '100g', price: '3000', compare_at_price: null, available: true },
+      { id: 1003, option1: '豆のまま', option2: '200g', price: '5600', available: true },
     ] },
   { title: 'Kenya Sold Out AA', handle: 'kenya-so', product_type: 'Coffee', body_html: '', variants: [{ option1: '150g', price: '2000', available: false }] },
   { title: 'ロゴ入りドリッパー', handle: 'dripper', product_type: 'Goods', body_html: '', variants: [{ price: '3000', available: true }] },

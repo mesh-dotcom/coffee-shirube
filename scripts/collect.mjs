@@ -32,6 +32,7 @@ import {
   readJSON, writeJSON, sha, today, daysBetween, isAllowed, isHardStop, isTemporary, termsGate, stepSummary, warn,
 } from './lib.mjs';
 import { extractByRules, isWeak, pickLinksByRules, specBlock, RULES_VERSION } from './rules.mjs';
+import { createObserver } from './db/observe.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = process.env.DATA_DIR || path.join(ROOT, 'data');
@@ -393,6 +394,13 @@ async function main() {
   log(`読み取りの方法: ${EXTRACTOR_LABEL}`);
   if (WANT !== EXTRACTOR) log(`  （EXTRACTOR=${WANT} には ANTHROPIC_API_KEY が必要なので、ルールで読み取ります）`);
   const fresh0 = (b) => b.checkedAt && daysBetween(b.checkedAt, day) <= STALE_DAYS;
+  // 豆の販売情報DB（docs/database.md）：DB_OBSERVE が指定されたときだけ、この回に取得した一覧と読み取り済みのキャッシュから
+  // 「観測」を書き出す。お店へのアクセスは増やさず、サイトに出す data/beans.json も変わらない
+  const obs = process.env.DB_OBSERVE && !dry ? createObserver({
+    conf, day, only, extractor: EXTRACTOR_VERSION, rulesVersion: RULES_VERSION, sigOf, cache,
+    toAttrs: (shop, item, x) => toBean(shop, item, x, null),
+    offline: (item) => sanitize(extractByRules(item)),
+  }) : null;
 
   const counts = { fresh: 0, rechecked: 0, waiting: 0 };
   const beans = [];
@@ -435,6 +443,7 @@ async function main() {
             const again = { ...old, checkedAt: day };
             if (p) Object.assign(again, { price: p.price, grams: p.grams ?? undefined, from: p.from || undefined });
             mine.push(again);
+            obs?.published(item.key, old);
           }
           continue;
         } else {
@@ -477,6 +486,7 @@ async function main() {
           }
         }
         touch(cache[item.key], day);
+        obs?.saw(item.key, x);
         if (x.blocked) continue;
         if (!x.is_coffee_beans || (!x.single_origin && !INCLUDE_BLENDS) || x.sold_out) continue;
         const price = item.variants ? pickPrice(item.variants) : (x.price_yen ? { price: x.price_yen, grams: x.grams || null, from: false } : null);
@@ -484,7 +494,9 @@ async function main() {
         bean.firstSeen = old?.firstSeen || day; // 初めて載った日（新着の表示に使う）
         bean.checkedAt = day; // この情報を確かめた日
         mine.push(bean);
+        obs?.published(item.key);
       }
+      obs?.shopDone(shop, platform, items);
       log(`  ${platform}: 商品 ${items.length}件 → 掲載 ${mine.length}件`);
       beans.push(...mine);
     } catch (e) {
@@ -495,6 +507,7 @@ async function main() {
       log(`  ! 取得できませんでした: ${message}（この回に確かめた ${mine.length}件に、${STALE_DAYS}日以内に確かめた ${carry.length}件を足して載せます）`);
       errors.push({ shop: shop.id, message });
       beans.push(...mine, ...carry);
+      obs?.shopFailed(shop, e);
     }
   }
 
@@ -514,6 +527,15 @@ async function main() {
   await writeJSON(FILES.beans, { generatedAt: new Date().toISOString(), contact, shops: shopMap, beans, errors, skipped });
   const rel = path.relative(ROOT, FILES.beans);
   log(`保存しました: ${rel.startsWith('..') ? FILES.beans : rel}`);
+  if (obs) { // 件数だけを出す（価格などの中身は、公開されるログに出さない）。失敗しても、サイトの更新は止めない
+    try {
+      const n = await obs.save(process.env.DB_OBSERVE, { forbidDir: DATA });
+      log(`豆の販売情報DBの観測を書き出しました: 記録 ${n.ok}店・豆 ${n.items}件 / 取得できなかった店 ${n.error}店 / 対象外 ${n.excluded}店`);
+    } catch (e) {
+      log(`  ! 豆の販売情報DBの観測を書き出せませんでした: ${e.message}`);
+      warn(`豆の販売情報DBの観測を書き出せませんでした（${e.message}）。サイトの更新は続けます`);
+    }
+  }
   await report({ conf, beans, errors, skipped, counts, day });
 }
 
