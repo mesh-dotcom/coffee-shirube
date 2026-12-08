@@ -696,7 +696,6 @@
       ],
       "price": 4200,
       "grams": 100,
-      "from": true,
       "firstSeen": "2026-11-22",
       "checkedAt": "2026-12-08"
     },
