@@ -29,6 +29,8 @@ env:
   CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
   CLAUDE_DISCOVER_MODEL: ${{ vars.CLAUDE_DISCOVER_MODEL }}
   ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+  # 豆の販売情報DB を置く非公開リポジトリ（例: mesh-dotcom/coffee-shirube-db）。設定は docs/database.md の「保存先の設定」
+  DB_REPO: ${{ vars.DB_REPO }}
 
 jobs:
   collect:
@@ -53,16 +55,57 @@ jobs:
         id: terms
         run: node scripts/terms.mjs
 
+      # 豆の販売情報DB：保存先（Variables の DB_REPO と Secrets の DB_DEPLOY_KEY）があるときだけ記録する。
+      # 無ければ DB の手順を飛ばして警告だけ出し、サイトの更新は今まで通り続ける
+      - name: 豆の販売情報DBの保存先を確かめる
+        id: db
+        run: |
+          if [ -n "$DB_REPO" ] && [ "$HAS_KEY" = "true" ]; then
+            echo "on=true" >> "$GITHUB_OUTPUT"
+            echo "observe=$RUNNER_TEMP/db-observe.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "on=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::豆の販売情報DBの保存先（Variables の DB_REPO と Secrets の DB_DEPLOY_KEY）が設定されていないため、DB への記録は飛ばします。サイトの更新は続けます（docs/database.md）"
+          fi
+        env:
+          HAS_KEY: ${{ secrets.DB_DEPLOY_KEY != '' }}
+
       - name: 豆の情報を集める
         id: collect
         run: node scripts/collect.mjs
         env:
           ONLY_SHOP: ${{ inputs.shop }}
           MAX_NEW_EXTRACTIONS: '150'
+          DB_OBSERVE: ${{ steps.db.outputs.observe }}   # 空なら観測を書かない。書くのは一時フォルダで、公開されない
 
       - name: 変更を保存する
         id: save
         run: bash .github/save-data.sh "豆データを更新"
+
+      # ここから豆の販売情報DB。サイトの保存が失敗しても、DB の記録は続ける
+      - name: 豆の販売情報DBを取りこむ
+        id: db_checkout
+        if: ${{ !cancelled() && steps.db.outputs.on == 'true' && steps.collect.outcome == 'success' }}
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ vars.DB_REPO }}
+          ssh-key: ${{ secrets.DB_DEPLOY_KEY }}
+          path: .db-store   # .gitignore 済み。公開リポジトリにはコミットされない
+
+      - name: 豆の販売情報DBに記録して、表を作りなおす
+        id: db_record
+        if: ${{ !cancelled() && steps.db_checkout.outcome == 'success' }}
+        run: |
+          node scripts/db.mjs record --from "$RUNNER_TEMP/db-observe.json"
+          node scripts/db.mjs build
+        env:
+          DB_DIR: .db-store
+          DB_EXPORT_DAILY: ${{ vars.DB_EXPORT_DAILY }}   # 0 なら日ごとの観測の CSV を作らない（お店が増えて重くなったとき）
+
+      - name: 豆の販売情報DBを保存する
+        id: db_save
+        if: ${{ !cancelled() && steps.db_record.outcome == 'success' }}
+        run: bash .github/save-db.sh .db-store "観測を記録"
 
       # 毎日の点検。結果がおかしければこの実行を失敗にし（GitHub からメールが届く）、Issue で知らせる
       - name: 結果を点検する
@@ -71,6 +114,9 @@ jobs:
         run: node scripts/health.mjs "$RUNNER_TEMP/prev-beans.json"
         env:
           HEALTH_OUT: ${{ runner.temp }}/health.md
+          DB_ON: ${{ steps.db.outputs.on }}
+          DB_DIR: .db-store
+          DB_STEPS: ${{ steps.db_checkout.outcome }}/${{ steps.db_record.outcome }}/${{ steps.db_save.outcome }}
 
       - name: 点検の結果を Issue で知らせる
         if: ${{ always() && !inputs.shop }}
