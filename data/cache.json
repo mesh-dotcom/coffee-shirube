@@ -1060,7 +1060,7 @@
       "grams": null
     },
     "page": "2026-12-02",
-    "used": "2026-12-02"
+    "used": "2026-12-09"
   },
   "onibus:ethiopia-chewa-muradi-honey": {
     "sig": "3499450c4e1e4288d5c30c26",
@@ -1095,7 +1095,7 @@
       "grams": null
     },
     "page": "2026-12-02",
-    "used": "2026-12-02"
+    "used": "2026-12-09"
   },
   "onibus:el-salvador-fito-montiel-2026": {
     "sig": "9cf60576654463230d21e77b",
@@ -2511,7 +2511,7 @@
     "used": "2026-11-28"
   },
   "woodberry:xmasblend": {
-    "sig": "b01572ed2de35653144ae725",
+    "sig": "b655cac9a7d47873dc231edc",
     "spec": "3e715b1f1ed5aaf5766d1ccc",
     "data": {
       "is_coffee_beans": true,
@@ -2547,8 +2547,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-12-05"
+    "page": "2026-12-09",
+    "used": "2026-12-09"
   },
   "woodberry:xmas-giftset08": {
     "sig": "fa434cfd1fdc22aa612b952a",
