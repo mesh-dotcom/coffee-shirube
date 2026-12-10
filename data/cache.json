@@ -287,7 +287,7 @@
     "used": "2026-12-05"
   },
   "lightup:cold-brew": {
-    "sig": "ab36da906bf7f11480cc104e",
+    "sig": "87787f2612cd1002dd1882fe",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -309,8 +309,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-12-05"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "lightup:coffee-gift": {
     "sig": "2c9de43aeec740d55e0b0234",
@@ -2262,7 +2262,7 @@
     "used": "2026-11-28"
   },
   "fuglen:banko-gotiti-ethiopia": {
-    "sig": "4e5f58cde2e348989b6a824c",
+    "sig": "79f4a18c9102de82812bb4f0",
     "spec": "d50ac7b75793dfc2d78b9e55",
     "data": {
       "is_coffee_beans": true,
@@ -2273,7 +2273,7 @@
       "region": "SNNPR > Gedeo > Gedeb",
       "maker": "アスゴリ・ウォッシング・ステーション",
       "maker_kind": "精製所",
-      "producer": "562 small farmers(562",
+      "producer": "562 戸の スモールファーマーズ",
       "station": null,
       "varieties": [
         "ウォリショ",
@@ -2295,8 +2295,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-12-05"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "fuglen:international-fuglen-coffee-club": {
     "sig": "d40a094d492c4d547708bdcb",
@@ -4733,7 +4733,7 @@
     "used": "2026-12-08"
   },
   "rec:los-palomos-del-sur-w-colombia": {
-    "sig": "36408c41b0d55e797ed02f10",
+    "sig": "334d52890f25b2eb7facd1c2",
     "spec": "b14dab56c521ee262105df94",
     "data": {
       "is_coffee_beans": true,
@@ -4762,11 +4762,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
-    "used": "2026-12-08"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "rec:ardent-dembi-1-redhoney-ethiopia": {
-    "sig": "0ca6e8a26990f2ef4ae85367",
+    "sig": "76d73e093100dd19abca26ed",
     "spec": "1ed158417d351d0d1209b7c7",
     "data": {
       "is_coffee_beans": true,
@@ -4798,8 +4798,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
-    "used": "2026-12-08"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "rec:ardent-idido-w-ethiopia": {
     "sig": "fcd4bf656e28b42fc86768bb",
@@ -8277,7 +8277,7 @@
     "used": "2026-12-07"
   },
   "fuglen:aa-thimu-kenya-1": {
-    "sig": "421dca3eac4765e8e4e45fae",
+    "sig": "973b34538f0eac8a22069938",
     "spec": "2980607312c1bb496a383f3b",
     "data": {
       "is_coffee_beans": true,
@@ -8311,8 +8311,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-30",
-    "used": "2026-12-07"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "woodberry:limited-set02": {
     "sig": "1ff90dfd7145572f2a8aeb94",
@@ -8529,7 +8529,7 @@
     "used": "2026-12-08"
   },
   "rec:bella-elizabeth-natural-guatemala": {
-    "sig": "5eeee5f8fd0fa7581b4bd9c8",
+    "sig": "d36be28486c3c25dfbf63cba",
     "spec": "8a5eef78c4fee1d5f53cf380",
     "data": {
       "is_coffee_beans": true,
@@ -8562,8 +8562,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
-    "used": "2026-12-08"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "rec:janson-geisha-panama-184": {
     "sig": "bc48a2dd8e1ab1bb6a425324",
@@ -9061,5 +9061,148 @@
     },
     "page": "2026-12-08",
     "used": "2026-12-08"
+  },
+  "leaves:brazil-darerra": {
+    "sig": "a0525fc5647ca78d2df0bdff",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ブラジル",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "akito:中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー-2": {
+    "sig": "ea3700474c639c29151f291c",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ペルー",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ",
+        "パカス",
+        "74158"
+      ],
+      "process_groups": [
+        "ウォッシュト",
+        "ハニー"
+      ],
+      "process_note": null,
+      "altitude": null,
+      "roast": "浅煎り",
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "rec:recommended-coffee-3-gift-newyear": {
+    "sig": "c863fc7e59e9062a3b0275f3",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": false,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "rec:recommended-coffee-2-gift-newyear": {
+    "sig": "dcabb8ba60107a8c2b3c245c",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": false,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ"
+      ],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "rec:newyear-blend": {
+    "sig": "a73338068a2af95049bc0ccf",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": false,
+      "sold_out": false,
+      "product_name": null,
+      "country": "グアテマラ",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": "中煎り",
+      "notes": [
+        "グレープフルーツ",
+        "シトラス",
+        "トロピカルフルーツ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   }
 }
