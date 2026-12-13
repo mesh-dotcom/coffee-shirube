@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:15:53.392Z",
+  "generatedAt": "2026-12-13T14:55:30.443Z",
   "contact": "https://github.com/mesh-dotcom/coffee-shirube/issues",
   "shops": {
     "lightup": {
@@ -1691,18 +1691,6 @@
       "url": "https://shop.leavescoffee.jp/products/ethiopia-guji-rasta",
       "country": "エチオピア",
       "region": "グジ",
-      "price": 2000,
-      "grams": 100,
-      "from": true,
-      "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-13"
-    },
-    {
-      "id": "leaves:kenya-gathaithi-aa-1",
-      "shop": "leaves",
-      "name": "Kenya Gathaithi AA",
-      "url": "https://shop.leavescoffee.jp/products/kenya-gathaithi-aa-1",
-      "country": "ケニア",
       "price": 2000,
       "grams": 100,
       "from": true,
