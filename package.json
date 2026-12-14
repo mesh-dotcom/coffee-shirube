@@ -12,6 +12,12 @@
     "manage": "node scripts/manage.mjs",
     "discover": "node scripts/discover.mjs",
     "probe": "node scripts/collect.mjs --probe",
+    "db:record": "node scripts/db.mjs record",
+    "db:build": "node scripts/db.mjs build",
+    "db:backfill": "node scripts/db.mjs backfill",
+    "db:report": "node scripts/db.mjs report",
+    "db:compare": "node scripts/db.mjs compare",
+    "db:forget": "node scripts/db.mjs forget",
     "test": "node tests/mock-run.mjs"
   }
 }

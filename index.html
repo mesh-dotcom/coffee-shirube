@@ -12,6 +12,24 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary">
 <meta name="google-site-verification" content="Cf6_f-Fe8cqWX1425-pQ9hIyjNotkK1cIqCtOVNPwC4">
+<script>
+  // Google アナリティクス。測定 ID（G- で始まる）を入れると動き、フッターの「外部送信について」にも送り先が出る。
+  // 空のあいだは何も読み込まず、何も送らない。
+  (function () {
+    var GA_ID = 'G-KY56CP4PPK';
+    if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
+    document.documentElement.classList.add('ga');
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    // 広告向けの機能（Google シグナル・広告のパーソナライズ）は使わない
+    window.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  })();
+</script>
 <meta name="theme-color" content="#F1F3EE" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -230,6 +248,10 @@ html.sheet-open body{overflow:hidden}
 .xmit div{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:10px}
 .xmit dt{color:var(--ink)}
 .xmit dd{margin:0;min-width:0}
+.ga-only{display:none}
+html.ga .ga-only{display:block}
+html.ga dl.ga-only{display:grid}
+html.ga .no-ga{display:none}
 .contact{user-select:all;color:var(--ink);font-weight:600;overflow-wrap:anywhere}
 .foot .shop-link{color:var(--accent);margin-top:2px;overflow-wrap:anywhere}
 
@@ -359,7 +381,17 @@ html.sheet-open body{overflow:hidden}
         <div><dt>送り先</dt><dd>Google LLC</dd></div>
         <div><dt>目的</dt><dd>フォント（文字の形のデータ）を受け取って表示するため。Google での扱いは <a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Google のプライバシーポリシー</a> をご覧ください。</dd></div>
       </dl>
-      <p>どのページを見ているか（リファラー）は送らない設定にしています。アクセス解析や広告のタグは使っていません。「気になる」に入れた豆は、お使いのブラウザの中にだけ保存され、どこにも送られません。</p>
+      <p>フォントの読み込みでは、どのページを見ているか（リファラー）は送らない設定にしています。<span class="no-ga">アクセス解析や広告のタグは使っていません。</span></p>
+      <div class="ga-only">
+        <p>サイトの使われ方を知るため、Google アナリティクスを使っています。このページを開くと、お使いのブラウザから Google のサーバーへ、次の情報が送られます。</p>
+        <dl class="xmit ga-only">
+          <div><dt>送られる情報</dt><dd>見たページのURLと題名、どこから来たか（リファラー）、ページ上の操作（スクロールやリンクのクリックなど）、IPアドレス、ブラウザやOS・画面の大きさ・言語などの情報、ブラウザごとの識別番号（Cookie）</dd></div>
+          <div><dt>送り先</dt><dd>Google LLC</dd></div>
+          <div><dt>目的</dt><dd>訪れた人の数や、よく見られているページを知り、サイトを良くするため。個人を特定するためには使いません。広告向けの機能（Google シグナル・広告のパーソナライズ）は切っています。Google での扱いは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Google のサービスを使うサイトでのデータの扱い</a> をご覧ください。</dd></div>
+        </dl>
+        <p>送りたくないときは、<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener noreferrer">Google アナリティクス オプトアウト アドオン</a> を入れるか、ブラウザで Cookie を断ってください。断っても、サイトはそのまま使えます。</p>
+      </div>
+      <p>「気になる」に入れた豆は、お使いのブラウザの中にだけ保存され、どこにも送られません。</p>
     </section>
   </footer>
 </div>

@@ -1,7 +1,9 @@
 // 毎日の収集のあとに、結果がおかしくないかを点検する。
 // 結果は Markdown で書き出し（HEALTH_OUT。無ければ画面）、問題があれば終了コード 1 を返す。
 // 使い方: node scripts/health.mjs [前回の beans.json]
+// 豆の販売情報DB の点検は、collect.yml が DB_ON（true / false）を渡したときだけ（DB_DIR・DB_STEPS も一緒に渡す）
 import { readFile, writeFile } from 'node:fs/promises';
+import { checkDb } from './db/check.mjs';
 
 const BEANS = process.env.BEANS_FILE || 'data/beans.json';
 const SHOPS = process.env.SHOPS_FILE || 'data/shops.json';
@@ -46,6 +48,16 @@ const odd = list.filter((x) => typeof x.price === 'number' && (x.price < PRICE_M
 for (const x of odd.slice(0, 10)) problems.push(`**${x.shop}**: 「${x.name}」の価格が ¥${x.price}（円として不自然）`);
 if (odd.length > 10) problems.push(`ほかにも不自然な価格が ${odd.length - 10}件`);
 
+// 豆の販売情報DB（件数と失敗の種類だけを書く。価格などの中身は書かない）
+const dbNotes = [];
+if (process.env.DB_ON === 'true') {
+  const r = await checkDb({ dir: process.env.DB_DIR || '.db-store', steps: process.env.DB_STEPS || '', beans, conf });
+  problems.push(...r.problems);
+  dbNotes.push(...r.notes);
+} else if (process.env.DB_ON === 'false') {
+  dbNotes.push('保存先が設定されていないため、記録していません（docs/database.md の「保存先の設定」）');
+}
+
 const ok = problems.length === 0;
 const md = [
   ok ? '## ✅ 収集の点検: 問題なし' : '## ⚠️ 収集の点検: 問題あり',
@@ -53,6 +65,7 @@ const md = [
   `- 豆: ${list.length}件 / データの日時: ${beans.generatedAt}`,
   ...(ok ? [] : ['', '### 問題', ...problems.map((p) => `- ${p}`)]),
   '', '### お店ごと', ...notes.map((n) => `- ${n}`),
+  ...(dbNotes.length ? ['', '### 豆の販売情報DB', ...dbNotes.map((n) => `- ${n}`)] : []),
 ].join('\n') + '\n';
 
 if (process.env.HEALTH_OUT) await writeFile(process.env.HEALTH_OUT, md);

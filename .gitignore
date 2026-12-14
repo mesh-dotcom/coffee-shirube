@@ -1,2 +1,4 @@
 node_modules/
 .DS_Store
+# 豆の販売情報DB（非公開リポジトリ）を取りこむ場所。公開リポジトリには入れない（docs/database.md）
+.db-store/

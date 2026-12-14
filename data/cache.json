@@ -33,8 +33,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "lightup:acacia-hills-sl28-tanzania": {
     "sig": "2b3a69fdef5f9326010c8687",
@@ -69,7 +69,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "lightup:finca-tamana-lot-2-colombia": {
     "sig": "2f9a20621755d31e14a7747d",
@@ -103,7 +103,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "lightup:el-sitio-colombia": {
     "sig": "4b88989a12805447fd9da4f7",
@@ -136,10 +136,10 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "lightup:simbi-rwanda-2026": {
-    "sig": "ef57888cb6846b0ed40da8f6",
+    "sig": "8ff3116adc7e9b3e7b5dca7d",
     "spec": "dfcaa8a90569239accc47d30",
     "data": {
       "is_coffee_beans": true,
@@ -168,8 +168,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-22",
-    "used": "2026-11-22"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "lightup:sakura-brazil": {
     "sig": "56b8dbcc0a2bc25f32471259",
@@ -228,8 +228,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "lightup:single-origin-tasting-set": {
     "sig": "658cee206ce2f2bda0d30076",
@@ -257,8 +257,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "lightup:ネコポスから通常発送への変更": {
     "sig": "0e8cae12a78e8d24141e1da7",
@@ -283,11 +283,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "lightup:cold-brew": {
-    "sig": "ab36da906bf7f11480cc104e",
+    "sig": "87787f2612cd1002dd1882fe",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -309,8 +309,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "lightup:coffee-gift": {
     "sig": "2c9de43aeec740d55e0b0234",
@@ -335,8 +335,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "lightup:plain-canele": {
     "sig": "f12ced02977305849e554bfa",
@@ -365,7 +365,7 @@
     "used": "2026-11-22"
   },
   "glitch:new-panama-lost-orgin-dinu-500g": {
-    "sig": "f1bc9a63ab13debfa1ced989",
+    "sig": "82d7f22b8ba31472d652846c",
     "spec": "445972d24f54c3e6ec54ea69",
     "data": {
       "is_coffee_beans": true,
@@ -395,8 +395,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:neg": {
     "sig": "295a820618b15db02ad6b8eb",
@@ -431,7 +431,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-05"
   },
   "glitch:chevas": {
     "sig": "9f8d8091fa287103a60eb1f7",
@@ -468,7 +468,7 @@
     "used": "2026-11-28"
   },
   "glitch:uchuva": {
-    "sig": "f58e8867be9b3cf539972aea",
+    "sig": "cdfa7b758429782cb9d164db",
     "spec": "40a77cdbb39353e630bc1f67",
     "data": {
       "is_coffee_beans": true,
@@ -499,11 +499,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:el-salvador": {
-    "sig": "72a0893647fa019af0b7641e",
+    "sig": "437b7de9a745ffa3c6605ebb",
     "spec": "9fed012469fb6a10df22061a",
     "data": {
       "is_coffee_beans": true,
@@ -534,11 +534,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:colombia-quindio-la-sirena-pineapple-honey": {
-    "sig": "6c95f87bd5ed63b202939b0d",
+    "sig": "b2aa686f09bc1da4b493f468",
     "spec": "eeed0b1152a30cbf984553aa",
     "data": {
       "is_coffee_beans": true,
@@ -568,8 +568,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:ethiopia-bench-maji-karmach-jasmin-washed": {
     "sig": "b9640150f804d5a7d5008dc7",
@@ -604,10 +604,10 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-05"
   },
   "glitch:colombia-huila-la-reserva-passion-fruits-semi-washed": {
-    "sig": "ddf5206322271362c9655d71",
+    "sig": "d31c6bf48d066c25c62557a6",
     "spec": "46ce1fa4ef1d32c7cb90d13d",
     "data": {
       "is_coffee_beans": true,
@@ -637,11 +637,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:colombia-risaralda-milan-nitro-wash-コピー": {
-    "sig": "866c2e9885c6de06b4e406de",
+    "sig": "d68ac71bdc517ff85d56c6fc",
     "spec": "b6793dcf32e6cd47228c88fa",
     "data": {
       "is_coffee_beans": true,
@@ -670,8 +670,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:kenya-nyeri-magta-estate-indigo": {
     "sig": "9fdb5d90d3744782c74900b6",
@@ -709,7 +709,7 @@
     "used": "2026-11-22"
   },
   "glitch:ethiopia-nigusse-karamo-glitch-lot": {
-    "sig": "dd1222485469a38fb866cd9f",
+    "sig": "d47fde94c8d91c0dd3628a41",
     "spec": "d29d0165b0048faba54d5aa0",
     "data": {
       "is_coffee_beans": true,
@@ -739,11 +739,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-22",
-    "used": "2026-11-22"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:kenya-nyeri-kangocho": {
-    "sig": "6b44ffcc9a23212d4965e736",
+    "sig": "c8c302c19a6542720f8c2806",
     "spec": "d0d4e75ea355650fc17b287e",
     "data": {
       "is_coffee_beans": true,
@@ -775,11 +775,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:ethiopia-guji-hambela-deri": {
-    "sig": "c35c543a0ffc7063c0632583",
+    "sig": "e1cbd7559b4fec462624795d",
     "spec": "0b720f60597f12d9714186c6",
     "data": {
       "is_coffee_beans": true,
@@ -809,11 +809,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:new-colombia-la-loma-whiskey-barrel-natural-100g": {
-    "sig": "84d4ad37ae7c8c82aaa49431",
+    "sig": "def66d442b813201cf0d23d0",
     "spec": "400e9ddf79c804fb326b4747",
     "data": {
       "is_coffee_beans": true,
@@ -845,11 +845,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:new-ethiopia-yrgacheffe-kochere-biloya": {
-    "sig": "f643622a1e1db8a1d45cbf12",
+    "sig": "e775400cfca177bd94ab9558",
     "spec": "93b58043bd8d8eb963c8e710",
     "data": {
       "is_coffee_beans": true,
@@ -882,8 +882,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "glitch:new-original-drip-bag-10pc-china-dehong-yuan-yi-yuan": {
     "sig": "1a32ecae204adeae6efb200b",
@@ -959,7 +959,7 @@
     "used": "2026-11-28"
   },
   "onibus:rwanda-rulindo-juru-ws": {
-    "sig": "c87cd09d45f4f6256cbc6720",
+    "sig": "29965aeea1025e7c542e9507",
     "spec": "82c750a2b48e5bc7eb36653e",
     "data": {
       "is_coffee_beans": true,
@@ -990,8 +990,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "onibus:el-salvador-familia-diaz-la-mina": {
     "sig": "78921d64f5bb2dde5cfd7929",
@@ -1026,10 +1026,10 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:honduras-nelsonmoreno-catuai": {
-    "sig": "88b86df91e668b701e5bb986",
+    "sig": "1207c6de4b2ee859983dca1e",
     "spec": "437faf1cce433a3b971ec2ab",
     "data": {
       "is_coffee_beans": true,
@@ -1059,11 +1059,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-09"
   },
   "onibus:ethiopia-chewa-muradi-honey": {
-    "sig": "3af42445790bd75a418387c5",
+    "sig": "3499450c4e1e4288d5c30c26",
     "spec": "68cffd470487105284125526",
     "data": {
       "is_coffee_beans": true,
@@ -1094,11 +1094,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-09"
   },
   "onibus:el-salvador-fito-montiel-2026": {
-    "sig": "8f8aa78fd27d4a218b2555c6",
+    "sig": "9cf60576654463230d21e77b",
     "spec": "265b90a7647d3d1b6cd6dd1f",
     "data": {
       "is_coffee_beans": true,
@@ -1129,8 +1129,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-02",
+    "used": "2026-12-02"
   },
   "onibus:peru-buena-vista-geisha": {
     "sig": "14856e8704e3d15eca2a1e6d",
@@ -1164,7 +1164,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:colombia-jorge-armando-salazar": {
     "sig": "5e61c200cea6cc1121bee4f5",
@@ -1261,10 +1261,10 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:onibus-ギフトボックス-ブレンド-シングルオリジン": {
-    "sig": "a7b0010781606f8a5c238717",
+    "sig": "fedd557eb9f82828fe4da0e2",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -1291,8 +1291,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-05",
+    "used": "2026-12-12"
   },
   "onibus:onibus-giftbox-blend-cupset": {
     "sig": "53d8692d9d5b503f14aaab84",
@@ -1324,7 +1324,7 @@
     "used": "2026-11-22"
   },
   "onibus:onibus-tastingset": {
-    "sig": "dc6d54d30350e34e0857a393",
+    "sig": "0347096e8968090da551c91c",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -1348,8 +1348,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-05",
+    "used": "2026-12-12"
   },
   "onibus:banana-bread-1": {
     "sig": "8583edb238d65d43ac6902e4",
@@ -1375,7 +1375,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:bananbread-pieces": {
     "sig": "b453359f327a432cfa6b596b",
@@ -1400,8 +1400,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "onibus:バナナブレッド3pcks-5pcks": {
     "sig": "d68a3776fd5f622a92bcb98b",
@@ -1427,7 +1427,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:minor-figures-oatmilk": {
     "sig": "4400f0f0849db7b8d5ed42ba",
@@ -1453,7 +1453,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:decaf-ethiopia-sidamo-g2-mountain-water": {
     "sig": "71f033909701b60742d7aa44",
@@ -1487,7 +1487,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:onibus-blend-onibus-original-blend": {
     "sig": "a3ec0882c8457e4f64e889b8",
@@ -1517,8 +1517,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "onibus:step-blend-onibus-original": {
     "sig": "eb7baa8102edfde7140045f5",
@@ -1550,7 +1550,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "onibus:city-roast-original-blend": {
     "sig": "902f03cb51f7d7beb8227864",
@@ -1581,7 +1581,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "lightup:la-folie-guatemala": {
     "sig": "06cd807f0e2ad7026510aeaf",
@@ -1616,7 +1616,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "glitch:springs": {
     "sig": "a24ab95944dadfcd335de7f8",
@@ -1653,7 +1653,7 @@
     "used": "2026-11-28"
   },
   "glitch:biloya": {
-    "sig": "a258d3adf0470e6d0ca1b4ed",
+    "sig": "56de34f11e0b3c99ca484a4f",
     "spec": "b7757542b2d2f5231767445a",
     "data": {
       "is_coffee_beans": true,
@@ -1684,8 +1684,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "lightup:karamo-ethiopia": {
     "sig": "8db7ce3e4b58faa75a0d4f7c",
@@ -1720,7 +1720,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-05"
   },
   "onibus:onibus-giftbox-blend3packs": {
     "sig": "bc5c84403fbfe93aa4f2b6a0",
@@ -1749,7 +1749,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "lightup:coffee-textbook": {
     "sig": "7ba7dec32ae3f2c27f8e49ad",
@@ -1774,8 +1774,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "lightup:black-friday2026-coffee-bag": {
     "sig": "34d344f60dee4dc82a924f8b",
@@ -1832,7 +1832,7 @@
     "used": "2026-11-28"
   },
   "lightup:店頭受取のご予約-コーヒー福袋2027": {
-    "sig": "b4481318d54f6f2afb242271",
+    "sig": "726ff5528790d05806a7085e",
     "spec": "436947104874b1d3b30a0fdb",
     "data": {
       "is_coffee_beans": false,
@@ -1854,15 +1854,20 @@
       "process_note": null,
       "altitude": "1,450–1,600m",
       "roast": null,
-      "notes": [],
+      "notes": [
+        "ピーチ",
+        "りんご",
+        "オレンジ",
+        "チョコレート"
+      ],
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-06",
+    "used": "2026-12-13"
   },
   "lightup:luckybag2027": {
-    "sig": "5636ae18c47f8f2640c5d337",
+    "sig": "b03a28dceec80deb104d340a",
     "spec": "436947104874b1d3b30a0fdb",
     "data": {
       "is_coffee_beans": false,
@@ -1884,12 +1889,17 @@
       "process_note": null,
       "altitude": "1,450–1,600m",
       "roast": null,
-      "notes": [],
+      "notes": [
+        "ピーチ",
+        "りんご",
+        "オレンジ",
+        "チョコレート"
+      ],
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-06",
+    "used": "2026-12-13"
   },
   "glitch:colombia-el-paraiso-lychee": {
     "sig": "21fd5783a9b6cb0b2aaa4e61",
@@ -1958,10 +1968,10 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "fuglen:holiday-holiday-special-coffee-marysabel-caballero-moises-herrera": {
-    "sig": "ba4f6d6e357552fd0d5a4bef",
+    "sig": "d189719892755d030e51e52b",
     "spec": "264f6f38af69ca46ece02986",
     "data": {
       "is_coffee_beans": true,
@@ -1993,11 +2003,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "fuglen:augusto-borges-espresso-brazil-1": {
-    "sig": "8be10f09e1efa8b48be6caa1",
+    "sig": "b9e153e60a6cc088a55f4279",
     "spec": "c14ca19c605f78f2c0d13094",
     "data": {
       "is_coffee_beans": true,
@@ -2028,8 +2038,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "fuglen:ab-kaguyu-kenya-1": {
     "sig": "cb3d907f62157ef4b6374d2b",
@@ -2067,7 +2077,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "fuglen:los-yuc-guatemala": {
     "sig": "b0c0e7986464c69e923b2ae1",
@@ -2104,8 +2114,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "fuglen:arbegona-espresso-ethiopia": {
     "sig": "0408b161156df194c90023ee",
@@ -2142,7 +2152,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "fuglen:marysabel-caballero-moises-herrera-honduras": {
     "sig": "b5e53cca87215b79c43c3dc1",
@@ -2177,7 +2187,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "fuglen:arbegona-ethiopia": {
     "sig": "7f658caa1488650846ac1e1a",
@@ -2213,8 +2223,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "fuglen:astrid-medina-colombia-3": {
     "sig": "214d27e62d79c48e5056612d",
@@ -2252,7 +2262,7 @@
     "used": "2026-11-28"
   },
   "fuglen:banko-gotiti-ethiopia": {
-    "sig": "4e5f58cde2e348989b6a824c",
+    "sig": "79f4a18c9102de82812bb4f0",
     "spec": "d50ac7b75793dfc2d78b9e55",
     "data": {
       "is_coffee_beans": true,
@@ -2263,7 +2273,7 @@
       "region": "SNNPR > Gedeo > Gedeb",
       "maker": "アスゴリ・ウォッシング・ステーション",
       "maker_kind": "精製所",
-      "producer": "562 small farmers(562",
+      "producer": "562 戸の スモールファーマーズ",
       "station": null,
       "varieties": [
         "ウォリショ",
@@ -2285,8 +2295,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "fuglen:international-fuglen-coffee-club": {
     "sig": "d40a094d492c4d547708bdcb",
@@ -2312,7 +2322,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "fuglen:fuglen-coffee-club": {
     "sig": "f32a88b0f336e5b9488c7f19",
@@ -2337,8 +2347,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "fuglen:gift-box": {
     "sig": "b5bf717ae220bca1b10f268c",
@@ -2364,7 +2374,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "fuglen:kunywajasholangu": {
     "sig": "8635a912f868352446f78394",
@@ -2501,7 +2511,7 @@
     "used": "2026-11-28"
   },
   "woodberry:xmasblend": {
-    "sig": "b01572ed2de35653144ae725",
+    "sig": "b655cac9a7d47873dc231edc",
     "spec": "3e715b1f1ed5aaf5766d1ccc",
     "data": {
       "is_coffee_beans": true,
@@ -2537,8 +2547,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-09",
+    "used": "2026-12-09"
   },
   "woodberry:xmas-giftset08": {
     "sig": "fa434cfd1fdc22aa612b952a",
@@ -2578,10 +2588,10 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:vegan-stollen": {
-    "sig": "8c88cfe47b61709c7930d6b3",
+    "sig": "763ce8add9317e3a306c6c25",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -2610,8 +2620,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-04",
+    "used": "2026-12-04"
   },
   "woodberry:el-colorido_fh": {
     "sig": "d0a0c79f03a41d90de6d46e5",
@@ -2649,7 +2659,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:mug01": {
     "sig": "75a04dcd101ea504df81c478",
@@ -2709,8 +2719,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "woodberry:muhororo_d": {
     "sig": "78c6ddaa85eb21650f7bc393",
@@ -2747,7 +2757,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:la-zarza_p_fn": {
     "sig": "6d45f8a04c44eeb03309ddde",
@@ -2816,8 +2826,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "woodberry:flying-puma_g_w-g": {
     "sig": "6448b2ad820760cb00c84a89",
@@ -2853,8 +2863,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "woodberry:autumn-blend": {
     "sig": "02f0a58d6a3f83f2679a3ba9",
@@ -2924,8 +2934,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "woodberry:las-ventanas_p_sw-g": {
     "sig": "a583a979662464b6dfdb7adb",
@@ -2962,7 +2972,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:sttoke-homecup": {
     "sig": "e682219d2e9485ec79314595",
@@ -3022,7 +3032,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:acaciahills_k_w": {
     "sig": "9c8d0825b6bb74c84ffd95be",
@@ -3055,8 +3065,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "woodberry:la-cupula_b_w": {
     "sig": "1515d9fe3e3082352b4868c5",
@@ -3091,8 +3101,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "woodberry:coldbrew01": {
     "sig": "9edf072b23f74770c7a63dc8",
@@ -3125,7 +3135,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:coldbrew02": {
     "sig": "b679acdebd791217312ef764",
@@ -3159,7 +3169,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:liquid-coffee_original-geisha_gb": {
     "sig": "18a3874a307b7c1fdc591fa5",
@@ -3193,8 +3203,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "woodberry:liquid-coffee_geisha-blend_gb": {
     "sig": "145e2856670cf5088edff1e8",
@@ -3227,7 +3237,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:liquid-coffee_original-blend_gb": {
     "sig": "1500a97f7d07fa670feab3d3",
@@ -3255,8 +3265,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "woodberry:liquid-coffee_original-blend": {
     "sig": "4536e985a1b6858916e6a3b0",
@@ -3284,8 +3294,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "woodberry:liquid-coffee_geisha-blend": {
     "sig": "f374878121bd030e8e51fbf9",
@@ -3318,7 +3328,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:thageini_w": {
     "sig": "b2e01a32ecfe746b38545170",
@@ -3355,8 +3365,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "woodberry:netflix-boyfriend2_coasterset": {
     "sig": "c5d60f0da11f1cc89124420f",
@@ -3381,8 +3391,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "woodberry:compare-set": {
     "sig": "eb385290590714fe2bf6990d",
@@ -3415,7 +3425,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:dark-note-blend": {
     "sig": "e2f95bdde359d02a1e4fc890",
@@ -3446,8 +3456,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "woodberry:giftbox-singlex2": {
     "sig": "1e5ee8ba17d38b323bdfb458",
@@ -3472,8 +3482,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "woodberry:giftbox-singlex3": {
     "sig": "a50f60091664fc89672544d0",
@@ -3499,7 +3509,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:giftbox-blendx3": {
     "sig": "4636b86047f7a6fb533bc583",
@@ -3531,8 +3541,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "woodberry:hario-coffeepress02": {
     "sig": "2657fc4f0dcb6c304afa3c5d",
@@ -3561,7 +3571,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:hario-cpc30": {
     "sig": "73dab7f72963c896ad8345d0",
@@ -3587,7 +3597,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:kwf155": {
     "sig": "073e4bda94048d3d01a42ae3",
@@ -3613,7 +3623,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:cafec-abaca-04-100": {
     "sig": "4e9526d6f93c4c7320e3368c",
@@ -3639,7 +3649,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:organic-granola-mix-300g": {
     "sig": "243bf16f0b9049e83168724d",
@@ -3671,8 +3681,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "woodberry:starter-set": {
     "sig": "7cf3aba4ace02b55b6792e5c",
@@ -3698,7 +3708,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:cafec-abaca-01-100": {
     "sig": "bbb4d8ef47ca33d78b3d1182",
@@ -3724,7 +3734,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:simplify-the-brewer": {
     "sig": "2164890f0696ad7eda813e1a",
@@ -3777,8 +3787,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "woodberry:espresso-blend": {
     "sig": "e3270259e87212cad01e23ff",
@@ -3814,7 +3824,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:filter-blend": {
     "sig": "b25a6d76b26f05a9a1269a1f",
@@ -3846,7 +3856,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:classic-blend": {
     "sig": "bcbaf9c40475b0704d0cc045",
@@ -3878,7 +3888,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "woodberry:ethiopia-tade-gg-decaf": {
     "sig": "79faa7aa807c77d22fd9334a",
@@ -3910,8 +3920,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "leaves:panama-lost-origin-landau-381-50g": {
     "sig": "14477e5d8153f1e19ccaa94c",
@@ -3963,7 +3973,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-05"
   },
   "leaves:template-100-500g-コピー": {
     "sig": "971f476f9441a65e1e5528d8",
@@ -3989,7 +3999,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "leaves:template-50-500g-コピー": {
     "sig": "e7df8c76140ebbe5a5eeaada",
@@ -4015,7 +4025,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "leaves:ethiopia-shantawane": {
     "sig": "f72a04fc4dbc0a2060919f50",
@@ -4040,8 +4050,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "leaves:panama-elida-falda-1": {
     "sig": "9ba62d3cf8bc29f77c0e966d",
@@ -4066,11 +4076,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "leaves:bolivia-los-rodriguez": {
-    "sig": "7e398e2c2a955e6c5bcdaec6",
+    "sig": "9bebfcce4571619658c415d7",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -4092,8 +4102,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "leaves:ethiopia-guji-rasta": {
     "sig": "8c956d3b58590859818b0b25",
@@ -4118,8 +4128,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "leaves:kenya-gathaithi-aa-1": {
     "sig": "b416edba41b2ad97cc05d671",
@@ -4144,8 +4154,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "leaves:the-african-trio": {
     "sig": "664b7a8e05638e87043ba1d4",
@@ -4177,8 +4187,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "leaves:the-collection": {
     "sig": "83d698ed77780402fb647799",
@@ -4203,8 +4213,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "akito:中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー": {
     "sig": "f1527b60df32c114f5c1a09b",
@@ -4238,8 +4248,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "akito:中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー-1": {
     "sig": "bad9c194f0db85fb541de183",
@@ -4274,8 +4284,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "akito:中深煎り-aricha-heirloom-natural-アリーチャethiopia-コピー": {
     "sig": "570fd5688f431897db8b095e",
@@ -4308,8 +4318,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "akito:la-brazilia-ラ-ブラジリア-コロンビア150g浅煎り-コピー-1": {
     "sig": "d5f521e80f9a38d96ca2483d",
@@ -4342,8 +4352,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-13",
+    "used": "2026-12-12"
   },
   "akito:中深煎り-carlos-andres-soto-castilloカルロス-アンドレス-ソトcolombia-コピー": {
     "sig": "9fd81f633902d8d15b4852ab",
@@ -4377,8 +4387,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "akito:浅煎り-hermides-meneses-pink-bourbon-エルミデス-メネセスcolombia-コピー-2": {
     "sig": "7cdd9cac9d5c31b767a32ce7",
@@ -4413,8 +4423,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-14",
+    "used": "2026-12-12"
   },
   "akito:浅煎り-hermides-meneses-pink-bourbon-エルミデス-メネセスcolombia": {
     "sig": "67e24ca73e2f4574fbb07c1a",
@@ -4449,7 +4459,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "akito:エンダルカチュウ-150g深煎り": {
     "sig": "80377469e690af9a7ede605d",
@@ -4483,7 +4493,7 @@
       "grams": null
     },
     "page": "2026-11-28",
-    "used": "2026-11-28"
+    "used": "2026-12-12"
   },
   "akito:ドリップコーヒーバッグdrip-coffee-bag-10-bagのコピー-1": {
     "sig": "765edd4e42fb911d4448412a",
@@ -4508,8 +4518,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
-    "used": "2026-11-28"
+    "page": "2026-12-12",
+    "used": "2026-12-12"
   },
   "rec:happybag-coffee2027": {
     "sig": "8c558855aec16a118e0f49c7",
@@ -4540,7 +4550,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "rec:mikuji2027": {
     "sig": "e4110219413f46005799d8e5",
@@ -4568,7 +4578,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "rec:premium2027": {
     "sig": "2d4b356369643462177c8503",
@@ -4598,10 +4608,10 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-06"
   },
   "rec:recommended-coffee-3-gift-holiday": {
-    "sig": "c4e820e383f0bddad8e385f4",
+    "sig": "1feb5ca60afb1d3f8cc51d6c",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -4623,11 +4633,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:recommended-coffee-2-gift-holiday": {
-    "sig": "a1b7b310cd6d6ae64e55e97b",
+    "sig": "0285dc9e8efc53798a7d4c07",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -4651,11 +4661,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:ffty-5-brumas-typica-natural-costarica": {
-    "sig": "54b533721631bb0b5b78a796",
+    "sig": "ac96dbdc0f38862fdc551b3d",
     "spec": "b5fdf222d464f0def120b127",
     "data": {
       "is_coffee_beans": true,
@@ -4688,11 +4698,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:holiday-blend": {
-    "sig": "46cd184112526befbddde00c",
+    "sig": "8f281bc8808bc1f8770a5512",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -4719,11 +4729,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:los-palomos-del-sur-w-colombia": {
-    "sig": "cbf6c7e73c23f66af5828b18",
+    "sig": "334d52890f25b2eb7facd1c2",
     "spec": "b14dab56c521ee262105df94",
     "data": {
       "is_coffee_beans": true,
@@ -4752,11 +4762,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "rec:ardent-dembi-1-redhoney-ethiopia": {
-    "sig": "805af8e772e934d750fa4248",
+    "sig": "76d73e093100dd19abca26ed",
     "spec": "1ed158417d351d0d1209b7c7",
     "data": {
       "is_coffee_beans": true,
@@ -4788,11 +4798,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
   },
   "rec:ardent-idido-w-ethiopia": {
-    "sig": "a7ab4a041c00effc10c5f182",
+    "sig": "fcd4bf656e28b42fc86768bb",
     "spec": "7f493a974c3b1b4b8ef20819",
     "data": {
       "is_coffee_beans": true,
@@ -4821,8 +4831,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:rec-coffee-enjoy-set-coffeebag": {
     "sig": "d8d1f821f52c5def43efc302",
@@ -4853,10 +4863,10 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "rec:blend-2-set": {
-    "sig": "819f9fca3c2388073982be35",
+    "sig": "ed8ddff25b5de93cac6dbabc",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -4878,11 +4888,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:pastry-assort2023": {
-    "sig": "e42f9dde9a92c955a450ffc1",
+    "sig": "47ba97bc8887f2f73ae29c0b",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -4907,11 +4917,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:pastry-petit-gift": {
-    "sig": "a2036defa13b6961b2c21267",
+    "sig": "a842b37f56a4448fb9d8296b",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -4936,8 +4946,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:trial-set": {
     "sig": "91b7909c5b1784c189ab6ecf",
@@ -4967,10 +4977,10 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "rec:decaf-ethiopia": {
-    "sig": "919dfaa35c6526ae258d2140",
+    "sig": "dafdbb914cf5a168ad963eb3",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -4998,11 +5008,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:almond-sable": {
-    "sig": "a4bbe6ad86875b843422a2d5",
+    "sig": "b07d85847baa2998d87e45dd",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5024,11 +5034,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:tea-nuts-pound": {
-    "sig": "81b1f770572597873ef6bca4",
+    "sig": "74f4223f1db7c2e82317d123",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5054,11 +5064,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:chestnut-pound": {
-    "sig": "4c26ac7616a53818884c83ea",
+    "sig": "ef1ff1e4b1809a0e79b8b393",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5080,11 +5090,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:lemon-pound": {
-    "sig": "5452c51b3c4a65472352dc01",
+    "sig": "4df1c40bc1df73a0bb4093e6",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5106,11 +5116,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:fruits-caramel-pound": {
-    "sig": "8196b47363655c07c5c9a2af",
+    "sig": "fcf2a049583c0b3c91b816b4",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5132,11 +5142,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:financier": {
-    "sig": "18a7a160ca5cdad8ddadd78c",
+    "sig": "0b8b0f0786b85a99cd13801b",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5158,11 +5168,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:cafeaulaitbase-pastry-gift-2023": {
-    "sig": "879e94dad02fea5440ff0c04",
+    "sig": "d88aca121c8a86914d880460",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5187,11 +5197,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:3-cafe-au-lait-base-gift": {
-    "sig": "d10b0ecab31713356472d2c8",
+    "sig": "f9c2b0e0a508fde16ccb5434",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5213,11 +5223,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:cafe-au-lait-base": {
-    "sig": "2872b2591cc313f5e9f81482",
+    "sig": "5d5c4fd69ec83bfae4889cd3",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5239,11 +5249,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:lattemonaka": {
-    "sig": "6f38cf0a1fb251221c34a2d6",
+    "sig": "6f26aa1c8cbb47bc9a724707",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5265,8 +5275,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-08",
+    "used": "2026-12-08"
   },
   "rec:shopper": {
     "sig": "a8ebcb610378aa425e8ab234",
@@ -5292,10 +5302,10 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "rec:gift-blend-3types-set": {
-    "sig": "f471a99b05a21ae13364302d",
+    "sig": "1f55d00ec7907090ea18586a",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5317,11 +5327,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:lucy-blend": {
-    "sig": "1c3272c4515ef2e496c43740",
+    "sig": "ac4376127a6dda7e2f85e4ce",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -5343,11 +5353,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:geisha-blend": {
-    "sig": "7b3c52d3c4e60fd56311dc4c",
+    "sig": "0d6f200db620f14513acdd9b",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -5375,11 +5385,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:hakata-blend": {
-    "sig": "865e30dd182a0f2bab70a1b6",
+    "sig": "b44b725af22c0607cdfbe411",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -5405,11 +5415,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "rec:kissa-blend": {
-    "sig": "2844bb16cab10664ff935251",
+    "sig": "5591914ec4e97c993a73eb0d",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -5434,8 +5444,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-01",
+    "used": "2026-12-08"
   },
   "paddlers:kenya-kiangai-wet-mill-150g-5-3oz": {
     "sig": "c57c9b2ba42bb32dceab4ee7",
@@ -5469,8 +5479,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "paddlers:costa-rica-ivan-gutierrez-150g-5-3oz": {
     "sig": "ec54fab5d2189a90ccf973b4",
@@ -5503,8 +5513,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "paddlers:himekuri-calendar-2027-2": {
     "sig": "5efbd077b411e210a6ff1a14",
@@ -5530,7 +5540,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-06"
   },
   "paddlers:ethiopia-worka-sakaro-ripe-cherry-150g-5-3oz": {
     "sig": "21efb984b5c0cee206c9febc",
@@ -5562,8 +5572,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "paddlers:big-p-t-shirt-kids-saxe-blue-1": {
     "sig": "8df2596eec29a560bb323e79",
@@ -5589,7 +5599,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "paddlers:big-p-t-shirt-kids": {
     "sig": "9a7683e435fc49e1f974ca56",
@@ -5614,8 +5624,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "paddlers:lou-glass": {
     "sig": "b4e628ba298ae64ab68e9585",
@@ -5641,7 +5651,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "paddlers:brown-duck-blend-150g-5-3oz": {
     "sig": "08b89f63a6670a8e73dfd33c",
@@ -5670,8 +5680,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "paddlers:colombia-santuario-bourbon-150g-5-3oz": {
     "sig": "6f4887b11210eb2e6ef81d21",
@@ -5705,7 +5715,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "paddlers:lou-drip-box": {
     "sig": "c879b41e31b133e68729671f",
@@ -5731,7 +5741,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "paddlers:big-p-tyvek-picnic-mat": {
     "sig": "b8434823b54703e1381a719a",
@@ -5757,7 +5767,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s353": {
     "sig": "ef941fd05fba5d0a145113c6",
@@ -5787,10 +5797,10 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s215824": {
-    "sig": "af093f125a2eb0db7ea5ab56",
+    "sig": "9a0d94d8bd00970c5f6d145b",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5819,11 +5829,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-06",
+    "used": "2026-12-13"
   },
   "bluebottle:s231529": {
-    "sig": "70e3fcbcdb65f310df76bf77",
+    "sig": "7c939b96842bfdbe5419b6bb",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5851,11 +5861,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-06",
+    "used": "2026-12-06"
   },
   "bluebottle:s231526": {
-    "sig": "2dfe810abffc1feeebe3ea19",
+    "sig": "b281d8d510fe7231657e00b6",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5883,11 +5893,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-06",
+    "used": "2026-12-06"
   },
   "bluebottle:c231296": {
-    "sig": "deda09abbdbf2be6237ab54f",
+    "sig": "ba6dd5f0f5170288a0b2370d",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -5915,11 +5925,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-06",
+    "used": "2026-12-06"
   },
   "bluebottle:c231302": {
-    "sig": "dc1c5a5914d3a9382a71c6de",
+    "sig": "9e5909f1443410882317d6de",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -5945,11 +5955,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-06",
+    "used": "2026-12-06"
   },
   "bluebottle:c231290": {
-    "sig": "dbe0a78c0b22bae320f966cc",
+    "sig": "23f9fee34d670d3ca540646c",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -5975,8 +5985,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-06",
+    "used": "2026-12-13"
   },
   "bluebottle:s230655": {
     "sig": "a0472b778a2708b10d1aa652",
@@ -6005,7 +6015,7 @@
     "used": "2026-11-28"
   },
   "bluebottle:s230653": {
-    "sig": "e4ea8508f39854b7a28f4dd2",
+    "sig": "c20f253b9dbe477108566fff",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -6034,11 +6044,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-05",
+    "used": "2026-12-12"
   },
   "bluebottle:s230654": {
-    "sig": "7b177bda24ea12810d74d2a5",
+    "sig": "43876d66e2c8ef67f0b1d100",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -6060,11 +6070,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-05",
+    "used": "2026-12-12"
   },
   "bluebottle:s230647": {
-    "sig": "c6c2f50e1a0d83584b865d26",
+    "sig": "710b1aaab1a13ce21dbef306",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -6093,11 +6103,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-05",
+    "used": "2026-12-12"
   },
   "bluebottle:s230642": {
-    "sig": "baeeeb7da4dd0a134e8642f3",
+    "sig": "e4c6bf1bb5b64e834fda9b0e",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -6126,11 +6136,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-05",
+    "used": "2026-12-12"
   },
   "bluebottle:g230463": {
-    "sig": "be575bfff39af7f4ba981ba6",
+    "sig": "1c0fcbf94e9b9bd9f84bf880",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -6152,8 +6162,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-05",
+    "used": "2026-12-12"
   },
   "bluebottle:c231051": {
     "sig": "2633dacfabfe25a4526aaa41",
@@ -6187,8 +6197,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:s246": {
     "sig": "6f5d36328c09ab64528d3d48",
@@ -6213,8 +6223,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "bluebottle:s358": {
     "sig": "75c64876cbe6462e810604b1",
@@ -6244,7 +6254,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:g208527": {
     "sig": "b280655ed37aa0dbb0b38df5",
@@ -6305,8 +6315,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:s229902": {
     "sig": "da7d09f460057784e872e678",
@@ -6366,7 +6376,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s229896": {
     "sig": "4a551b6d16e7dc5d52244e09",
@@ -6396,7 +6406,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s229919": {
     "sig": "1a70252e1f4dd4ef054be3e0",
@@ -6486,7 +6496,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:c225205": {
     "sig": "5d0a96cc4ba59de5bb95669d",
@@ -6515,8 +6525,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:g313": {
     "sig": "0748686f400d88de3bb42345",
@@ -6568,7 +6578,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s404": {
     "sig": "fcef9738fef2f2fe43f5933f",
@@ -6600,7 +6610,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s402": {
     "sig": "a035812799387dc341c5a819",
@@ -6630,7 +6640,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s348": {
     "sig": "af6aac66e36ddea3ffd08161",
@@ -6827,7 +6837,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s334": {
     "sig": "2a74c96bd6189e7bdad75b1e",
@@ -6860,7 +6870,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:g330": {
     "sig": "ff04f2c803ce05696e3fa666",
@@ -6946,7 +6956,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s251": {
     "sig": "7af17c08cb79d1889eae0d6f",
@@ -6975,8 +6985,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "bluebottle:s347": {
     "sig": "6ae92d14c068ac9b2687c2c5",
@@ -7005,8 +7015,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "bluebottle:g223": {
     "sig": "c268ae807d941bab924571f4",
@@ -7032,7 +7042,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s345": {
     "sig": "25d8e15b0678fa78e284eeac",
@@ -7061,8 +7071,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:c241": {
     "sig": "0ac9bb44ba325aa8971483d4",
@@ -7092,7 +7102,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:g201": {
     "sig": "b9023cf8c10e7d01ef2cfe35",
@@ -7118,7 +7128,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s320": {
     "sig": "78d17730f8ed4c243c658dde",
@@ -7174,7 +7184,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s293": {
     "sig": "43d5b5563d5d37b1af57d5ac",
@@ -7203,8 +7213,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "bluebottle:c001": {
     "sig": "146c53b8294af417db9566b4",
@@ -7235,8 +7245,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "bluebottle:c002": {
     "sig": "f02982a9726ab402f47a4732",
@@ -7265,8 +7275,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:c004": {
     "sig": "915402641767bdc9d8ed6afc",
@@ -7296,7 +7306,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:c003": {
     "sig": "8f3f4fb862f84ff055cb4e37",
@@ -7325,8 +7335,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:c076": {
     "sig": "3b3f9a3b39d958f539032859",
@@ -7355,8 +7365,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:s289": {
     "sig": "4898aa1c9533a776657c0741",
@@ -7386,7 +7396,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:c154": {
     "sig": "abe9a4e8cb3f0b631ca8a650",
@@ -7415,8 +7425,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "bluebottle:s048": {
     "sig": "c00f80ea626909b36f0743ff",
@@ -7441,8 +7451,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   },
   "bluebottle:s006": {
     "sig": "5c3e48c762b4cddb7b563f1b",
@@ -7472,7 +7482,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s074": {
     "sig": "a7697b228c7226582f71431f",
@@ -7498,7 +7508,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s242": {
     "sig": "b5c5c4eb72788c7706f2b6c0",
@@ -7528,7 +7538,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s374": {
     "sig": "01a518aaaa27c2ffd94f7c9e",
@@ -7588,7 +7598,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s371": {
     "sig": "e2c6df616a563653c5efa9fb",
@@ -7617,8 +7627,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:g327": {
     "sig": "da3ed84fd592d686a0875caa",
@@ -7674,7 +7684,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s360": {
     "sig": "7017cd003b556b45e6bedeab",
@@ -7703,8 +7713,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:s359": {
     "sig": "911829e5dd141979147a8ea2",
@@ -7764,17 +7774,17 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s342": {
-    "sig": "518934bcefab383f72b5010b",
+    "sig": "5b3ec7806bd0a7b64b16fef8",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
       "single_origin": true,
       "sold_out": false,
       "product_name": null,
-      "country": "コロンビア",
+      "country": "メキシコ",
       "region": null,
       "maker": null,
       "maker_kind": null,
@@ -7793,18 +7803,18 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "bluebottle:s343": {
-    "sig": "b9ccb6b952ea0f38adefd0d1",
+    "sig": "7e4a6a7aecea2c43104362ca",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
       "single_origin": true,
       "sold_out": false,
       "product_name": null,
-      "country": "コロンビア",
+      "country": "メキシコ",
       "region": null,
       "maker": null,
       "maker_kind": null,
@@ -7823,18 +7833,18 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "bluebottle:s341": {
-    "sig": "c05bb990cb93cae0e660e20d",
+    "sig": "4d96a5a59485844705ba07c1",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
       "single_origin": true,
       "sold_out": false,
       "product_name": null,
-      "country": "コロンビア",
+      "country": "メキシコ",
       "region": null,
       "maker": null,
       "maker_kind": null,
@@ -7853,18 +7863,18 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "bluebottle:s344": {
-    "sig": "53acc1bbafd6b9c7192d9ee0",
+    "sig": "c670181386b58fd76574d6e7",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
       "single_origin": true,
       "sold_out": false,
       "product_name": null,
-      "country": "コロンビア",
+      "country": "メキシコ",
       "region": null,
       "maker": null,
       "maker_kind": null,
@@ -7883,8 +7893,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-11",
+    "used": "2026-12-11"
   },
   "bluebottle:c255": {
     "sig": "831778c3e86c1179b630e87b",
@@ -7914,7 +7924,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:s336": {
     "sig": "f6434868a60d837c137b97ba",
@@ -7940,7 +7950,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:g316": {
     "sig": "5c330995fc5a962ef1b7a019",
@@ -7966,7 +7976,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:g004": {
     "sig": "e56426f7e0ad5fa130d401aa",
@@ -8021,8 +8031,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
-    "used": "2026-11-29"
+    "page": "2026-12-14",
+    "used": "2026-12-13"
   },
   "bluebottle:c225": {
     "sig": "c1a906706072fb65e047343a",
@@ -8048,7 +8058,7 @@
       "grams": null
     },
     "page": "2026-11-29",
-    "used": "2026-11-29"
+    "used": "2026-12-13"
   },
   "bluebottle:g231": {
     "sig": "54419c51d94028f52545d59c",
@@ -8264,10 +8274,10 @@
       "grams": null
     },
     "page": "2026-11-30",
-    "used": "2026-11-30"
+    "used": "2026-12-14"
   },
   "fuglen:aa-thimu-kenya-1": {
-    "sig": "421dca3eac4765e8e4e45fae",
+    "sig": "973b34538f0eac8a22069938",
     "spec": "2980607312c1bb496a383f3b",
     "data": {
       "is_coffee_beans": true,
@@ -8301,7 +8311,1047 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-30",
-    "used": "2026-11-30"
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "woodberry:limited-set02": {
+    "sig": "1ff90dfd7145572f2a8aeb94",
+    "spec": "8f83f1282b4a31a42d571714",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": false,
+      "sold_out": false,
+      "product_name": null,
+      "country": "エルサルバドル",
+      "region": "アロテペック・メタパン",
+      "maker": "トレスポソス農園",
+      "maker_kind": "農園",
+      "producer": "アルマンド・グァルダード&ロサーナ・グァルダード",
+      "station": null,
+      "varieties": [
+        "パカマラ"
+      ],
+      "process_groups": [
+        "ハニー",
+        "アナエロビック"
+      ],
+      "process_note": "アナエロビック・ブラックハニー",
+      "altitude": "1,650m",
+      "roast": "浅煎り",
+      "notes": [
+        "チョコレート",
+        "ナッツ",
+        "キャラメル",
+        "ミルクチョコレート",
+        "ブラックベリー"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-01"
+  },
+  "woodberry:limited-set01": {
+    "sig": "e56e5060266bca3f48620bf7",
+    "spec": "8f83f1282b4a31a42d571714",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "エルサルバドル",
+      "region": "アロテペック・メタパン",
+      "maker": "トレスポソス農園",
+      "maker_kind": "農園",
+      "producer": "アルマンド・グァルダード&ロサーナ・グァルダード",
+      "station": null,
+      "varieties": [
+        "パカマラ"
+      ],
+      "process_groups": [
+        "ハニー",
+        "アナエロビック"
+      ],
+      "process_note": "アナエロビック・ブラックハニー",
+      "altitude": "1,650m",
+      "roast": "浅煎り",
+      "notes": [
+        "オレンジ",
+        "アプリコット",
+        "プラム",
+        "トロピカルフルーツ",
+        "シトラス",
+        "チェリー"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-01"
+  },
+  "woodberry:la-palma-y-el-tucan_g": {
+    "sig": "137af4fa7a5340d830b9c923",
+    "spec": "327884bfb2e201e4118ce7e8",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コロンビア",
+      "region": "クンディナマルカ",
+      "maker": "ラ・パルマ・イ・エル・トゥカン",
+      "maker_kind": "農園",
+      "producer": "フェリペ・サルディ、エリサ・マリア",
+      "station": null,
+      "varieties": [
+        "ゲイシャ"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": "微生物が引き出す香りの可能性",
+      "altitude": "1,730–1,770m",
+      "roast": "浅煎り",
+      "notes": [
+        "フローラル",
+        "ハーブ",
+        "りんご",
+        "グレープ",
+        "ジャスミン",
+        "ベルガモット"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-01"
+  },
+  "woodberry:tres-pozos_p_bh": {
+    "sig": "4d9043622b75e33cde359392",
+    "spec": "8f83f1282b4a31a42d571714",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "エルサルバドル",
+      "region": "アロテペック・メタパン",
+      "maker": "トレスポソス農園",
+      "maker_kind": "農園",
+      "producer": "アルマンド・グァルダード&ロサーナ・グァルダード",
+      "station": null,
+      "varieties": [
+        "パカマラ"
+      ],
+      "process_groups": [
+        "ハニー",
+        "アナエロビック"
+      ],
+      "process_note": "アナエロビック・ブラックハニー",
+      "altitude": "1,650m",
+      "roast": "浅煎り",
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-08"
+  },
+  "woodberry:la-natura_w_dw": {
+    "sig": "72c5b1fb8d3e3ed28f3ae635",
+    "spec": "7ba0f6c985e8d21d34f276f9",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コロンビア",
+      "region": "ウイラ",
+      "maker": "ラ・ナチュラ農園",
+      "maker_kind": "農園",
+      "producer": "フェリペ・オスピナ",
+      "station": null,
+      "varieties": [
+        "ウシュウシュ"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": "ダイナミックウォッシュド",
+      "altitude": "2,250m",
+      "roast": "浅煎り",
+      "notes": [
+        "フローラル",
+        "レモン",
+        "チェリー",
+        "プラム",
+        "はちみつ",
+        "ブラウンシュガー"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-01"
+  },
+  "rec:caxambu-arara-natural-brazil": {
+    "sig": "8bac661e8e23c221dce0c1df",
+    "spec": "624a82cd85ba798fd81ec3fa",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ブラジル",
+      "region": "トレス・ポンタス、南ミナス地域",
+      "maker": "カシャンブ農園",
+      "maker_kind": "農園",
+      "producer": "カルメン・ルシア・チャベス・ブリート",
+      "station": null,
+      "varieties": [
+        "アララ"
+      ],
+      "process_groups": [
+        "ナチュラル"
+      ],
+      "process_note": "ナチュラル(バンガコーヒープロセス)",
+      "altitude": "970m",
+      "roast": "中煎り",
+      "notes": [
+        "チェリー",
+        "オレンジ",
+        "シトラス"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-08"
+  },
+  "rec:bella-elizabeth-natural-guatemala": {
+    "sig": "d36be28486c3c25dfbf63cba",
+    "spec": "8a5eef78c4fee1d5f53cf380",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "グアテマラ",
+      "region": "ウエウエテナンゴ県、ウニオン カンティニル",
+      "maker": "ベジャ エリザベス",
+      "maker_kind": "農園",
+      "producer": "エルウィン ウンベルト アルゲタ エレラ",
+      "station": null,
+      "varieties": [
+        "ブルボン",
+        "カトゥーラ"
+      ],
+      "process_groups": [
+        "ナチュラル"
+      ],
+      "process_note": null,
+      "altitude": "1,460m",
+      "roast": "中煎り",
+      "notes": [
+        "マンダリン",
+        "オレンジ",
+        "チェリー",
+        "レモン",
+        "クッキー"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "rec:janson-geisha-panama-184": {
+    "sig": "bc48a2dd8e1ab1bb6a425324",
+    "spec": "4e5532bda040830eb63de5fd",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "パナマ",
+      "region": "チリキ県、ボルカン地区",
+      "maker": "ハシエンダ・カフェタレーラ ジャンソン・コーヒー",
+      "maker_kind": "農園",
+      "producer": "ジャンソンファミリー",
+      "station": null,
+      "varieties": [
+        "ゲイシャ"
+      ],
+      "process_groups": [
+        "ナチュラル"
+      ],
+      "process_note": null,
+      "altitude": "1,400m",
+      "roast": "中煎り",
+      "notes": [
+        "カシス",
+        "グレープ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-08"
+  },
+  "bluebottle:g214": {
+    "sig": "fa9b5e54d5b5fe4a7470ce9b",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [
+        "ハニー"
+      ],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-08"
+  },
+  "bluebottle:g172": {
+    "sig": "d14f1385a386d7719162e00e",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [
+        "ドライフルーツ",
+        "ナッツ",
+        "クランベリー",
+        "はちみつ",
+        "アーモンド",
+        "シナモン"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-01",
+    "used": "2026-12-08"
+  },
+  "lightup:testroast": {
+    "sig": "892edcac6e47de3214f003f4",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-02",
+    "used": "2026-12-13"
+  },
+  "onibus:kenya-gathaithi-aa": {
+    "sig": "f5ce47e17730f2256ec836f1",
+    "spec": "4ba28860291b9162f830ad94",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ケニア",
+      "region": "ニエリ",
+      "maker": "ガタイティコーヒーファクトリー",
+      "maker_kind": "精製所",
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ルイル11",
+        "SL28",
+        "バティアン",
+        "エスエル28"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,720m",
+      "roast": null,
+      "notes": [
+        "みかん",
+        "びわ",
+        "紅茶のような飲みごごち"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-05",
+    "used": "2026-12-12"
+  },
+  "rec:stollen": {
+    "sig": "85a40df7b6f54f8d68c9c2a7",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [
+        "オレンジ",
+        "アーモンド",
+        "カシューナッツ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-05",
+    "used": "2026-12-05"
+  },
+  "glitch:colombia-hula-bella-alejandria": {
+    "sig": "313922cdf389aff551ace65c",
+    "spec": "8a251b67f5f05cfde91a8465",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コロンビア",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ"
+      ],
+      "process_groups": [
+        "ハニー"
+      ],
+      "process_note": "レッドハニー",
+      "altitude": "1,400–2,000m",
+      "roast": null,
+      "notes": [
+        "タンジェリン",
+        "はちみつ",
+        "White Flowers",
+        "紅茶"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "glitch:colombia-quindio-el-placer": {
+    "sig": "cb3bcde224e195b9485e7686",
+    "spec": "ad2586c3e61f7fa4c32ad06b",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コロンビア",
+      "region": "キンディオ",
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ"
+      ],
+      "process_groups": [
+        "ハニー"
+      ],
+      "process_note": "ホワイトハニー",
+      "altitude": "1,750–2,000m",
+      "roast": null,
+      "notes": [
+        "ベルガモット",
+        "オレンジ",
+        "レモングラス"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "glitch:honduras-lempira-la-cascada-coe-1": {
+    "sig": "73b6579305b8e3a31b9af248",
+    "spec": "2ad85cd735c9874da68abd68",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ホンジュラス",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ティピカ"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,700m",
+      "roast": null,
+      "notes": [
+        "オレンジ",
+        "Red Currant",
+        "ハーブ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "glitch:colombia-huila-el-diviso-ombligon": {
+    "sig": "70f75e93601cc1e877fd8cdb",
+    "spec": "d679453178c1597f7dbaa6de",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コロンビア",
+      "region": "ウイラ",
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "Ombligon"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,850m",
+      "roast": null,
+      "notes": [
+        "クランベリー",
+        "パイナップル",
+        "Banana"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "lightup:chelchele-tariku-ethiopia-2026": {
+    "sig": "5ecc711b13a4901c26a77c1f",
+    "spec": "c7ee48f790155632721ad8d5",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "エチオピア",
+      "region": "Banko Chelchele、Gedeb、ゲデオ",
+      "maker": "Tariku Mengesha",
+      "maker_kind": "生産者",
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "74112"
+      ],
+      "process_groups": [
+        "ナチュラル"
+      ],
+      "process_note": null,
+      "altitude": "2,020–2,100m",
+      "roast": null,
+      "notes": [
+        "オレンジ",
+        "白桃"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-07",
+    "used": "2026-12-14"
+  },
+  "glitch:guatemala-huehuetenango-finca-rosma-geisha": {
+    "sig": "3b155c82b9e1849a483fe18e",
+    "spec": "d4dbde3f82f605bc778f59a2",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "グアテマラ",
+      "region": "ウエウエテナンゴ",
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "エチオピア原種"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,494–1,829m",
+      "roast": null,
+      "notes": [
+        "タンジェリン",
+        "はちみつ",
+        "White Flowers",
+        "紅茶"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "glitch:ethiopia-guji-ana-sora": {
+    "sig": "65480ecf50f3e33fb84fd6b0",
+    "spec": "4e194889a81ec219ab4f583c",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "エチオピア",
+      "region": "グジ",
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "エチオピア原種"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": "Enzyme Washed",
+      "altitude": "1,900–2,350m",
+      "roast": null,
+      "notes": [
+        "ピーチ",
+        "烏龍茶",
+        "紅茶",
+        "ライチ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "fuglen:yonal-fernandez-peru": {
+    "sig": "998519df93f4ac2421fbd0d4",
+    "spec": "62190dfba978b2ad400cd67a",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ペルー",
+      "region": "Cajamarca > Jaén > Colasay",
+      "maker": "ラ・マンダリーナ",
+      "maker_kind": "農園",
+      "producer": "ヨナル・フェルナンデス",
+      "station": null,
+      "varieties": [
+        "カトゥーラ"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,900m",
+      "roast": null,
+      "notes": [
+        "プラム",
+        "Marmalade",
+        "レーズン",
+        "カカオ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-08",
+    "used": "2026-12-08"
+  },
+  "woodberry:maguta-estate-diamond": {
+    "sig": "1e3bf859b4e06aaaf3c40e20",
+    "spec": "7d3582a0785331116254f408",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ケニア",
+      "region": "ニエリ",
+      "maker": "マグタ・エステート",
+      "maker_kind": "農園",
+      "producer": "デイビッド・ンギブイニ",
+      "station": null,
+      "varieties": [
+        "SL28",
+        "SL34"
+      ],
+      "process_groups": [
+        "ウォッシュト",
+        "特殊発酵"
+      ],
+      "process_note": null,
+      "altitude": "1,650–1,800m",
+      "roast": "浅煎り",
+      "notes": [
+        "プラム",
+        "モラセス"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-08",
+    "used": "2026-12-08"
+  },
+  "leaves:brazil-darerra": {
+    "sig": "a0525fc5647ca78d2df0bdff",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ブラジル",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "akito:中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー-2": {
+    "sig": "ea3700474c639c29151f291c",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ペルー",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ",
+        "パカス",
+        "74158"
+      ],
+      "process_groups": [
+        "ウォッシュト",
+        "ハニー"
+      ],
+      "process_note": null,
+      "altitude": null,
+      "roast": "浅煎り",
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "rec:recommended-coffee-3-gift-newyear": {
+    "sig": "c863fc7e59e9062a3b0275f3",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": false,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "rec:recommended-coffee-2-gift-newyear": {
+    "sig": "dcabb8ba60107a8c2b3c245c",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": false,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ"
+      ],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "rec:newyear-blend": {
+    "sig": "a73338068a2af95049bc0ccf",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": false,
+      "sold_out": false,
+      "product_name": null,
+      "country": "グアテマラ",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": "中煎り",
+      "notes": [
+        "グレープフルーツ",
+        "シトラス",
+        "トロピカルフルーツ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-10",
+    "used": "2026-12-10"
+  },
+  "lightup:baristaschool-shimokitazawa": {
+    "sig": "7fdba3d4a363586f9311d75f",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "leaves:osechi-set": {
+    "sig": "3997c0cb43bca230d934f85c",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "パナマ",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ",
+        "ラウリーナ",
+        "74158"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "bluebottle:c232930": {
+    "sig": "c0bbe99e6ef61163850dcfff",
+    "spec": "34ef11ec6cfbaf7dcfce0ed5",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "イエメン",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ケント"
+      ],
+      "process_groups": [],
+      "process_note": "アルケミー",
+      "altitude": "1,900–2,100m",
+      "roast": null,
+      "notes": [
+        "漬け込んだチェリー",
+        "ジャスミン",
+        "ダークチョコレート"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-11",
+    "used": "2026-12-11"
+  },
+  "akito:home-party-box-by-akito-coffee": {
+    "sig": "0f05f61543183ac6bfbb2400",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-12",
+    "used": "2026-12-12"
+  },
+  "lightup:kiunyu-kenya": {
+    "sig": "30e66155c0fbc822eb1184a3",
+    "spec": "d4d8d2033c33e3bac0d81a0b",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ケニア",
+      "region": "Gichugu、キリニャガ",
+      "maker": "Kiunyu Factory",
+      "maker_kind": "精製所",
+      "producer": "Smallholders",
+      "station": null,
+      "varieties": [
+        "SL28",
+        "SL34",
+        "ルイル11",
+        "バティアン"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,644m",
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-13",
+    "used": "2026-12-13"
   }
 }
