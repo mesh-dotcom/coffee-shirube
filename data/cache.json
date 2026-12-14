@@ -4158,7 +4158,7 @@
     "used": "2026-12-12"
   },
   "leaves:the-african-trio": {
-    "sig": "664b7a8e05638e87043ba1d4",
+    "sig": "98b63c5be4e694fcd7498d06",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -4173,9 +4173,8 @@
       "station": null,
       "varieties": [
         "エチオピア原種",
-        "ルイル11",
         "SL28",
-        "バティアン"
+        "SL34"
       ],
       "process_groups": [
         "ウォッシュト"
@@ -4188,7 +4187,7 @@
       "grams": null
     },
     "page": "2026-12-14",
-    "used": "2026-12-12"
+    "used": "2026-12-14"
   },
   "leaves:the-collection": {
     "sig": "83d698ed77780402fb647799",
@@ -5253,7 +5252,7 @@
     "used": "2026-12-08"
   },
   "rec:lattemonaka": {
-    "sig": "6f26aa1c8cbb47bc9a724707",
+    "sig": "9bf1ecea4379ff988624ce75",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5275,8 +5274,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-08",
-    "used": "2026-12-08"
+    "page": "2026-12-14",
+    "used": "2026-12-14"
   },
   "rec:shopper": {
     "sig": "a8ebcb610378aa425e8ab234",
@@ -8723,7 +8722,7 @@
     "used": "2026-12-12"
   },
   "rec:stollen": {
-    "sig": "85a40df7b6f54f8d68c9c2a7",
+    "sig": "8a8925093ac82578fed63c7c",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -8749,8 +8748,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-05",
-    "used": "2026-12-05"
+    "page": "2026-12-14",
+    "used": "2026-12-14"
   },
   "glitch:colombia-hula-bella-alejandria": {
     "sig": "313922cdf389aff551ace65c",
@@ -9353,5 +9352,57 @@
     },
     "page": "2026-12-13",
     "used": "2026-12-13"
+  },
+  "leaves:kenya-karindundu-aa": {
+    "sig": "08810c98d9a9f1ead6574897",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ケニア",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-14",
+    "used": "2026-12-14"
+  },
+  "rec:onenga-set": {
+    "sig": "9b322b8defbc7ac980a25b95",
+    "spec": "",
+    "data": {
+      "is_coffee_beans": false,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": null,
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": null,
+      "roast": null,
+      "notes": [],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-14",
+    "used": "2026-12-14"
   }
 }

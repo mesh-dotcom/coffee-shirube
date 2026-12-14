@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T15:07:42.736Z",
+  "generatedAt": "2026-12-14T07:19:21.149Z",
   "contact": "https://github.com/mesh-dotcom/coffee-shirube/issues",
   "shops": {
     "lightup": {
@@ -547,31 +547,6 @@
       "checkedAt": "2026-12-14"
     },
     {
-      "id": "glitch:el-salvador",
-      "shop": "glitch",
-      "name": "El Salvador Santa Ana San Andres (COE#1)",
-      "url": "https://shop.glitchcoffee.com/products/el-salvador",
-      "country": "エルサルバドル",
-      "varieties": [
-        "ゲイシャ"
-      ],
-      "processGroups": [
-        "ナチュラル",
-        "アナエロビック"
-      ],
-      "processNote": "アナエロビックナチュラル",
-      "altitude": "1,600m",
-      "notes": [
-        "グアバ",
-        "マンダリン",
-        "赤りんご"
-      ],
-      "price": 7200,
-      "grams": 50,
-      "firstSeen": "2026-12-09",
-      "checkedAt": "2026-12-14"
-    },
-    {
       "id": "glitch:colombia-quindio-la-sirena-pineapple-honey",
       "shop": "glitch",
       "name": "Colombia Quindio La Sirena \"Pineapple Honey\"",
@@ -956,34 +931,6 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-25",
-      "checkedAt": "2026-12-14"
-    },
-    {
-      "id": "fuglen:yonal-fernandez-peru",
-      "shop": "fuglen",
-      "name": "YONAL FERNANDEZ ESPRESSO / PERU",
-      "url": "https://fuglencoffee.jp/products/yonal-fernandez-peru",
-      "country": "ペルー",
-      "region": "Cajamarca > Jaén > Colasay",
-      "maker": "ラ・マンダリーナ",
-      "makerKind": "農園",
-      "producer": "ヨナル・フェルナンデス",
-      "varieties": [
-        "カトゥーラ"
-      ],
-      "processGroups": [
-        "ウォッシュト"
-      ],
-      "altitude": "1,900m",
-      "notes": [
-        "プラム",
-        "Marmalade",
-        "レーズン",
-        "カカオ"
-      ],
-      "price": 2770,
-      "grams": 200,
-      "firstSeen": "2026-12-08",
       "checkedAt": "2026-12-14"
     },
     {
@@ -1613,6 +1560,18 @@
       "checkedAt": "2026-12-14"
     },
     {
+      "id": "leaves:kenya-karindundu-aa",
+      "shop": "leaves",
+      "name": "Kenya Karindundu AA",
+      "url": "https://shop.leavescoffee.jp/products/kenya-karindundu-aa",
+      "country": "ケニア",
+      "price": 2200,
+      "grams": 100,
+      "from": true,
+      "firstSeen": "2026-12-14",
+      "checkedAt": "2026-12-14"
+    },
+    {
       "id": "leaves:bolivia-los-rodriguez",
       "shop": "leaves",
       "name": "Bolivia Los Rodriguez",
@@ -1958,38 +1917,6 @@
         "シトラス"
       ],
       "price": 1380,
-      "grams": 100,
-      "from": true,
-      "firstSeen": "2026-12-01",
-      "checkedAt": "2026-12-14"
-    },
-    {
-      "id": "rec:bella-elizabeth-natural-guatemala",
-      "shop": "rec",
-      "name": "【もうすぐ終売】ベジャ・エリザベス ナチュラル / グアテマラ",
-      "url": "https://rec-coffee.com/products/bella-elizabeth-natural-guatemala",
-      "country": "グアテマラ",
-      "region": "ウエウエテナンゴ県、ウニオン カンティニル",
-      "maker": "ベジャ エリザベス",
-      "makerKind": "農園",
-      "producer": "エルウィン ウンベルト アルゲタ エレラ",
-      "varieties": [
-        "ブルボン",
-        "カトゥーラ"
-      ],
-      "processGroups": [
-        "ナチュラル"
-      ],
-      "altitude": "1,460m",
-      "roast": "中煎り",
-      "notes": [
-        "マンダリン",
-        "オレンジ",
-        "チェリー",
-        "レモン",
-        "クッキー"
-      ],
-      "price": 1560,
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-01",
