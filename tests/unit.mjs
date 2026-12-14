@@ -105,13 +105,13 @@ x = extractByRules({ name: 'グァテマラ エル・インヘルト | B店', te
 assert.deepEqual([x.country, x.product_name, x.price_yen, x.grams, x.sold_out], ['グアテマラ', 'グァテマラ エル・インヘルト', 1800, 200, true], 'Shopify 以外のページ');
 // 品種の区切り方：辞書にある名前を「・」で区切って書いたもの（ティモール・ハイブリッド）は、1つの品種として辞書の表記で読む。
 // つないでも辞書に無い並び（ブルボン・カトゥーラ）は、これまでどおり品種ごとに分ける
-const V = (value) => R('コロンビア サンプル', `<p>品種：${value}</p>`).varieties;
-assert.deepEqual(V('ティピカ、ティモール・ハイブリッド'), ['ティピカ', 'ティモールハイブリッド'], '「ティモール」と「ハイブリッド」に分けない');
-assert.deepEqual(V('ティピカ・ティモール・ハイブリッド'), ['ティピカ', 'ティモールハイブリッド'], '「・」で並べた中でも、辞書にある名前はつなぐ');
-assert.deepEqual(V('Typica, Timor Hybrid'), ['ティピカ', 'ティモールハイブリッド'], '英語で書いてあっても同じ表記');
-assert.deepEqual(V('ピンク・ブルボン'), ['ピンクブルボン'], '「ピンク」を品種にしない');
-assert.deepEqual(V('ブルボン・カトゥーラ・アララ'), ['ブルボン', 'カトゥーラ', 'アララ'], '辞書に無い品種も、並びは分ける');
-assert.deepEqual(V('エチオピア原種'), ['エチオピア原種']);
+const varietiesOf = (value) => R('コロンビア サンプル', `<p>品種：${value}</p>`).varieties;
+assert.deepEqual(varietiesOf('ティピカ、ティモール・ハイブリッド'), ['ティピカ', 'ティモールハイブリッド'], '「ティモール」と「ハイブリッド」に分けない');
+assert.deepEqual(varietiesOf('ティピカ・ティモール・ハイブリッド'), ['ティピカ', 'ティモールハイブリッド'], '「・」で並べた中でも、辞書にある名前はつなぐ');
+assert.deepEqual(varietiesOf('Typica, Timor Hybrid'), ['ティピカ', 'ティモールハイブリッド'], '英語で書いてあっても同じ表記');
+assert.deepEqual(varietiesOf('ピンク・ブルボン'), ['ピンクブルボン'], '「ピンク」を品種にしない');
+assert.deepEqual(varietiesOf('ブルボン・カトゥーラ・アララ'), ['ブルボン', 'カトゥーラ', 'アララ'], '辞書に無い品種も、並びは分ける');
+assert.deepEqual(varietiesOf('エチオピア原種'), ['エチオピア原種']);
 
 // 実際のお店の書き方に合わせた読み取り（中身は作りもの。書き方だけをまねている）
 // 1) 説明は文章だけで、仕様欄は商品ページにだけあるお店
