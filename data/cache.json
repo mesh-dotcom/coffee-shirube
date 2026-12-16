@@ -102,7 +102,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "lightup:el-sitio-colombia": {
@@ -310,7 +310,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "lightup:coffee-gift": {
     "sig": "2c9de43aeec740d55e0b0234",
@@ -1094,7 +1094,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-02",
+    "page": "2026-12-17",
     "used": "2026-12-16"
   },
   "onibus:el-salvador-fito-montiel-2026": {
@@ -1426,7 +1426,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "onibus:minor-figures-oatmilk": {
@@ -1452,7 +1452,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "onibus:decaf-ethiopia-sidamo-g2-mountain-water": {
@@ -1832,7 +1832,7 @@
     "used": "2026-11-28"
   },
   "lightup:店頭受取のご予約-コーヒー福袋2027": {
-    "sig": "726ff5528790d05806a7085e",
+    "sig": "90f2ed471b5403b655641165",
     "spec": "436947104874b1d3b30a0fdb",
     "data": {
       "is_coffee_beans": false,
@@ -1863,11 +1863,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-06",
-    "used": "2026-12-13"
+    "page": "2026-12-17",
+    "used": "2026-12-17"
   },
   "lightup:luckybag2027": {
-    "sig": "b03a28dceec80deb104d340a",
+    "sig": "610019ab83d55d80a7d6d4dd",
     "spec": "436947104874b1d3b30a0fdb",
     "data": {
       "is_coffee_beans": false,
@@ -1898,8 +1898,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-06",
-    "used": "2026-12-13"
+    "page": "2026-12-17",
+    "used": "2026-12-17"
   },
   "glitch:colombia-el-paraiso-lychee": {
     "sig": "21fd5783a9b6cb0b2aaa4e61",
@@ -1971,7 +1971,7 @@
     "used": "2026-12-15"
   },
   "fuglen:holiday-holiday-special-coffee-marysabel-caballero-moises-herrera": {
-    "sig": "d189719892755d030e51e52b",
+    "sig": "01b173924213384297b9eca1",
     "spec": "264f6f38af69ca46ece02986",
     "data": {
       "is_coffee_beans": true,
@@ -2003,8 +2003,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-13",
-    "used": "2026-12-13"
+    "page": "2026-12-17",
+    "used": "2026-12-17"
   },
   "fuglen:augusto-borges-espresso-brazil-1": {
     "sig": "b9e153e60a6cc088a55f4279",
@@ -2038,7 +2038,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-17",
     "used": "2026-12-15"
   },
   "fuglen:ab-kaguyu-kenya-1": {
@@ -2076,7 +2076,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "fuglen:los-yuc-guatemala": {
@@ -2151,7 +2151,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "fuglen:marysabel-caballero-moises-herrera-honduras": {
@@ -2296,7 +2296,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "fuglen:international-fuglen-coffee-club": {
     "sig": "d40a094d492c4d547708bdcb",
@@ -2321,7 +2321,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "fuglen:fuglen-coffee-club": {
@@ -2658,7 +2658,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "woodberry:mug01": {
@@ -2971,7 +2971,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "woodberry:sttoke-homecup": {
@@ -3031,7 +3031,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "woodberry:acaciahills_k_w": {
@@ -3596,7 +3596,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-17",
     "used": "2026-12-12"
   },
   "woodberry:kwf155": {
@@ -4632,7 +4632,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-17",
     "used": "2026-12-15"
   },
   "rec:recommended-coffee-2-gift-holiday": {
@@ -4728,7 +4728,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-17",
     "used": "2026-12-15"
   },
   "rec:los-palomos-del-sur-w-colombia": {
@@ -4762,7 +4762,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "rec:ardent-dembi-1-redhoney-ethiopia": {
     "sig": "76d73e093100dd19abca26ed",
@@ -4798,7 +4798,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "rec:ardent-idido-w-ethiopia": {
     "sig": "fcd4bf656e28b42fc86768bb",
@@ -4861,7 +4861,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "rec:blend-2-set": {
@@ -4887,7 +4887,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-17",
     "used": "2026-12-15"
   },
   "rec:pastry-assort2023": {
@@ -4916,7 +4916,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-17",
     "used": "2026-12-15"
   },
   "rec:pastry-petit-gift": {
@@ -4975,7 +4975,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "rec:decaf-ethiopia": {
@@ -5007,7 +5007,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-17",
     "used": "2026-12-15"
   },
   "rec:almond-sable": {
@@ -5326,7 +5326,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-17",
     "used": "2026-12-15"
   },
   "rec:lucy-blend": {
@@ -5649,7 +5649,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "paddlers:brown-duck-blend-150g-5-3oz": {
@@ -5765,7 +5765,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s353": {
@@ -5861,7 +5861,7 @@
       "grams": null
     },
     "page": "2026-12-06",
-    "used": "2026-12-06"
+    "used": "2026-12-17"
   },
   "bluebottle:s231526": {
     "sig": "b281d8d510fe7231657e00b6",
@@ -5893,7 +5893,7 @@
       "grams": null
     },
     "page": "2026-12-06",
-    "used": "2026-12-06"
+    "used": "2026-12-17"
   },
   "bluebottle:c231296": {
     "sig": "ba6dd5f0f5170288a0b2370d",
@@ -5925,7 +5925,7 @@
       "grams": null
     },
     "page": "2026-12-06",
-    "used": "2026-12-06"
+    "used": "2026-12-17"
   },
   "bluebottle:c231302": {
     "sig": "9e5909f1443410882317d6de",
@@ -5955,7 +5955,7 @@
       "grams": null
     },
     "page": "2026-12-06",
-    "used": "2026-12-06"
+    "used": "2026-12-17"
   },
   "bluebottle:c231290": {
     "sig": "23f9fee34d670d3ca540646c",
@@ -6374,7 +6374,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s229896": {
@@ -6494,7 +6494,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:c225205": {
@@ -6638,7 +6638,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s348": {
@@ -6868,7 +6868,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:g330": {
@@ -6954,7 +6954,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s251": {
@@ -7040,7 +7040,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s345": {
@@ -7126,7 +7126,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s320": {
@@ -7182,7 +7182,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s293": {
@@ -7772,7 +7772,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-17",
     "used": "2026-12-13"
   },
   "bluebottle:s342": {
@@ -8311,7 +8311,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "woodberry:limited-set02": {
     "sig": "1ff90dfd7145572f2a8aeb94",
@@ -8622,8 +8622,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
-    "used": "2026-12-08"
+    "page": "2026-12-17",
+    "used": "2026-12-17"
   },
   "bluebottle:g172": {
     "sig": "d14f1385a386d7719162e00e",
@@ -8655,8 +8655,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
-    "used": "2026-12-08"
+    "page": "2026-12-17",
+    "used": "2026-12-17"
   },
   "lightup:testroast": {
     "sig": "892edcac6e47de3214f003f4",
@@ -9085,7 +9085,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "akito:中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー-2": {
     "sig": "ea3700474c639c29151f291c",
@@ -9118,7 +9118,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "rec:recommended-coffee-3-gift-newyear": {
     "sig": "c863fc7e59e9062a3b0275f3",
@@ -9144,7 +9144,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "rec:recommended-coffee-2-gift-newyear": {
     "sig": "dcabb8ba60107a8c2b3c245c",
@@ -9172,7 +9172,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "rec:newyear-blend": {
     "sig": "a73338068a2af95049bc0ccf",
@@ -9202,7 +9202,7 @@
       "grams": null
     },
     "page": "2026-12-10",
-    "used": "2026-12-10"
+    "used": "2026-12-17"
   },
   "lightup:baristaschool-shimokitazawa": {
     "sig": "7fdba3d4a363586f9311d75f",
