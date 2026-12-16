@@ -135,7 +135,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "lightup:simbi-rwanda-2026": {
@@ -743,7 +743,7 @@
     "used": "2026-12-11"
   },
   "glitch:kenya-nyeri-kangocho": {
-    "sig": "c8c302c19a6542720f8c2806",
+    "sig": "a3169fe5fb06097ae33863aa",
     "spec": "d0d4e75ea355650fc17b287e",
     "data": {
       "is_coffee_beans": true,
@@ -775,11 +775,11 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-11",
-    "used": "2026-12-11"
+    "page": "2026-12-16",
+    "used": "2026-12-16"
   },
   "glitch:ethiopia-guji-hambela-deri": {
-    "sig": "e1cbd7559b4fec462624795d",
+    "sig": "35db80db905b6ccc0fb1a452",
     "spec": "0b720f60597f12d9714186c6",
     "data": {
       "is_coffee_beans": true,
@@ -809,8 +809,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-11",
-    "used": "2026-12-11"
+    "page": "2026-12-16",
+    "used": "2026-12-16"
   },
   "glitch:new-colombia-la-loma-whiskey-barrel-natural-100g": {
     "sig": "def66d442b813201cf0d23d0",
@@ -1025,7 +1025,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "onibus:honduras-nelsonmoreno-catuai": {
@@ -1059,8 +1059,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-02",
-    "used": "2026-12-09"
+    "page": "2026-12-16",
+    "used": "2026-12-16"
   },
   "onibus:ethiopia-chewa-muradi-honey": {
     "sig": "3499450c4e1e4288d5c30c26",
@@ -1095,7 +1095,7 @@
       "grams": null
     },
     "page": "2026-12-02",
-    "used": "2026-12-09"
+    "used": "2026-12-16"
   },
   "onibus:el-salvador-fito-montiel-2026": {
     "sig": "9cf60576654463230d21e77b",
@@ -1486,7 +1486,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "onibus:onibus-blend-onibus-original-blend": {
@@ -2186,7 +2186,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "fuglen:arbegona-ethiopia": {
@@ -2373,7 +2373,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "fuglen:kunywajasholangu": {
@@ -2548,7 +2548,7 @@
       "grams": null
     },
     "page": "2026-12-09",
-    "used": "2026-12-09"
+    "used": "2026-12-16"
   },
   "woodberry:xmas-giftset08": {
     "sig": "fa434cfd1fdc22aa612b952a",
@@ -3134,7 +3134,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "woodberry:coldbrew02": {
@@ -3236,7 +3236,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "woodberry:liquid-coffee_original-blend_gb": {
@@ -3327,7 +3327,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "woodberry:thageini_w": {
@@ -3508,7 +3508,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "woodberry:giftbox-blendx3": {
@@ -3707,7 +3707,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "woodberry:cafec-abaca-01-100": {
@@ -3823,7 +3823,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "woodberry:filter-blend": {
@@ -3887,7 +3887,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "woodberry:ethiopia-tade-gg-decaf": {
@@ -3998,7 +3998,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-28",
+    "page": "2026-12-16",
     "used": "2026-12-12"
   },
   "leaves:template-50-500g-コピー": {
@@ -5089,7 +5089,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-16",
     "used": "2026-12-15"
   },
   "rec:lemon-pound": {
@@ -5196,7 +5196,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-16",
     "used": "2026-12-15"
   },
   "rec:3-cafe-au-lait-base-gift": {
@@ -5252,7 +5252,7 @@
     "used": "2026-12-15"
   },
   "rec:lattemonaka": {
-    "sig": "9bf1ecea4379ff988624ce75",
+    "sig": "5c67cbd8bbc7bd2015dbcae4",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5274,8 +5274,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-14",
-    "used": "2026-12-14"
+    "page": "2026-12-16",
+    "used": "2026-12-16"
   },
   "rec:shopper": {
     "sig": "a8ebcb610378aa425e8ab234",
@@ -5352,7 +5352,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-16",
     "used": "2026-12-15"
   },
   "rec:geisha-blend": {
@@ -5443,7 +5443,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-16",
     "used": "2026-12-15"
   },
   "paddlers:kenya-kiangai-wet-mill-150g-5-3oz": {
@@ -6252,7 +6252,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-16",
     "used": "2026-12-13"
   },
   "bluebottle:g208527": {
@@ -6576,7 +6576,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-16",
     "used": "2026-12-13"
   },
   "bluebottle:s404": {
@@ -7596,7 +7596,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-16",
     "used": "2026-12-13"
   },
   "bluebottle:s371": {
@@ -7922,7 +7922,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-16",
     "used": "2026-12-13"
   },
   "bluebottle:s336": {
@@ -8056,7 +8056,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-11-29",
+    "page": "2026-12-16",
     "used": "2026-12-13"
   },
   "bluebottle:g231": {
@@ -8453,7 +8453,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-16",
     "used": "2026-12-15"
   },
   "woodberry:la-natura_w_dw": {
