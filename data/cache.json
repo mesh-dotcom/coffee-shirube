@@ -4660,7 +4660,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-21",
     "used": "2026-12-15"
   },
   "rec:ffty-5-brumas-typica-natural-costarica": {
@@ -5248,7 +5248,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-01",
+    "page": "2026-12-21",
     "used": "2026-12-15"
   },
   "rec:lattemonaka": {
@@ -5890,7 +5890,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-06",
+    "page": "2026-12-21",
     "used": "2026-12-17"
   },
   "bluebottle:c231296": {
@@ -5922,7 +5922,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-06",
+    "page": "2026-12-21",
     "used": "2026-12-17"
   },
   "bluebottle:c231302": {
@@ -8271,7 +8271,7 @@
       "grams": null
     },
     "page": "2026-12-20",
-    "used": "2026-12-14"
+    "used": "2026-12-21"
   },
   "fuglen:aa-thimu-kenya-1": {
     "sig": "973b34538f0eac8a22069938",
@@ -8917,7 +8917,7 @@
       "grams": null
     },
     "page": "2026-12-07",
-    "used": "2026-12-14"
+    "used": "2026-12-21"
   },
   "glitch:guatemala-huehuetenango-finca-rosma-geisha": {
     "sig": "3b155c82b9e1849a483fe18e",
@@ -9401,7 +9401,7 @@
       "grams": null
     },
     "page": "2026-12-14",
-    "used": "2026-12-14"
+    "used": "2026-12-21"
   },
   "woodberry:happy-bag10": {
     "sig": "5ee726821d9af3cd4bf88945",
@@ -9456,7 +9456,7 @@
     "used": "2026-12-15"
   },
   "woodberry:happy-bag08": {
-    "sig": "d01b631d29eac7696d4d74a1",
+    "sig": "3cafb12b4f4639c254c8b7c7",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -9469,17 +9469,24 @@
       "maker_kind": null,
       "producer": null,
       "station": null,
-      "varieties": [],
+      "varieties": [
+        "ケント"
+      ],
       "process_groups": [],
       "process_note": null,
       "altitude": null,
-      "roast": null,
-      "notes": [],
+      "roast": "中煎り",
+      "notes": [
+        "キャラメル",
+        "ダークチョコレート",
+        "プラム",
+        "黒糖"
+      ],
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-15",
-    "used": "2026-12-15"
+    "page": "2026-12-21",
+    "used": "2026-12-21"
   },
   "woodberry:happy-bag04": {
     "sig": "8a46ba048aeba8b82882b5c3",
@@ -10005,5 +10012,38 @@
     },
     "page": "2026-12-20",
     "used": "2026-12-20"
+  },
+  "lightup:caballero-jr-honduras": {
+    "sig": "5f1000de0f00fb1473f50eb4",
+    "spec": "7a1876210815b276c07e82a2",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ホンジュラス",
+      "region": "Chinacla、Malcala",
+      "maker": "Caballero Jr",
+      "maker_kind": "農園",
+      "producer": "Marysabel Caballero, Moises Herrera",
+      "station": null,
+      "varieties": [
+        "カトゥアイ"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,600m",
+      "roast": null,
+      "notes": [
+        "カシューナッツ",
+        "キャラメル"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-21",
+    "used": "2026-12-21"
   }
 }

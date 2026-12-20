@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T20:45:56.435Z",
+  "generatedAt": "2026-12-20T20:57:35.449Z",
   "contact": "https://github.com/mesh-dotcom/coffee-shirube/issues",
   "shops": {
     "lightup": {
@@ -57,6 +57,33 @@
   },
   "beans": [
     {
+      "id": "lightup:caballero-jr-honduras",
+      "shop": "lightup",
+      "name": "CABALLERO JR - HONDURAS",
+      "url": "https://lightupcoffee.com/products/caballero-jr-honduras",
+      "country": "ホンジュラス",
+      "region": "Chinacla、Malcala",
+      "maker": "Caballero Jr",
+      "makerKind": "農園",
+      "producer": "Marysabel Caballero, Moises Herrera",
+      "varieties": [
+        "カトゥアイ"
+      ],
+      "processGroups": [
+        "ウォッシュト"
+      ],
+      "altitude": "1,600m",
+      "notes": [
+        "カシューナッツ",
+        "キャラメル"
+      ],
+      "price": 2100,
+      "grams": 150,
+      "from": true,
+      "firstSeen": "2026-12-21",
+      "checkedAt": "2026-12-21"
+    },
+    {
       "id": "lightup:kiunyu-kenya",
       "shop": "lightup",
       "name": "KIUNYU - KENYA",
@@ -80,7 +107,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-12-13",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "lightup:chelchele-tariku-ethiopia-2026",
@@ -106,7 +133,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-12-07",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "lightup:fazenda-um-brazil-decaf",
@@ -133,7 +160,7 @@
       "price": 2200,
       "grams": 100,
       "firstSeen": "2026-11-30",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "lightup:coffee-textbook",
@@ -143,7 +170,7 @@
       "country": "エチオピア",
       "price": 1870,
       "firstSeen": "2026-11-27",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "lightup:la-folie-guatemala",
@@ -171,7 +198,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-23",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "lightup:las-colinas-costa-rica-2026",
@@ -201,7 +228,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "lightup:finca-tamana-lot-2-colombia",
@@ -228,7 +255,7 @@
       "price": 3100,
       "grams": 100,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:new-panama-boquete-abu-gwhy-4139",
@@ -253,7 +280,7 @@
       "price": 7200,
       "grams": 50,
       "firstSeen": "2026-12-18",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:colombia-huila-la-loma-rum-barrel",
@@ -281,7 +308,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-18",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:new-colombia-valle-del-cauca-cgle-potosi",
@@ -305,7 +332,7 @@
       "price": 4200,
       "grams": 100,
       "firstSeen": "2026-12-18",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:ethiopia-guji-ana-sora",
@@ -332,7 +359,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-08",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:colombia-hula-bella-alejandria",
@@ -357,7 +384,7 @@
       "price": 4700,
       "grams": 100,
       "firstSeen": "2026-12-17",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:colombia-quindio-el-placer",
@@ -382,7 +409,7 @@
       "price": 4000,
       "grams": 50,
       "firstSeen": "2026-12-06",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:honduras-lempira-la-cascada-coe-1",
@@ -405,7 +432,7 @@
       "price": 6200,
       "grams": 50,
       "firstSeen": "2026-12-06",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:colombia-huila-el-diviso-ombligon",
@@ -430,7 +457,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-06",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:biloya",
@@ -457,7 +484,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-24",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:uchuva",
@@ -484,7 +511,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:el-salvador",
@@ -509,7 +536,7 @@
       "price": 7200,
       "grams": 50,
       "firstSeen": "2026-12-20",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:colombia-quindio-la-sirena-pineapple-honey",
@@ -535,7 +562,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:colombia-huila-la-reserva-passion-fruits-semi-washed",
@@ -560,7 +587,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:colombia-risaralda-milan-nitro-wash-コピー",
@@ -583,7 +610,7 @@
       "price": 40000,
       "grams": 1000,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:kenya-nyeri-kangocho",
@@ -609,7 +636,7 @@
       "price": 2700,
       "grams": 150,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:ethiopia-guji-hambela-deri",
@@ -633,7 +660,7 @@
       "price": 2200,
       "grams": 150,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "glitch:new-ethiopia-yrgacheffe-kochere-biloya",
@@ -661,7 +688,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-22",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "onibus:kenya-gathaithi-aa",
@@ -691,7 +718,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-05",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "onibus:ethiopia-guji-dimtu",
@@ -719,7 +746,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "onibus:el-salvador-familia-diaz-la-mina",
@@ -749,7 +776,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-25",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "onibus:honduras-nelsonmoreno-catuai",
@@ -777,34 +804,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-19",
-      "checkedAt": "2026-12-20"
-    },
-    {
-      "id": "onibus:ethiopia-chewa-muradi-honey",
-      "shop": "onibus",
-      "name": "エチオピア / チェワ ムラディ [ハニー]",
-      "url": "https://www.onibuscoffee.com/products/ethiopia-chewa-muradi-honey",
-      "country": "エチオピア",
-      "region": "オロミア、チェワ",
-      "maker": "ムラディ",
-      "makerKind": "生産者",
-      "varieties": [
-        "74110"
-      ],
-      "processGroups": [
-        "ハニー"
-      ],
-      "altitude": "2,050m",
-      "notes": [
-        "ライチ",
-        "マスカット",
-        "紅茶",
-        "フローラル"
-      ],
-      "price": 2106,
-      "grams": 100,
-      "firstSeen": "2026-11-25",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "onibus:peru-buena-vista-geisha",
@@ -833,7 +833,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-25",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "onibus:coldbrewpack4",
@@ -843,7 +843,7 @@
       "price": 1830,
       "from": true,
       "firstSeen": "2026-11-25",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "onibus:decaf-ethiopia-sidamo-g2-mountain-water",
@@ -868,7 +868,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-25",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:aa-thimu-kenya-1",
@@ -899,7 +899,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-30",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:holiday-holiday-special-coffee-marysabel-caballero-moises-herrera",
@@ -928,7 +928,7 @@
       "price": 5940,
       "grams": 200,
       "firstSeen": "2026-12-08",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:augusto-borges-espresso-brazil-1",
@@ -955,7 +955,7 @@
       "price": 2900,
       "grams": 200,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:ab-kaguyu-kenya-1",
@@ -986,7 +986,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:los-yuc-guatemala",
@@ -1019,7 +1019,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:arbegona-espresso-ethiopia",
@@ -1047,7 +1047,7 @@
       "price": 2910,
       "grams": 200,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:marysabel-caballero-moises-herrera-honduras",
@@ -1076,7 +1076,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:arbegona-ethiopia",
@@ -1105,7 +1105,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "fuglen:banko-gotiti-ethiopia",
@@ -1136,7 +1136,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:maguta-estate-diamond",
@@ -1166,7 +1166,7 @@
       "grams": 50,
       "from": true,
       "firstSeen": "2026-12-08",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:tres-pozos_p_bh",
@@ -1192,7 +1192,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-01",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:el-colorido_fh",
@@ -1225,7 +1225,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:tambaya_pb_w",
@@ -1253,7 +1253,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-16",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:muhororo_d",
@@ -1284,7 +1284,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:gargari-gutity_h_w",
@@ -1315,7 +1315,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:fincas-del-putushio_tm_w",
@@ -1346,7 +1346,7 @@
       "grams": 50,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:las-ventanas_p_sw",
@@ -1375,7 +1375,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:acaciahills_k_w",
@@ -1404,7 +1404,7 @@
       "grams": 200,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:la-cupula_b_w",
@@ -1435,7 +1435,7 @@
       "grams": 200,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:thageini_w",
@@ -1467,7 +1467,7 @@
       "price": 12960,
       "grams": 1000,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "woodberry:ethiopia-tade-gg-decaf",
@@ -1494,7 +1494,7 @@
       "grams": 200,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:panama-lost-origin-finca-maya-293-geisha-depulped",
@@ -1508,7 +1508,7 @@
       "price": 6800,
       "grams": 15,
       "firstSeen": "2026-12-20",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:honduras-las-marinas-geisha-washed",
@@ -1520,7 +1520,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-20",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:costa-rica-don-eli-2",
@@ -1532,7 +1532,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-20",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:kenya-karindundu-aa",
@@ -1544,7 +1544,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-14",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:bolivia-los-rodriguez",
@@ -1556,7 +1556,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-11",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:brazil-darerra",
@@ -1568,7 +1568,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-10",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:template-100-500g-コピー",
@@ -1580,7 +1580,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:template-50-500g-コピー",
@@ -1592,7 +1592,7 @@
       "grams": 50,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:ethiopia-shantawane",
@@ -1604,7 +1604,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:panama-elida-falda-1",
@@ -1616,7 +1616,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "leaves:ethiopia-guji-rasta",
@@ -1629,7 +1629,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー",
@@ -1659,7 +1659,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー-1",
@@ -1690,7 +1690,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:中深煎り-aricha-heirloom-natural-アリーチャethiopia-コピー",
@@ -1719,7 +1719,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:la-brazilia-ラ-ブラジリア-コロンビア150g浅煎り-コピー-1",
@@ -1748,7 +1748,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:中深煎り-carlos-andres-soto-castilloカルロス-アンドレス-ソトcolombia-コピー",
@@ -1778,7 +1778,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:浅煎り-hermides-meneses-pink-bourbon-エルミデス-メネセスcolombia-コピー-2",
@@ -1809,7 +1809,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:浅煎り-hermides-meneses-pink-bourbon-エルミデス-メネセスcolombia",
@@ -1839,7 +1839,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "akito:エンダルカチュウ-150g深煎り",
@@ -1865,7 +1865,7 @@
       "grams": 150,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "rec:caxambu-arara-natural-brazil",
@@ -1895,7 +1895,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-12-01",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "rec:janson-geisha-panama-184",
@@ -1922,7 +1922,7 @@
       "price": 6980,
       "grams": 100,
       "firstSeen": "2026-12-01",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "rec:ffty-5-brumas-typica-natural-costarica",
@@ -1953,7 +1953,7 @@
       "price": 2180,
       "grams": 100,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "rec:los-palomos-del-sur-w-colombia",
@@ -1982,7 +1982,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "rec:ardent-dembi-1-redhoney-ethiopia",
@@ -2010,7 +2010,7 @@
       "price": 2890,
       "grams": 100,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "rec:ardent-idido-w-ethiopia",
@@ -2037,7 +2037,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "rec:decaf-ethiopia",
@@ -2058,7 +2058,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "paddlers:kenya-kiangai-wet-mill-150g-5-3oz",
@@ -2082,7 +2082,7 @@
       ],
       "price": 2400,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "paddlers:costa-rica-ivan-gutierrez-150g-5-3oz",
@@ -2105,7 +2105,7 @@
       ],
       "price": 2500,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "paddlers:ethiopia-worka-sakaro-ripe-cherry-150g-5-3oz",
@@ -2127,7 +2127,7 @@
       ],
       "price": 2700,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "paddlers:colombia-santuario-bourbon-150g-5-3oz",
@@ -2145,7 +2145,7 @@
       ],
       "price": 2400,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "bluebottle:c232930",
@@ -2165,7 +2165,7 @@
       ],
       "price": 12000,
       "firstSeen": "2026-12-11",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "bluebottle:c231296",
@@ -2184,7 +2184,7 @@
       ],
       "price": 2800,
       "firstSeen": "2026-12-19",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "bluebottle:c231051",
@@ -2209,7 +2209,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "bluebottle:c230313",
@@ -2235,7 +2235,7 @@
       "grams": 100,
       "from": true,
       "firstSeen": "2026-11-28",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     },
     {
       "id": "bluebottle:c076",
@@ -2250,7 +2250,7 @@
       ],
       "price": 2150,
       "firstSeen": "2026-12-17",
-      "checkedAt": "2026-12-20"
+      "checkedAt": "2026-12-21"
     }
   ],
   "errors": [],
