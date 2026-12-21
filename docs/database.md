@@ -55,6 +55,12 @@ DB は、公開リポジトリとは別の **非公開リポジトリ** に置�
 
 Windows の PowerShell で、次を1行ずつ実行します。
 
+最初に、鍵を入れる `.ssh` フォルダを作ります（初めて使う PC には無く、無いと次の手順が「No such file or directory」で失敗します。すでにあっても、そのまま実行して大丈夫です）。
+
+```powershell
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.ssh"
+```
+
 1. 鍵を作る（パスフレーズを聞かれたら、何も入れずに Enter を2回）
 
    ```powershell
@@ -69,9 +75,10 @@ Windows の PowerShell で、次を1行ずつ実行します。
 
 3. 非公開リポジトリ（`coffee-shirube-db`）→ **Settings** → **Deploy keys** → **Add deploy key**
    - Title：`coffee-shirube の毎日の収集`
-   - Key：貼りつける（Ctrl + V）
+   - Key：貼りつける（Ctrl + V）。先頭が `ssh-ed25519` なら公開鍵です（`-----BEGIN` で始まっていたら秘密鍵なので、貼らずにやりなおします）
    - **Allow write access** にチェック
-   - **Add key**
+   - **Add key**（パスワードやパスキーの確認が出たら、それも済ませます）
+   - **Deploy keys の一覧に鍵が1つ出て、「Read/write」と書かれていることを確かめます。** 出ていなければ登録できていません。もう一度 **Add deploy key** からやりなおします（登録できていないと、毎日の実行が「Could not read from remote repository」で失敗します）
 4. 秘密鍵をクリップボードに入れる
 
    ```powershell
@@ -82,15 +89,13 @@ Windows の PowerShell で、次を1行ずつ実行します。
    - Name：`DB_DEPLOY_KEY`
    - Secret：貼りつける
    - **Add secret**
-6. クリップボードを空にして、手元の鍵を消す（鍵は GitHub の Secrets にだけあれば足ります）
+6. クリップボードを空にする（Win + V のクリップボードの履歴を使っているなら、履歴からも秘密鍵を消します）
 
    ```powershell
    Set-Clipboard -Value " "
    ```
 
-   ```powershell
-   Remove-Item "$env:USERPROFILE\.ssh\coffee-shirube-db", "$env:USERPROFILE\.ssh\coffee-shirube-db.pub"
-   ```
+   手元の鍵ファイルは、まだ消しません。「4. 動くか確かめる」で成功してから消します（うまくいかなかったときに、登録をやりなおせるように）。
 
 ### 3. 保存先の名前を登録する
 
@@ -101,13 +106,31 @@ Windows の PowerShell で、次を1行ずつ実行します。
 
 ### 4. 動くか確かめる
 
-**Actions** → **豆データの収集** → **Run workflow**。終わったら、実行結果のまとめに「豆の販売情報DB」が出て、非公開リポジトリに `runs/`・`shops/`・`items/`・`tables/`・`exports/` ができます。
+**Actions** → **豆データの収集** → **Run workflow**（手で動かすと、その日のお店へのアクセスが1回分増えます）。終わったら、実行結果のまとめに「豆の販売情報DB」の行（記録した店と豆の数）が出て、非公開リポジトリに `runs/`・`shops/`・`items/`・`tables/`・`exports/` ができます。
 
-保存先が未設定のあいだは、DB の手順を飛ばして警告だけを出し、サイトの更新は続けます。設定したあとに記録や保存が失敗したら、点検が「問題あり」になり、「自動チェック」の Issue で知らせます。
+成功したら、手元の鍵ファイルを消します（鍵は GitHub の Secrets にだけあれば足ります）。
+
+```powershell
+Remove-Item "$env:USERPROFILE\.ssh\coffee-shirube-db", "$env:USERPROFILE\.ssh\coffee-shirube-db.pub"
+```
+
+失敗して、注記に「Could not read from remote repository」と出たときは、次を順に確かめます。
+
+- 非公開リポジトリの **Deploy keys** に鍵が出ているか（出ていなければ「2.」の3からやりなおす）
+- 公開リポジトリの Secrets の `DB_DEPLOY_KEY` が、その鍵の **秘密鍵** か（公開鍵を入れていないか）
+- Variables の `DB_REPO` が `mesh-dotcom/coffee-shirube-db` か
+
+保存先が未設定のあいだは、DB の手順を飛ばして警告だけを出し、サイトの更新は続けます。設定したあとに記録や保存が失敗したら、点検が「問題あり」になり、「自動チェック」の Issue で知らせます（よくある原因も一緒に書きます）。
 
 ### 5. 過去のデータを入れる（手元で1回だけ）
 
 git の履歴にある `data/beans.json`（2026-11-21 から）を、観測ログにします。次の「手元で使う」の準備のあとで実行します。
+
+手元の履歴が古いと最近の日が入らないので、先に公開リポジトリのフォルダを最新にします。
+
+```powershell
+git pull
+```
 
 ```powershell
 npm run db:backfill
@@ -157,7 +180,17 @@ DB への記録を止めたいときは、Variables の `DB_REPO` を消しま�
    $env:DB_DIR = "$env:USERPROFILE\coffee-shirube-db"
    ```
 
-3. 最新にする
+3. コミットに付ける名前を、公開リポジトリと同じにする（初めの1回だけ。しないと、手元から保存するときに「Author identity unknown」で止まります）
+
+   ```powershell
+   git -C $env:DB_DIR config user.name (git config user.name)
+   ```
+
+   ```powershell
+   git -C $env:DB_DIR config user.email (git config user.email)
+   ```
+
+4. 最新にする
 
    ```powershell
    git -C $env:DB_DIR pull
@@ -250,8 +283,8 @@ FROM 'tables/market/pricing_sheet.csv' WHERE country = 'エチオピア';
 | `market/shelf_days_summary` | 入荷から在庫切れ・終売までの日数（売れ行きの目安） |
 | `market/pricing_sheet` | 値付けシート用の相場（直近90日） |
 | `shops/shop_price_position` | 店ごとの価格の位置（同じ区分の市場中央値との差・順位） |
-| `shops/shop_assortment_mix` | 店ごとの品ぞろえの偏り |
-| `shops/shelf_days` | 豆ごとの、在庫があった期間 |
+| `shops/shop_assortment_mix` | 店ごとの品ぞろえの偏り（値が読めた豆の中で比べる。読めなかった割合は「不明」の行） |
+| `shops/shelf_days` | 豆ごとの、在庫があった期間（7日より短い在庫切れは区切らない） |
 | `shops/data_quality_daily` | 日・店ごとの取得結果、項目が読めた割合、容量が分かった割合 |
 
 `market/` は **店が特定されない集計** で、3店以上いる区分だけを出します（2店以下の値は「その他」にまとめるか、出しません）。`clean/`・`shops/`・`exports/観測` は店が分かるので、外に出さないでください。将来サイトに集計を出すときは、`market/` から選びます。
@@ -264,6 +297,8 @@ FROM 'tables/market/pricing_sheet.csv' WHERE country = 'エチオピア';
 - **一覧から消えた（終売の目安）**は、その店を取得できた日に3回続けて一覧に無かったときだけ判定し、最初に無かった日を記録します。取得に失敗した日は数えません。
 - **新入荷**は、その店の記録を始めた日より後に、初めて在庫ありで現れた豆です。Shopify の公開日時が記録の開始より前なら、前からあった豆として「再入荷」にします。同じ URL で別のロット（国・収穫年が変わった、または同じ版の読み取りで農園・品種・精製が変わった）になったときも、属性の版を上げて新入荷に数えます。ロットの判定は目安です。
 - **バックフィルの日**は、サイトに載らなくなった豆を「在庫切れ」とみなし、「一覧から消えた」の判定には使いません。バックフィルから推定した在庫の期間には「目安」の印を付け、棚にあった日数の市場の集計には入れません。
+- **棚にあった日数**は、在庫ありになった日から、在庫切れ・一覧から消えた・別のロットに変わった日までです。在庫切れが7日より短いうちに同じロットのまま戻ったときは、一時的な品切れとみなして区切らずに続けます（何回はさんだかは「途中の在庫切れ」の列にあります）。在庫切れになって7日たっていない期間は、また戻るかもしれないので「終わりが決まっていない」とし、中央値には入れません。
+- **品ぞろえの偏り**（`shop_assortment_mix`）は、値が読めた豆の中で、店と市場の構成比を比べます。焙煎度を書かないお店などで「不明」が多いだけの差を、偏りと取り違えないためです。読めなかった豆の割合は「不明」の行に出します。
 - **表記をそろえる辞書と区分**は `scripts/db/normalize.mjs` にあります。直して `npm run db:build` をやりなおせば、過去の分にも効きます（日ごとの観測の CSV は、`NORMALIZE_VERSION` を上げると作りなおされます）。ただし、説明文から項目を拾う「読み取り」そのものは、説明文を残していないので、過去の分をやりなおせません。
 
 ## 分析するときの注意

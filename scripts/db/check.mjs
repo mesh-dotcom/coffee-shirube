@@ -20,6 +20,13 @@ export async function checkDb({ dir, steps = '', beans, conf }) {
   if (![checkout, rec, save].every((s) => s === 'success')) {
     problems.push(`豆の販売情報DB: 取りこみ ${STEP_JA[checkout] ?? checkout}・記録 ${STEP_JA[rec] ?? rec}・保存 ${STEP_JA[save] ?? save}（成功していない手順のログを見てください）`);
   }
+  // よくある原因（鍵の登録漏れなど）を、手順書の場所と一緒に知らせる
+  if (checkout === 'failure') {
+    problems.push('豆の販売情報DB: 非公開リポジトリを取りこめませんでした。非公開リポジトリの Settings → Deploy keys に鍵があるか、Secrets の DB_DEPLOY_KEY がその鍵の秘密鍵か、Variables の DB_REPO の名前が合っているかを確かめてください（docs/database.md の「保存先の設定」）');
+  }
+  if (save === 'failure') {
+    problems.push('豆の販売情報DB: 保存できませんでした。Deploy keys の鍵に書きこみの許可（Allow write access）があるかを確かめてください。ほかの実行と重なっただけなら、次の実行で保存されます');
+  }
   if (!beans?.generatedAt) return { problems, notes };
   const day = jstDate(beans.generatedAt);
   if (!existsSync(fileOf(dir, 'runs', day))) {

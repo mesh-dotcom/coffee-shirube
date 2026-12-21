@@ -1,8 +1,12 @@
 name: 豆データの収集
 
 on:
+  # 予定の実行は、GitHub が混んでいると何時間も遅れたり、飛ばされたりする（毎時0分は特に混むので、ずらしてある）。
+  # その日のうちに動かなかったときのために予備の予定も入れてあるが、どちらも、その日（日本時間）の収集が
+  # 済んでいれば何もしない（下の gate）。お店へのアクセスは1日1回のまま
   schedule:
-    - cron: '0 18 * * *'   # 毎日 3:00（日本時間）
+    - cron: '17 18 * * *'   # 毎日 3:17（日本時間）
+    - cron: '47 9 * * *'    # 予備：毎日 18:47（日本時間）
   workflow_dispatch:
     inputs:
       shop:
@@ -33,7 +37,35 @@ env:
   DB_REPO: ${{ vars.DB_REPO }}
 
 jobs:
+  # 予定の実行は、その日（日本時間）の収集がまだのときだけ集める。手で実行したときは、いつでも集める
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 30   # 今日のコミットを見るのに足りる分だけ取る
+
+      # 全店の収集は「豆データを更新 日時」というコミットを残す（「お店の管理」や1店だけの更新は別の名前なので、数えない）
+      - name: 今日の収集が済んでいるか確かめる
+        id: check
+        run: |
+          today="$(TZ=Asia/Tokyo date +%F)"
+          n="$(git log --since="${today}T00:00:00+09:00" --format=%s -- data/beans.json | grep -c '^豆データを更新 [0-9]' || true)"
+          if [ "$EVENT" = "schedule" ] && [ "${n:-0}" -gt 0 ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "今日（${today}）の収集はもう済んでいるので、この予定の実行では何もしません（お店へのアクセスは1日1回のまま）" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+        env:
+          EVENT: ${{ github.event_name }}
+
   collect:
+    needs: gate
+    if: ${{ needs.gate.outputs.run == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -80,7 +112,10 @@ jobs:
 
       - name: 変更を保存する
         id: save
-        run: bash .github/save-data.sh "豆データを更新"
+        # 1店だけの更新は名前を変える（予定の実行が、今日の全店の収集は済んだと取り違えないように）
+        run: bash .github/save-data.sh "豆データを更新${SHOP:+（${SHOP} だけ）}"
+        env:
+          SHOP: ${{ inputs.shop }}
 
       # ここから豆の販売情報DB。サイトの保存が失敗しても、DB の記録は続ける
       - name: 豆の販売情報DBを取りこむ
