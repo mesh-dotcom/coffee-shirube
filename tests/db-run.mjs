@@ -152,9 +152,9 @@ const S = (date, shop, status = 'ok', extra = {}) => ({
   error: status === 'error' ? { kind: 'busy', message: 'HTTP 429' } : null, reason: status === 'excluded' ? '利用規約で情報の商業利用が禁止されている' : null,
   listed: null, recorded: 0, inStock: 0, published: 0, terms, ...extra,
 });
-const I = (date, shop, handle, { price = 1800, grams = 100, id = 1, available = true, compareAt = null, country = 'エチオピア', pg = ['ウォッシュト'], publishedAt = null, how = 'site', extractor = 'rules:r3' } = {}) => ({
+const I = (date, shop, handle, { price = 1800, grams = 100, id = 1, available = true, compareAt = null, country = 'エチオピア', pg = ['ウォッシュト'], roast = null, publishedAt = null, how = 'site', extractor = 'rules:r3' } = {}) => ({
   v: 1, date, shop, key: `${shop}:${handle}`, url: `https://${shop}.test/products/${handle}`, productId: null, publishedAt,
-  name: `${country} ${handle}`, country, processGroups: pg, single: true, decaf: false, how, extractor, read: 2, pageChecked: true,
+  name: `${country} ${handle}`, country, processGroups: pg, roast, single: true, decaf: false, how, extractor, read: 2, pageChecked: true,
   published: available, inStock: available, variants: [{ id, title: `${grams}g`, grams, price, compareAt, available, grind: null }],
 });
 for (let i = 0; i < D.length; i++) {
@@ -217,6 +217,44 @@ const snapshot = (d) => {
 const before = snapshot(syn);
 db(['build', '--db', syn]);
 assert.deepEqual(snapshot(syn), before, '同じ観測ログからは、同じ表ができる');
+assert.equal(readFileSync(path.join(syn, '.gitattributes'), 'utf8'), '* -text\n', 'DB のリポジトリでは、git に改行を変換させない');
+
+/* ---------- 棚にあった日数（短い在庫切れでは区切らない）・品ぞろえの偏り（「不明」を除いて比べる） ---------- */
+{
+  const sh = T('shelf');
+  const E = Array.from({ length: 12 }, (_, i) => `2026-11-${String(i + 1).padStart(2, '0')}`);
+  const pub = `${E[1]}T10:00:00+09:00`; // 記録を始めた次の日に公開 → 新入荷（始まりが分かる期間）
+  // i 日目の在庫：'+' 在庫あり・'-' 在庫切れ・' ' 一覧に無い
+  const plan = {
+    done: ' +++--------', // 3日並んで、在庫切れのまま戻らない
+    blink: ' ++--++     ', // 2日の在庫切れをはさんで戻り、そのあと一覧から消えた
+    tail: ' +++++++++--', // 最後の2日が在庫切れ（また戻るかもしれない）
+    long: ' ++--------+', // 8日の在庫切れのあとで戻った（別の期間）
+  };
+  for (let i = 0; i < E.length; i++) {
+    const its = [];
+    for (const [h, p] of Object.entries(plan)) if (p[i] !== ' ') its.push(I(E[i], 'm1', h, { available: p[i] === '+', publishedAt: pub }));
+    its.push(I(E[i], 'm2', 'light', { roast: '浅煎り' }), I(E[i], 'm2', 'dark', { roast: '深煎り' }), I(E[i], 'm3', 'light', { roast: '浅煎り' }));
+    await writeJSONL(fileOf(sh, 'shops', E[i]), [S(E[i], 'm1'), S(E[i], 'm2'), S(E[i], 'm3')]);
+    await writeJSONL(fileOf(sh, 'items', E[i]), its);
+    await writeJSON(fileOf(sh, 'runs', E[i]), [{ v: 1, day: E[i] }]);
+  }
+  db(['build', '--db', sh]);
+  const t = (f) => parseCSV(readFileSync(path.join(sh, 'tables', f), 'utf8'));
+  const sp = (k) => t('shops/shelf_days.csv').filter((r) => r.key === `m1:${k}`).map((r) => [r.start, r.end, r.days, r.stockouts, r.right_censored, r.end_reason]);
+  assert.deepEqual(sp('done'), [[E[1], E[4], '3', '0', 'false', 'oos']], '在庫切れのまま7日たてば、在庫切れになった日で終わる');
+  assert.deepEqual(sp('blink'), [[E[1], E[7], '6', '1', 'false', 'gone']], '7日より短い在庫切れは区切らずに続け、回数を残す');
+  assert.deepEqual(sp('tail'), [[E[1], E[10], '9', '0', 'true', 'oos']], '在庫切れになって7日たっていなければ、終わりは決めない');
+  assert.deepEqual(sp('long'), [[E[1], E[3], '2', '0', 'false', 'oos'], [E[11], '', '0', '0', 'true', '']], '7日以上の在庫切れのあとで戻ったら、別の期間');
+  const mixT = t('shops/shop_assortment_mix.csv').filter((r) => r.dimension === '焙煎度');
+  assert.deepEqual(mixT.filter((r) => r.shop === 'm1').map((r) => [r.value, r.shop_share_pct, r.diff_pt]), [['不明', '100', '']], '焙煎度が読めない店は、「不明」の割合だけを出し、差は出さない');
+  const m2 = mixT.filter((r) => r.shop === 'm2');
+  assert.deepEqual(m2.map((r) => [r.value, r.shop_share_pct, r.market_share_pct]), [['浅煎り', '50', '66.7'], ['深煎り', '50', '33.3']], '構成比は、値が読めた豆の中で比べる');
+  const work2 = T('work2');
+  db(['report', '--shop', 'm1', '--db', sh, '--out', work2]);
+  const rep = readFileSync(path.join(work2, readdirSync(work2).find((f) => f.endsWith('.md'))), 'utf8');
+  assert.ok(!rep.includes('| 焙煎度 | 不明 |') && rep.includes('値が読めなかった豆が多い見方（この店）：焙煎度 100%'), 'レポートの比べる表には「不明」を入れず、読めなかった割合を別に書く');
+}
 
 /* ---------- 手持ちの価格表を比べる・店別のレポート・データの削除 ---------- */
 const work = T('work');
@@ -294,6 +332,8 @@ if (hasGit) {
   assert.ok(!/¥|1800|2000|1900/.test(r.out.split('### 豆の販売情報DB')[1]), 'DB の点検には価格などの中身を書かない');
   r = health({ DB_ON: 'true', DB_STEPS: 'success/failure/skipped' });
   assert.ok(!r.ok && /記録 失敗/.test(r.out), '記録か保存に失敗したら「問題あり」');
+  r = health({ DB_ON: 'true', DB_STEPS: 'failure/skipped/skipped' });
+  assert.ok(!r.ok && /取りこみ 失敗/.test(r.out) && /Deploy keys に鍵があるか/.test(r.out), '取りこみに失敗したら、よくある原因（鍵の登録漏れなど）も知らせる');
   await writeJSONL(fileOf(hdb, 'items', todayJST), [I(todayJST, 'h1', 'a')]);
   r = health({ DB_ON: 'true', DB_STEPS: 'success/success/success' });
   assert.ok(!r.ok && /2件のうち 1件/.test(r.out), 'サイトに載せた豆が観測に入っていなければ知らせる（商業利用 NG の店は数えない）');

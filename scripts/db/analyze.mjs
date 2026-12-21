@@ -5,11 +5,15 @@
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { today } from '../lib.mjs';
-import { build, segmentKey, TABLES, WINDOW_DAYS, MIN_SHOPS } from './build.mjs';
+import { build, segmentKey, TABLES, WINDOW_DAYS, MIN_SHOPS, RESTOCK_GAP } from './build.mjs';
 import { toCSV, parseCSV, decodeText } from './csv.mjs';
 import { bandOf, per100, inputCountry, inputProcess, inputRoast } from './normalize.mjs';
 
 const C = (key, ja, desc = '') => ({ key, ja, desc });
+const UNKNOWN = '不明';
+const NO_AREA = '所在地の記録なし';
+// 店の所在地を、最初の都道府県・市でまとめる（例:「東京（神保町・銀座ほか）、名古屋、大阪」→「東京」）
+const areaGroup = (a) => (a ? a.split(/[（(、,・/]/)[0].trim() || a : NO_AREA);
 const tableCols = (id) => TABLES.find((t) => t.id === id).cols;
 const yen = (n) => (n == null ? '—' : `¥${Math.round(n).toLocaleString('ja-JP')}`);
 const pct = (n) => (n == null ? '—' : `${n > 0 ? '+' : ''}${n}%`);
@@ -27,13 +31,16 @@ export async function report(dir, shopId, outDir) {
   const spells = T['shops/shelf_days'].filter((s) => s.end_reason !== 'lot' && !s.approx);
   const done = (rows) => rows.filter((s) => !s.left_censored && !s.right_censored).map((s) => s.days).sort((a, b) => a - b);
   const mid = (a) => (a.length ? a[Math.floor((a.length - 1) / 2)] : null);
+  const shelfText = (a) => (a.length ? `中央値 ${mid(a)}日（見届けた ${a.length}件）` : 'まだ見届けた豆がありません');
   const mineDone = done(spells.filter((s) => s.shop === shopId));
   const othersDone = done(spells.filter((s) => s.shop !== shopId));
   const count = (st) => beans.filter((b) => b.status === st).length;
   const recorded = T['clean/shops'].filter((s) => s.days_ok > 0);
   const areas = new Map();
-  for (const s of recorded) areas.set(s.area || '所在地の記録なし', (areas.get(s.area || '所在地の記録なし') || 0) + 1);
-  const areaText = [...areas].sort((a, b) => b[1] - a[1]).map(([a, n]) => `${a} ${n}店`).join('・');
+  for (const s of recorded) { const a = areaGroup(s.area); areas.set(a, (areas.get(a) || 0) + 1); }
+  const areaText = [...areas].sort((a, b) => (a[0] === NO_AREA) - (b[0] === NO_AREA) || b[1] - a[1]).map(([a, n]) => `${a} ${n}店`).join('・');
+  const compared = mix.filter((m) => m.value !== UNKNOWN && m.diff_pt != null);
+  const unread = mix.filter((m) => m.value === UNKNOWN && m.shop_share_pct >= 50);
   const day = today();
   const lines = [
     `# 店別の比較レポート：${md(shop.name)}`,
@@ -47,12 +54,13 @@ export async function report(dir, shopId, outDir) {
     '',
     `- いま在庫あり ${count('在庫あり')}件 ／ 在庫切れ ${count('在庫切れ')}件 ／ 一覧から消えた ${count('終売')}件 ／ 記録を始めてからの新入荷 ${beans.filter((b) => b.new_arrival).length}件`,
     '',
-    '市場との差が大きい順（直近の在庫があった豆の構成比）',
+    '市場との差が大きい順（直近の在庫があった豆の構成比。値が読めた豆の中で比べています）',
     '',
     '| 見方 | 値 | この店 | 市場 | 差 |',
     '|---|---|---|---|---|',
-    ...[...mix].sort((a, b) => Math.abs(b.diff_pt) - Math.abs(a.diff_pt)).slice(0, 10)
+    ...[...compared].sort((a, b) => Math.abs(b.diff_pt) - Math.abs(a.diff_pt)).slice(0, 10)
       .map((m) => `| ${md(m.dimension)} | ${md(m.value)} | ${m.shop_share_pct}%（${m.shop_beans}件） | ${m.market_share_pct}% | ${m.diff_pt > 0 ? '+' : ''}${m.diff_pt}pt |`),
+    ...(unread.length ? ['', `- 値が読めなかった豆が多い見方（この店）：${unread.map((m) => `${md(m.dimension)} ${m.shop_share_pct}%`).join('・')}。お店が書いていないか、読み取れていない項目です。この見方の差は参考にとどめてください。`] : []),
     '',
     '## 価格の位置（100g あたり・税込）',
     '',
@@ -64,8 +72,11 @@ export async function report(dir, shopId, outDir) {
     '',
     '## 棚にあった日数（入荷から在庫切れ・終売まで）',
     '',
-    `- この店：中央値 ${mid(mineDone) ?? '—'}日（見届けた ${mineDone.length}件）`,
-    `- ほかの店：中央値 ${mid(othersDone) ?? '—'}日（見届けた ${othersDone.length}件）`,
+    `${RESTOCK_GAP}日より短い在庫切れのあと同じロットのまま戻ったときは、区切らずに続けて数えています。`,
+    '',
+    `- この店：${shelfText(mineDone)}`,
+    `- ほかの店：${shelfText(othersDone)}`,
+    ...(!mineDone.length || !othersDone.length ? ['', `- 「見届けた」のは、記録を始めてから入荷して、在庫切れのまま${RESTOCK_GAP}日たった（または一覧から消えた）豆です。記録が短いうちは件数が少なく、日を追うごとに増えます。`] : []),
     '',
     '## 読むときの注意',
     '',

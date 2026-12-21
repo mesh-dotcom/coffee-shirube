@@ -12,6 +12,8 @@
     ・1つの豆は、月（または期間）ごとに1つの値（その間の 100g あたり価格の中央値）として数える。長く並んでいる豆が重くならないように
     ・「一覧から消えた」は、その店を取得できた日に、3回続けて一覧に無かったときだけ。取得できなかった日は数えない
     ・バックフィル（サイトに載せた豆だけ・最小容量の価格だけ）の日は、一覧に無い豆を「在庫切れ」とみなし、「消えた」の判定には使わない
+    ・「棚にあった期間」は、7日より短い在庫切れのあと同じロットのまま在庫が戻ったら、区切らずに続けて数える（一時的な品切れで短く見えないように）
+    ・品ぞろえの偏りは、値が読めた豆の中で比べる。値が読めなかった豆（不明）の割合は、別の行に出す
 */
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -23,6 +25,7 @@ import { toCSV } from './csv.mjs';
 export const MIN_SHOPS = 3; // 店が特定されない集計に出す区分の、最低の店数
 export const GONE_AFTER = 3; // 取得できた日に、この回数続けて一覧に無ければ「一覧から消えた」
 export const WINDOW_DAYS = 90; // 値付けシート用の相場と、店別の比較に使う期間（最後の記録日までの日数）
+export const RESTOCK_GAP = 7; // 在庫切れがこの日数より短いうちに同じロットのまま戻ったら、「棚にあった期間」を区切らずに続ける
 
 const ALL = '（すべて）';
 const UNKNOWN = '不明';
@@ -145,11 +148,11 @@ export const TABLES = [
     ],
   },
   {
-    id: 'market/shelf_days_summary', ja: '市場/棚にあった日数', about: '入荷から在庫切れ・終売までの日数（売れ行きの目安）。3店以上いる区分だけ',
+    id: 'market/shelf_days_summary', ja: '市場/棚にあった日数', about: '入荷から在庫切れ・終売までの日数（売れ行きの目安）。7日より短い一時的な在庫切れは区切らない。3店以上いる区分だけ',
     cols: [
       C('grouping', '区分', '全体・国・精製の区分・地域区分'), C('value', '値', ''), C('spells', '件数', '入荷から在庫切れ・終売までを見届けた件数'), C('shops', '店数', ''),
       C('median_days', '日数の中央値', ''), C('q1_days', '日数_第1四分位', ''), C('q3_days', '日数_第3四分位', ''),
-      C('censored', '見届けていない件数', '記録を始める前からあった、または今も在庫がある（中央値には入れていない）'),
+      C('censored', '見届けていない件数', '記録を始める前からあった、今も在庫がある、または在庫切れになって7日たっていない（中央値には入れていない）'),
     ],
   },
   {
@@ -170,19 +173,22 @@ export const TABLES = [
     ],
   },
   {
-    id: 'shops/shop_assortment_mix', ja: '店別/品ぞろえの偏り', about: '直近90日に在庫があった豆の構成比を、市場全体と比べる',
+    id: 'shops/shop_assortment_mix', ja: '店別/品ぞろえの偏り', about: '直近90日に在庫があった豆の構成比を、市場全体と比べる。値が読めた豆の中で比べ、読めなかった豆の割合は「不明」の行に出す',
     cols: [
-      C('shop', '店ID', ''), C('dimension', '見方', ''), C('value', '値', ''), C('shop_beans', '店の豆数', ''),
-      C('shop_share_pct', '店の構成比', '%'), C('market_share_pct', '市場の構成比', '%'), C('diff_pt', '差', 'ポイント（プラスは市場より多い）'),
+      C('shop', '店ID', ''), C('dimension', '見方', ''), C('value', '値', '「不明」は、値が読めなかった豆'), C('shop_beans', '店の豆数', ''),
+      C('shop_share_pct', '店の構成比', '%。値が読めた豆の中での割合（「不明」の行は、店の豆全体のうち読めなかった割合）'),
+      C('market_share_pct', '市場の構成比', '%。店の構成比と同じ数え方'), C('diff_pt', '差', 'ポイント（プラスは市場より多い。「不明」の行は空）'),
       C('from', '集計の開始日', ''), C('to', '集計の終了日', ''),
     ],
   },
   {
-    id: 'shops/shelf_days', ja: '店別/棚にあった日数', about: '豆ごとの、在庫があった期間（入荷 → 在庫切れ・終売）',
+    id: 'shops/shelf_days', ja: '店別/棚にあった日数', about: '豆ごとの、在庫があった期間（入荷 → 在庫切れ・終売）。7日より短い在庫切れのあと同じロットのまま戻ったら、同じ期間として続ける',
     cols: [
       C('key', '商品キー', ''), C('version', '属性の版', ''), C('shop', '店ID', ''), C('name', '商品名', ''), C('country', '国', ''), C('process_category', '精製の区分', ''),
       C('start', '在庫ありになった日', ''), C('end', '在庫がなくなった日', '空なら今も在庫あり'), C('days', '日数', ''),
-      C('left_censored', '記録を始める前から', 'はいなら、本当の入荷日は分からない'), C('right_censored', '今も在庫あり', ''),
+      C('stockouts', '途中の在庫切れ', '期間の途中にはさんだ、7日より短い在庫切れの回数'),
+      C('left_censored', '記録を始める前から', 'はいなら、本当の入荷日は分からない'),
+      C('right_censored', '終わりが決まっていない', '今も在庫がある、または在庫切れになって7日たっていない（また戻るかもしれない）'),
       C('end_reason', '終わり方', 'oos（在庫切れ）・gone（一覧から消えた）・lot（別のロットに変わった）'),
       C('approx', '目安', 'はいなら、始まりか終わりがバックフィル（サイトに載ったかどうか）からの推定。市場の集計には入れない'),
     ],
@@ -254,12 +260,40 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
     if (!months.has(m)) months.set(m, { shops: new Set(), active: new Map(), new: 0, restock: 0, oos: 0, gone: 0, comparable: new Map() });
     return months.get(m);
   };
-  // 在庫があった期間。バックフィルの日に決まった始まり・終わりは、サイトに載ったかどうかからの推定なので「目安」の印を付ける
-  const openSpell = (K, day, leftCensored, approx) => { K.spell = { key: K.key, version: K.versions.length, shop: K.shop, start: day, leftCensored, approx: !!approx }; };
+  // 在庫があった期間。バックフィルの日に決まった始まり・終わりは、サイトに載ったかどうかからの推定なので「目安」の印を付ける。
+  // 在庫切れになっても、すぐには閉じない（K.paused）。RESTOCK_GAP 日より短いうちに同じロットのまま戻れば、同じ期間として続ける
+  const openSpell = (K, day, leftCensored, approx) => {
+    K.spell = { key: K.key, version: K.versions.length, shop: K.shop, start: day, leftCensored, approx: !!approx, stockouts: 0 };
+  };
+  const endSpell = (sp, end, reason, rightCensored = false) => {
+    spells.push({ ...sp, end, days: daysDiff(sp.start, end), rightCensored, endReason: reason });
+  };
+  const flushPause = (K) => { // 在庫切れのまま戻らなかった：在庫切れになった日で閉じる
+    if (!K.paused) return;
+    const { pausedAt, ...sp } = K.paused;
+    endSpell(sp, pausedAt, 'oos');
+    K.paused = null;
+  };
   const closeSpell = (K, day, reason, approx) => {
+    flushPause(K);
     if (!K.spell) return;
-    spells.push({ ...K.spell, end: day, days: daysDiff(K.spell.start, day), rightCensored: false, endReason: reason, approx: K.spell.approx || !!approx });
+    endSpell({ ...K.spell, approx: K.spell.approx || !!approx }, day, reason);
     K.spell = null;
+  };
+  const pauseSpell = (K, day, approx) => {
+    if (!K.spell) return;
+    K.paused = { ...K.spell, approx: K.spell.approx || !!approx, pausedAt: day };
+    K.spell = null;
+  };
+  const resumeOrOpenSpell = (K, day, approx) => {
+    if (K.paused && daysDiff(K.paused.pausedAt, day) < RESTOCK_GAP) {
+      const { pausedAt, ...sp } = K.paused;
+      K.spell = { ...sp, approx: sp.approx || !!approx, stockouts: sp.stockouts + 1 };
+      K.paused = null;
+      return;
+    }
+    flushPause(K);
+    openSpell(K, day, false, approx);
   };
 
   for (const day of days) {
@@ -317,7 +351,7 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
           K.inStock = false;
           K.oosSince = day;
           M.oos++;
-          closeSpell(K, day, 'oos', true);
+          pauseSpell(K, day, true);
         }
       }
 
@@ -336,7 +370,7 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
         let K = keyState.get(r.key);
         const isNew = !K;
         if (isNew) {
-          K = { key: r.key, shop: r.shop, versions: [], missing: 0, missingFrom: null, goneSince: null, inStock: false, everInStock: false, oosSince: null, lastInStock: null, spell: null, sources: new Set(), last: null };
+          K = { key: r.key, shop: r.shop, versions: [], missing: 0, missingFrom: null, goneSince: null, inStock: false, everInStock: false, oosSince: null, lastInStock: null, spell: null, paused: null, sources: new Set(), last: null };
           keyState.set(r.key, K);
           st.keys.add(r.key);
         }
@@ -378,7 +412,7 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
             if (!K.spell) openSpell(K, day, false, !full);
           } else if (!K.inStock) {
             if (!K.everInStock && publishedDay && publishedDay >= st.firstOk && day > st.firstOk) { V.newArrival = true; M.new++; } else M.restock++;
-            openSpell(K, day, false, !full);
+            resumeOrOpenSpell(K, day, !full);
           }
           K.inStock = true;
           K.everInStock = true;
@@ -387,7 +421,7 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
           M.active.set(r.key, r.shop);
           if (day >= windowFrom) windowActive.set(r.key, { shop: r.shop, v: K.versions.length });
         } else {
-          if (K.inStock) { M.oos++; closeSpell(K, day, 'oos', !full); }
+          if (K.inStock) { M.oos++; pauseSpell(K, day, !full); }
           if (K.inStock || isNew) K.oosSince = day;
           K.inStock = false;
         }
@@ -460,9 +494,15 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
 
   // 最後の記録日まで続いている期間を閉じる
   for (const K of keyState.values()) {
+    const lastOk = shopState.get(K.shop)?.lastOk || lastDay;
+    if (K.paused) {
+      // 在庫切れになって RESTOCK_GAP 日たっていなければ、また戻るかもしれないので、終わりは決めない
+      const { pausedAt, ...sp } = K.paused;
+      endSpell(sp, pausedAt, 'oos', daysDiff(pausedAt, lastOk) < RESTOCK_GAP);
+      K.paused = null;
+    }
     if (K.spell) {
-      const end = shopState.get(K.shop)?.lastOk || lastDay;
-      spells.push({ ...K.spell, end: null, days: daysDiff(K.spell.start, end), rightCensored: true, endReason: null });
+      spells.push({ ...K.spell, end: null, days: daysDiff(K.spell.start, lastOk), rightCensored: true, endReason: null });
       K.spell = null;
     }
   }
@@ -633,7 +673,7 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
     const a = attrsOf(sp.key, sp.version);
     return {
       key: sp.key, version: sp.version, shop: sp.shop, name: keyState.get(sp.key)?.name || null, country: a.country || null, process_category: a.processCategory || null, area: a.area || null,
-      start: sp.start, end: sp.end, days: sp.days, left_censored: !!sp.leftCensored, right_censored: !!sp.rightCensored, end_reason: sp.endReason,
+      start: sp.start, end: sp.end, days: sp.days, stockouts: sp.stockouts || 0, left_censored: !!sp.leftCensored, right_censored: !!sp.rightCensored, end_reason: sp.endReason,
       approx: !!sp.approx,
     };
   }).sort((a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : a.start < b.start ? -1 : 1));
@@ -710,21 +750,32 @@ export async function build(dir, { write = true, daily = process.env.DB_EXPORT_D
   }
   tables['shops/shop_price_position'] = sortRows(pos, ['shop', 'band', 'dimension', 'value']);
 
-  /* 店別：品ぞろえの偏り（直近90日に在庫があった豆） */
+  /* 店別：品ぞろえの偏り（直近90日に在庫があった豆）。
+     値が読めた豆の中で比べる（焙煎度を書かない店などで、「不明」が多いだけの差を偏りと取り違えないように）。読めなかった割合は「不明」の行に出す */
   const amix = [];
   const activeW = [...windowActive].map(([key, x]) => ({ key, shop: x.shop, a: attrsOf(key, x.v) }));
+  const shopsW = [...new Set(activeW.map((x) => x.shop))];
   for (const [dimName, fn] of MIX_DIMS) {
+    const known = activeW.filter((x) => fn(x.a) !== UNKNOWN);
     const market = new Map();
-    for (const x of activeW) market.set(fn(x.a), (market.get(fn(x.a)) || 0) + 1);
-    const shopsW = [...new Set(activeW.map((x) => x.shop))];
+    for (const x of known) market.set(fn(x.a), (market.get(fn(x.a)) || 0) + 1);
     for (const shop of shopsW) {
-      const mine = activeW.filter((x) => x.shop === shop);
+      const all = activeW.filter((x) => x.shop === shop);
+      const mine = known.filter((x) => x.shop === shop);
+      const unknown = all.length - mine.length;
+      if (unknown) {
+        amix.push({
+          shop, dimension: dimName, value: UNKNOWN, shop_beans: unknown, shop_share_pct: round1((unknown / all.length) * 100),
+          market_share_pct: round1(((activeW.length - known.length) / activeW.length) * 100), diff_pt: null, from: windowFrom, to: lastDay,
+        });
+      }
+      if (!mine.length) continue; // この見方では、値が読めた豆が1つもない
       const counts = new Map();
       for (const x of mine) counts.set(fn(x.a), (counts.get(fn(x.a)) || 0) + 1);
       for (const [val, total] of market) {
         const c = counts.get(val) || 0;
         const sp = (c / mine.length) * 100;
-        const mp = (total / activeW.length) * 100;
+        const mp = (total / known.length) * 100;
         if (!c && mp < 5) continue; // 店に無く、市場でも少ない値は省く
         amix.push({ shop, dimension: dimName, value: val, shop_beans: c, shop_share_pct: round1(sp), market_share_pct: round1(mp), diff_pt: round1(sp - mp), from: windowFrom, to: lastDay });
       }
@@ -796,6 +847,8 @@ async function writeAll(dir, result) {
   const DCOLS = [C('table', '表', ''), C('ja', '列（日本語）', ''), C('key', '列（tables/ の英語名）', ''), C('desc', '説明', '')];
   await writeIfChanged(path.join(dir, 'exports', '列の説明.csv'), toCSV(describe, DCOLS, { excel: true }));
   await writeIfChanged(path.join(dir, 'README.md'), readme(result));
+  // git に改行を変換させない（Excel 用の CSV は CRLF、ほかは LF のまま保存する。Windows の git の設定に左右されないように）
+  await writeIfChanged(path.join(dir, '.gitattributes'), '* -text\n');
 }
 
 function readme({ lastDay, counts }) {
