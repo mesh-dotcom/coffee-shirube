@@ -776,7 +776,7 @@
       "grams": null
     },
     "page": "2026-12-16",
-    "used": "2026-12-16"
+    "used": "2026-12-23"
   },
   "glitch:ethiopia-guji-hambela-deri": {
     "sig": "35db80db905b6ccc0fb1a452",
@@ -810,7 +810,7 @@
       "grams": null
     },
     "page": "2026-12-16",
-    "used": "2026-12-16"
+    "used": "2026-12-23"
   },
   "glitch:new-colombia-la-loma-whiskey-barrel-natural-100g": {
     "sig": "def66d442b813201cf0d23d0",
@@ -1060,7 +1060,7 @@
       "grams": null
     },
     "page": "2026-12-16",
-    "used": "2026-12-16"
+    "used": "2026-12-23"
   },
   "onibus:ethiopia-chewa-muradi-honey": {
     "sig": "3499450c4e1e4288d5c30c26",
@@ -5252,7 +5252,7 @@
     "used": "2026-12-22"
   },
   "rec:lattemonaka": {
-    "sig": "5c67cbd8bbc7bd2015dbcae4",
+    "sig": "22ebc86d4fa0b65e6ce95450",
     "spec": "",
     "data": {
       "is_coffee_beans": false,
@@ -5274,8 +5274,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-16",
-    "used": "2026-12-16"
+    "page": "2026-12-23",
+    "used": "2026-12-23"
   },
   "rec:shopper": {
     "sig": "a8ebcb610378aa425e8ab234",
@@ -5826,7 +5826,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-06",
+    "page": "2026-12-23",
     "used": "2026-12-20"
   },
   "bluebottle:s231529": {
@@ -5982,7 +5982,7 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-06",
+    "page": "2026-12-23",
     "used": "2026-12-20"
   },
   "bluebottle:s230655": {
@@ -9934,7 +9934,7 @@
     "used": "2026-12-19"
   },
   "leaves:panama-lost-origin-finca-maya-293-geisha-depulped": {
-    "sig": "3cddc3de858340d12cc5ff19",
+    "sig": "e11fdeb28a109562ab50cc9a",
     "spec": "",
     "data": {
       "is_coffee_beans": true,
@@ -9958,8 +9958,8 @@
       "price_yen": null,
       "grams": null
     },
-    "page": "2026-12-20",
-    "used": "2026-12-20"
+    "page": "2026-12-23",
+    "used": "2026-12-23"
   },
   "leaves:honduras-las-marinas-geisha-washed": {
     "sig": "36a9d8c698424b9b4715963d",
@@ -10080,5 +10080,217 @@
     },
     "page": "2026-12-22",
     "used": "2026-12-22"
+  },
+  "glitch:new-china-dehong-yuan-yin-yuan-150g": {
+    "sig": "e1b4743f8797578d58f955fd",
+    "spec": "b7240a7033f7cf93f61a55e4",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "中国",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "カティモール",
+        "7963"
+      ],
+      "process_groups": [
+        "ハニー",
+        "特殊発酵"
+      ],
+      "process_note": "Yeast Fermentation Honey",
+      "altitude": "1,400–1,580m",
+      "roast": null,
+      "notes": [
+        "烏龍茶",
+        "紅茶",
+        "ライチ",
+        "ピーチ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-23",
+    "used": "2026-12-23"
+  },
+  "glitch:new-colombia-pitalito-aroma-nativo-100g-1": {
+    "sig": "46eb85443e8c4580fba71f2b",
+    "spec": "34a770aed1336eff97220f2e",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コロンビア",
+      "region": null,
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ピンクブルボン"
+      ],
+      "process_groups": [],
+      "process_note": null,
+      "altitude": "1,700–1,750m",
+      "roast": null,
+      "notes": [
+        "マンダリン",
+        "パッションフルーツ",
+        "アールグレイ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-23",
+    "used": "2026-12-23"
+  },
+  "glitch:costa-rica-tarrazu-la-montana": {
+    "sig": "72d12be5451ec7b6f96d4b6b",
+    "spec": "a7ce1bdaea3095edb68e3bba",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コスタリカ",
+      "region": "タラス",
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "Esperanza"
+      ],
+      "process_groups": [
+        "ナチュラル",
+        "アナエロビック"
+      ],
+      "process_note": "アナエロビックナチュラル",
+      "altitude": "1,900m",
+      "roast": null,
+      "notes": [
+        "シナモン",
+        "ミルクチョコレート",
+        "ドライオレンジ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-23",
+    "used": "2026-12-23"
+  },
+  "glitch:colombia-quindio-las-marias-glitch-lot": {
+    "sig": "f4c203e6bbe16c8f058234e2",
+    "spec": "5fc7eedfc793302e6845ce15",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コロンビア",
+      "region": "キンディオ",
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "ゲイシャ"
+      ],
+      "process_groups": [
+        "ナチュラル"
+      ],
+      "process_note": null,
+      "altitude": "2,000m",
+      "roast": null,
+      "notes": [
+        "グリーンプラム",
+        "Red Currant",
+        "ベリー",
+        "ハーブ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-23",
+    "used": "2026-12-23"
+  },
+  "glitch:kenya-kiambu-gititu": {
+    "sig": "96d1e12dfba2596da8a0cce1",
+    "spec": "3b62641e847f47e19238b0c2",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "ケニア",
+      "region": "キアンブ",
+      "maker": null,
+      "maker_kind": null,
+      "producer": null,
+      "station": null,
+      "varieties": [
+        "SL28",
+        "ルイル11",
+        "バティアン"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,300m",
+      "roast": null,
+      "notes": [
+        "マンダリン",
+        "チェリー",
+        "トマト",
+        "レーズン",
+        "ハーブ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-23",
+    "used": "2026-12-23"
+  },
+  "rec:ffty-5-brumas-sl28-w-costarica": {
+    "sig": "bf2565ee07b27d605b9a6273",
+    "spec": "9ffc53a2efe6712a4df799da",
+    "data": {
+      "is_coffee_beans": true,
+      "single_origin": true,
+      "sold_out": false,
+      "product_name": null,
+      "country": "コスタリカ",
+      "region": "コスタリカ、タラス",
+      "maker": "モンタノ",
+      "maker_kind": "農園",
+      "producer": "ファン・ラモン・アルヴァラド・ロドリゲス",
+      "station": null,
+      "varieties": [
+        "SL28"
+      ],
+      "process_groups": [
+        "ウォッシュト"
+      ],
+      "process_note": null,
+      "altitude": "1,800m",
+      "roast": "中煎り",
+      "notes": [
+        "フローラル",
+        "はちみつ",
+        "シトラス",
+        "オレンジ"
+      ],
+      "price_yen": null,
+      "grams": null
+    },
+    "page": "2026-12-23",
+    "used": "2026-12-23"
   }
 }
