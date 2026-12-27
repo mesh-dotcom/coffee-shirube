@@ -156,14 +156,36 @@ const site = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 const block = site.match(/\/\* TASTES:START[\s\S]*?\*\/([\s\S]*?)\/\* TASTES:END \*\//);
 assert.ok(block, 'index.html に風味タイプの定義がある');
 const toKata = (s) => s.replace(/[ぁ-ゖ]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) + 0x60));
-const { tastesOf } = new Function('toKata', `${block[1]}; return { tastesOf };`)(toKata);
+const { TASTES, tastesOf, flavorOf, likeness, isDecaf } = new Function('toKata', `${block[1]}; return { TASTES, tastesOf, flavorOf, likeness, isDecaf };`)(toKata);
+const groupOf = new Map(TASTES.map((t) => [t.id, t.group || t.id])); // サイトの分け方 → 収集側の分け方（サイトのほうが細かい）
 for (const [name, group] of FLAVOR_GROUPS) {
   const got = tastesOf([name]);
-  if (group) assert.ok(got.includes(group), `「${name}」はサイトで ${group} に入るはず（実際: ${got.join(',') || 'なし'}）`);
+  if (group) assert.ok(got.some((id) => groupOf.get(id) === group), `「${name}」はサイトで ${group} に入るはず（実際: ${got.join(',') || 'なし'}）`);
   else assert.deepEqual(got, [], `「${name}」はどの風味タイプにも入らないはず（実際: ${got.join(',')}）`);
 }
 assert.deepEqual(tastesOf(['グレープフルーツ']), ['citrus'], 'グレープフルーツを果実に数えない');
-assert.deepEqual(tastesOf(['ココナッツ']), ['fruity'], 'ココナッツをナッツに数えない');
+assert.deepEqual(tastesOf(['ココナッツ']), ['tropical'], 'ココナッツをナッツに数えない');
 assert.deepEqual(tastesOf(['バランス']), [], 'バランスをバラと読まない');
+assert.deepEqual(tastesOf(['フルーティー']), [], 'フルーティーをティーと読まない');
+assert.deepEqual(['ブルーベリー', 'ドライアプリコット', '赤りんご', 'パッションフルーツ'].map((n) => tastesOf([n]).join()), ['berry', 'stone', 'pome', 'tropical'], '果実を4つに分ける');
+assert.deepEqual(['Red Currant', 'Banana', 'Sencha', 'Walnut'].map((n) => tastesOf([n]).join()), ['berry', 'tropical', 'tea', 'choco'], '英語のままの言葉も分ける');
+const words = TASTES.flatMap((t) => t.words.flatMap((w) => w.split('='))).map((w) => toKata(w.normalize('NFKC').toLowerCase()));
+assert.equal(new Set(words).size, words.length, '同じ言葉を2か所に書いていない');
+
+// 似た味：同じ味の別の書き方は同じとみなし、重なりが無ければ0、同じ組み合わせならいちばん近い
+const like = (a, b) => likeness(flavorOf(a), flavorOf(b));
+assert.equal(like(['いちご'], ['ストロベリー', '紅茶']).same, 1, 'いちごとストロベリーは同じ味');
+assert.equal(like(['紅茶'], ['チョコレート']).score, 0, '重なりが無い');
+assert.ok(like(['ベリー', 'チョコレート'], ['ベリー', 'チョコレート']).score > like(['ベリー', 'チョコレート'], ['ベリー', '紅茶']).score, '多く重なるほど近い');
+assert.deepEqual([like(['りんご'], ['梨']).same, like(['りんご'], ['梨']).type], [0, 1], '言葉がちがっても、味のタイプが同じなら近い');
+assert.equal(like([], ['紅茶']).score, 0, '風味の言葉が無い豆とは、くらべない');
+
+// デカフェは、お店が名前か精製の欄に書いているものだけ
+for (const name of ['【デカフェ】エチオピア', 'ナイトライト・ディカフェ', 'カフェインレス コロンビア', 'ETHIOPIA Decaf']) assert.equal(isDecaf({ name }), true, name);
+assert.equal(isDecaf({ name: 'エチオピア', processNote: 'シュガーケーン デカフェ' }), true, '精製の欄に書いてある');
+assert.equal(isDecaf({ name: 'FAZENDA UM - BRAZIL', url: 'https://a.test/products/fazenda-um-decaf' }), false, 'アドレスからは推測しない');
+
+// 表示の処理に、書きまちがい（読めない書き方）が無いか
+for (const m of site.matchAll(/<script>([\s\S]*?)<\/script>/g)) assert.doesNotThrow(() => new Function(m[1]), 'index.html のスクリプトが読める');
 
 console.log('部品のチェックに通りました');
