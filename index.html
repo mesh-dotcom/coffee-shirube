@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-90 16 16)'%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C2364F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-0.00'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%238460B9' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-12.57'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C78A0A' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-25.13'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23A9672F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-37.70'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%236A4029' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-50.26'/%3E%3C/g%3E%3C/svg%3E">
 <title>珈琲しるべ｜好きな味のコーヒー豆を、お店をまたいで探せる</title>
-<meta name="description" content="好きな味のスペシャルティコーヒー豆を、お店をまたいで探せるサイト。風味・産地・品種・精製・つくり手から絞り込んで、そのままお店のページへ。">
+<meta name="description" content="好きな味のスペシャルティコーヒー豆を、お店をまたいで探せるサイト。風味・予算・産地・品種・精製から絞り込んで、そのままお店のページへ。似た味の豆もさがせます。">
 <meta property="og:title" content="珈琲しるべ">
 <meta property="og:description" content="好きな味の豆を、お店をまたいで探せる。スペシャルティコーヒーの横断検索サイトです。">
 <meta property="og:type" content="website">
@@ -50,7 +50,10 @@
   --on-accent:#FFF8F5;
   --accent-soft:rgba(165,42,49,.08);
   --scrim:rgba(24,18,14,.45);
-  --t-fruity:#C2364F;
+  --t-berry:#C2364F;
+  --t-stone:#DB6E48;
+  --t-pome:#5E8A3A;
+  --t-tropical:#1F8A86;
   --t-floral:#8460B9;
   --t-citrus:#C78A0A;
   --t-tea:#A9672F;
@@ -66,14 +69,14 @@
   :root:not([data-theme="light"]){
     --bg:#16130F; --surface:#201B16; --surface-2:#2B251F; --ink:#EEE7DA; --muted:#AAA08D; --line:#3A322A; --dash:#62594D;
     --accent:#E3626A; --on-accent:#1B0F0F; --accent-soft:rgba(227,98,106,.14); --scrim:rgba(0,0,0,.62);
-    --t-fruity:#EF7389; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
+    --t-berry:#EF7389; --t-stone:#F2A07E; --t-pome:#A6CB7C; --t-tropical:#69C7C1; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#16130F; --surface:#201B16; --surface-2:#2B251F; --ink:#EEE7DA; --muted:#AAA08D; --line:#3A322A; --dash:#62594D;
   --accent:#E3626A; --on-accent:#1B0F0F; --accent-soft:rgba(227,98,106,.14); --scrim:rgba(0,0,0,.62);
-  --t-fruity:#EF7389; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
+  --t-berry:#EF7389; --t-stone:#F2A07E; --t-pome:#A6CB7C; --t-tropical:#69C7C1; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
   color-scheme:dark;
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -85,7 +88,10 @@ button,input,select{font:inherit;color:inherit}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 html.sheet-open body{overflow:hidden}
 
-.t-fruity{--tc:var(--t-fruity)}
+.t-berry{--tc:var(--t-berry)}
+.t-stone{--tc:var(--t-stone)}
+.t-pome{--tc:var(--t-pome)}
+.t-tropical{--tc:var(--t-tropical)}
 .t-floral{--tc:var(--t-floral)}
 .t-citrus{--tc:var(--t-citrus)}
 .t-tea{--tc:var(--t-tea)}
@@ -98,7 +104,7 @@ html.sheet-open body{overflow:hidden}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
 .brand{display:inline-flex;align-items:center;gap:9px}
 .logo{width:24px;height:24px;flex:none;border-radius:50%;
-  background:conic-gradient(var(--t-fruity) 0 72deg,var(--t-floral) 0 144deg,var(--t-citrus) 0 216deg,var(--t-tea) 0 288deg,var(--t-choco) 0 360deg);
+  background:conic-gradient(var(--t-berry) 0 72deg,var(--t-floral) 0 144deg,var(--t-citrus) 0 216deg,var(--t-tea) 0 288deg,var(--t-choco) 0 360deg);
   -webkit-mask:radial-gradient(circle,transparent 0 4.5px,#000 5px);mask:radial-gradient(circle,transparent 0 4.5px,#000 5px)}
 .wordmark{font-family:var(--hand);font-weight:600;font-size:23px;letter-spacing:.06em;line-height:1}
 .favbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;cursor:pointer;white-space:nowrap}
@@ -106,6 +112,12 @@ html.sheet-open body{overflow:hidden}
 .favbtn[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 .favbtn[aria-pressed="true"] svg path{fill:currentColor}
 .favbtn:disabled{opacity:.55;cursor:default}
+
+/* お知らせ（「気になる」に入れた豆が載らなくなったとき） */
+.news{display:flex;align-items:center;gap:6px;margin-top:10px;padding:6px 6px 6px 14px;border:1px solid var(--accent);border-radius:14px;background:var(--accent-soft);font-size:13px;line-height:1.6}
+.news p{flex:1;min-width:0;margin:0;overflow-wrap:anywhere}
+.news .like{background:var(--surface);padding:5px 14px;font-size:13px}
+.news .icon-btn{width:36px;height:36px;background:transparent}
 
 /* 見出し */
 .hero{padding-block:22px 0}
@@ -119,16 +131,16 @@ html.sheet-open body{overflow:hidden}
 
 /* 味を選ぶ */
 .tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.tgrid .tc:last-child{grid-column:1 / -1}
-@media (min-width:760px){.tgrid{grid-template-columns:repeat(6,minmax(0,1fr))}.tgrid .tc{grid-column:span 2}.tgrid .tc:nth-child(n+4){grid-column:span 3}}
-@media (min-width:1000px){.tgrid{grid-template-columns:repeat(4,minmax(0,1fr)) minmax(0,1.35fr)}.tgrid .tc,.tgrid .tc:nth-child(n+4){grid-column:auto}}
-.tc{display:grid;grid-template-columns:24px minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:10px;row-gap:1px;align-items:center;text-align:left;
-  padding:11px 12px;min-height:62px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer;transition:border-color .15s,background-color .15s}
+@media (min-width:760px){.tgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tc{display:grid;grid-template-columns:22px minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:9px;row-gap:1px;align-items:center;text-align:left;
+  padding:8px 11px;min-height:56px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer;transition:border-color .15s,background-color .15s}
 .tc:hover{border-color:var(--tc)}
-.tc .sw{grid-row:1 / span 2;width:24px;height:24px;border-radius:50%;background:var(--tc);display:grid;place-items:center;color:var(--surface)}
-.tc .tl{grid-column:2;font-family:var(--hand);font-weight:600;font-size:16.5px;line-height:1.3;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tc .te{grid-column:2 / span 2;grid-row:2;font-size:12px;color:var(--muted);line-height:1.4;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tc .tn{grid-column:3;grid-row:1;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tc .sw{grid-row:1 / span 2;width:22px;height:22px;border-radius:50%;background:var(--tc);display:grid;place-items:center;color:var(--surface)}
+.tc .tl{grid-column:2 / span 2;font-family:var(--hand);font-weight:600;font-size:clamp(14px,4.1vw,16.5px);line-height:1.3;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tc .te{grid-column:2;grid-row:2;font-size:12px;color:var(--muted);line-height:1.4;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tc .tn{grid-column:3;grid-row:2;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (min-width:760px) and (max-width:899px){.tc .tl{font-size:15px}}
+@media (max-width:349px){.tc{grid-template-columns:16px minmax(0,1fr) auto;column-gap:6px;padding-inline:8px}.tc .sw{width:16px;height:16px}}
 .tc[aria-pressed="true"]{border-color:var(--tc);background:var(--surface);background:color-mix(in srgb,var(--tc) 12%,var(--surface))}
 .tc:disabled{opacity:.42;cursor:default}
 .tc:disabled:hover{border-color:var(--line)}
@@ -145,6 +157,11 @@ html.sheet-open body{overflow:hidden}
 .rc svg{flex:none;color:var(--muted)}
 .rc.on{border-color:var(--accent);background:var(--accent-soft)}
 .rc.on .rl{color:var(--muted)}
+.rc.flag{padding-right:14px}
+.rc.flag.on .rl{color:var(--ink);font-weight:600}
+.rc.flag.on svg{color:var(--accent)}
+.rc:disabled{opacity:.45;cursor:default}
+.rc:disabled:hover{border-color:var(--line)}
 .search{display:flex;align-items:center;gap:10px;margin-top:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding-inline:14px;min-height:46px}
 .search:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .search svg{flex:none;color:var(--muted)}
@@ -158,6 +175,7 @@ html.sheet-open body{overflow:hidden}
 @media (min-width:720px){.bar{display:flex;flex-wrap:wrap;justify-content:space-between}.bar-l{flex:1;min-width:0}.bar .share{order:3}}
 .bar-l{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
 .count{margin:0;font-weight:600;font-size:16px}
+.count .n{display:inline-block;font-weight:400;font-size:13px;color:var(--muted)}
 .clear{border:0;background:none;color:var(--accent);font-size:13px;padding:4px 2px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .ctrls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .seg{display:inline-flex;background:var(--surface-2);border-radius:999px;padding:3px}
@@ -171,15 +189,22 @@ html.sheet-open body{overflow:hidden}
 
 .cards{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:860px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.card{display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px}
+.lead{margin:24px 0 10px;font-size:14.5px;font-weight:600}
+.lead:first-child{margin-top:0}
+.lead .n{margin-left:8px;font-weight:400;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.lead-s{margin:-4px 0 12px;font-size:13px;color:var(--muted)}
+.card{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px}
 .c-body{flex:1;min-width:0}
-.c-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
-.tps{display:flex;flex-wrap:wrap;gap:6px}
-.tp{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;border-radius:999px;padding:1px 10px 1px 8px;font-size:12px;line-height:1.8;cursor:pointer;
+.tps{margin-bottom:10px;display:flex;flex-wrap:wrap;gap:5px}
+.tp{display:inline-flex;align-items:center;gap:5px;border:1px solid transparent;border-radius:999px;padding:1px 9px 1px 7px;font-size:12px;line-height:1.8;cursor:pointer;
   background:var(--surface-2);background:color-mix(in srgb,var(--tc) 13%,var(--surface))}
 .tp i{width:8px;height:8px;border-radius:50%;background:var(--tc)}
 .tp.on{border-color:var(--tc)}
-.badges{display:flex;align-items:center;gap:8px;margin-left:auto;flex:none}
+.dc{font-size:11.5px;font-weight:600;line-height:1.7;color:var(--ink);border:1px solid var(--dash);border-radius:999px;padding:0 8px;white-space:nowrap}
+.tp.dc{padding:1px 10px;font-weight:500;line-height:1.8;background:transparent;border-color:var(--dash)}
+.tp.dc.on{border-color:var(--accent);color:var(--accent)}
+.badges{position:absolute;top:-10px;right:14px;display:flex;align-items:center;gap:6px}
+.badges .new,.badges .pr{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 9px;line-height:18px}
 .new{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--accent)}
 .pr{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;line-height:1.7;color:var(--muted);border:1px solid var(--dash);border-radius:5px;padding:0 6px;vertical-align:middle}
 .origin{margin:0;font-size:13px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
@@ -188,6 +213,8 @@ html.sheet-open body{overflow:hidden}
 .pname{margin:2px 0 0;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
 .notes{margin:10px 0 0;font-family:var(--hand);font-weight:600;font-size:16px;line-height:1.6}
 .nt{display:inline-block;max-width:100%}
+.like{flex:none;display:inline-flex;align-items:center;border:1px solid var(--dash);background:transparent;color:var(--ink);border-radius:999px;padding:3px 12px;font-weight:500;font-size:12.5px;line-height:1.7;white-space:nowrap;cursor:pointer}
+.like:hover{border-color:var(--accent);color:var(--accent)}
 .meta{margin:10px 0 0;display:grid;gap:2px;font-size:13.5px}
 .meta div{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:10px}
 .meta dt{color:var(--muted)}
@@ -200,7 +227,8 @@ html.sheet-open body{overflow:hidden}
 .c-foot{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
 .c-buy{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-top:2px}
 .buy{min-width:0}
-.shopname{margin:0;font-size:12.5px;font-weight:600;letter-spacing:.02em}
+.c-shop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-block:-5px 6px}
+.shopname{margin:0;min-width:0;font-size:12.5px;font-weight:600;letter-spacing:.02em}
 .price{margin:1px 0 0;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
 .price .g{font-weight:400;font-size:13px;color:var(--muted)}
 .per{margin:0;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -222,6 +250,25 @@ html.sheet-open body{overflow:hidden}
 .shop-info dt{color:var(--muted)}
 .shop-info dd{margin:0}
 .shop-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;color:var(--accent);font-size:13.5px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+/* 似た味の豆（シートの中）と、いまは載っていない「気になる」 */
+.lks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.lk{min-width:0;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--surface)}
+.lk-o{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;font-size:12.5px;color:var(--muted)}
+.lk-t{margin:1px 0 0;font-size:15px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.lk-n{margin:5px 0 0;font-family:var(--hand);font-weight:600;font-size:15px;line-height:1.6;color:var(--muted)}
+.lk-n b{font-weight:600;color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px}
+.lk .c-buy{margin-top:8px}
+.gone{margin-top:30px}
+.gone:first-child{margin-top:0}
+.gone .lks{gap:12px}
+@media (min-width:860px){.gone .lks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gone .lk{background:transparent;border-style:dashed;border-color:var(--dash)}
+.gone .lk-n{color:var(--ink)}
+.g-acts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:10px}
+.g-acts .like{padding:7px 14px;font-size:13px}
+.g-link{display:inline-flex;align-items:center;gap:5px;border:0;background:none;padding:6px 0;font-size:13px;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.g-link:hover{color:var(--accent)}
 
 .more{display:block;width:100%;margin-top:12px;min-height:46px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;font-size:14px;font-weight:600;cursor:pointer}
 .more:hover{border-color:var(--dash)}
@@ -255,9 +302,11 @@ html.ga .no-ga{display:none}
 .contact{user-select:all;color:var(--ink);font-weight:600;overflow-wrap:anywhere}
 .foot .shop-link{color:var(--accent);margin-top:2px;overflow-wrap:anywhere}
 
-.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13.5px;max-width:calc(100% - 32px);box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.toast{width:max-content;position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:13.5px;max-width:calc(100% - 32px);box-shadow:0 6px 20px rgba(0,0,0,.18)}
 
-/* 候補を選ぶシート */
+.toast button{margin-left:12px;border:0;background:none;color:inherit;font-weight:600;padding:4px 2px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* 候補を選ぶシート（似た味の豆を出すときにも使う） */
 .scrim{position:fixed;inset:0;background:var(--scrim);opacity:0;transition:opacity .2s;z-index:40}
 .scrim.on{opacity:1}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;background:var(--surface);color:var(--ink);border-radius:20px 20px 0 0;max-height:84vh;max-height:84dvh;display:flex;flex-direction:column;padding:16px 16px calc(14px + env(safe-area-inset-bottom,0px));transform:translateY(100%);transition:transform .24s cubic-bezier(.2,.8,.2,1);box-shadow:0 -10px 40px rgba(0,0,0,.18)}
@@ -280,6 +329,7 @@ html.ga .no-ga{display:none}
 .opt[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
 .opt:disabled{opacity:.42;cursor:default}
 .ck{width:20px;height:20px;border-radius:6px;border:1.5px solid var(--dash);display:grid;place-items:center;color:var(--on-accent)}
+.ck.one{border-radius:50%}
 .opt[aria-pressed="true"] .ck{background:var(--accent);border-color:var(--accent)}
 .ol{display:flex;flex-direction:column;min-width:0}
 .meta-s{font-size:12px;color:var(--muted)}
@@ -300,6 +350,11 @@ html.ga .no-ga{display:none}
     <div class="brand"><span class="logo" aria-hidden="true"></span><span class="wordmark">珈琲しるべ</span></div>
     <button type="button" class="favbtn" id="favOnly" aria-pressed="false"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>気になる <span class="n" id="favN">0</span></button>
   </header>
+  <div class="news" id="news" role="status" hidden>
+    <p id="newsText"></p>
+    <button type="button" class="like" id="newsGo">見る</button>
+    <button type="button" class="icon-btn" id="newsClose" aria-label="このお知らせを閉じる"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
 
   <section class="hero">
     <h1><span class="ph">好きな味の豆を、</span><span class="ph">お店をまたいで探せる。</span></h1>
@@ -309,11 +364,11 @@ html.ga .no-ga{display:none}
   <section aria-labelledby="tasteTitle">
     <div class="sh"><h2 id="tasteTitle">どんな風味が好き？</h2><span class="note">いくつでも選べます</span></div>
     <div class="tgrid" id="tastes"></div>
-    <p class="tip" id="tip">迷ったら、果実（明るい酸味）とチョコ・ナッツ（まろやかなコク）の豆を1つずつ飲みくらべると、好みがつかみやすくなります。</p>
+    <p class="tip" id="tip">迷ったら、ベリー（明るい酸味）とチョコ・ナッツ（まろやか）を飲みくらべると、好みがつかみやすくなります。</p>
   </section>
 
   <section aria-labelledby="refineTitle">
-    <div class="sh"><h2 id="refineTitle">こだわりで絞る</h2></div>
+    <div class="sh"><h2 id="refineTitle">条件で絞る</h2></div>
     <div class="rrow" id="refine"></div>
     <label class="search">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
@@ -347,6 +402,7 @@ html.ga .no-ga{display:none}
       <ul class="points">
         <li><b>お店をまたいで探せる</b>いろいろなロースターの豆を、ひとつの画面でくらべられます。</li>
         <li><b>好きな味から選べる</b>産地や品種がわからなくても、風味の好みから探せます。</li>
+        <li><b>似た味の豆をさがせる</b>気に入った豆が売り切れても、風味の近い豆をお店をまたいで見つけられます。</li>
         <li><b>買うのはお店のサイトで</b>送料はお店ごとにかかります。「お店ごと」の表示で、まとめ買いするお店を選べます。</li>
       </ul>
       <p>名前の「しるべ」は、道しるべのことです。好きな味の豆までの道案内になれたら、という意味を込めています。</p>
@@ -368,7 +424,7 @@ html.ga .no-ga{display:none}
         <li>載せているのは、産地・品種・精製・つくり手・風味の言葉・価格・容量といった事実と、お店の商品ページへのリンクだけです。商品の説明文や写真は載せていません。</li>
         <li>情報は1日1回、お店のサイトに間をあけてアクセスして集めています。robots.txt やページの指定で収集を断っているところ、利用規約で自動収集を禁止しているお店、ログインが必要なページからは集めません。</li>
         <li>店名は文字だけで載せ、ロゴは使っていません。</li>
-        <li>おすすめ順は、風味・品種・精製などの情報がそろっている豆と新しく入った豆を上にして、同じお店が続かないように並べています。掲載料やアフィリエイトの有無で順番は変えません。</li>
+        <li>おすすめ順は、風味・品種・精製などの情報がそろっている豆と新しく入った豆を上にして、同じお店が続かないように並べています。風味を2つ以上選んだときは、合う数が多い豆を先に出します。似た味の豆は、お店が書いている風味の言葉が近い順に出します（同じくらいなら、精製や産地が同じ豆を先にします）。掲載料やアフィリエイトの有無で順番は変えません。</li>
         <li id="adRule">いまは広告・有料掲載・アフィリエイトリンクはありません。入れるときは、その豆やお店に「PR」と表示します。</li>
         <li>掲載の停止を求められたお店は、確認しだい掲載をやめます。</li>
       </ul>
@@ -391,7 +447,7 @@ html.ga .no-ga{display:none}
         </dl>
         <p>送りたくないときは、<a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener noreferrer">Google アナリティクス オプトアウト アドオン</a> を入れるか、ブラウザで Cookie を断ってください。断っても、サイトはそのまま使えます。</p>
       </div>
-      <p>「気になる」に入れた豆は、お使いのブラウザの中にだけ保存され、どこにも送られません。</p>
+      <p>「気になる」に入れた豆（豆の名前や風味などの控えも）は、お使いのブラウザの中にだけ保存され、どこにも送られません。</p>
     </section>
   </footer>
 </div>
@@ -437,6 +493,7 @@ html.ga .no-ga{display:none}
 
   let SHOPS = {};
   let BEANS = [];
+  let LIVE = new Map(); // いま載っている豆（id → 豆）
   let GENERATED = null;
   let GEN_DAY = '';
   let GEN_TEXT = '';
@@ -462,41 +519,78 @@ html.ga .no-ga{display:none}
 
   /* ===== 風味のタイプ（お店の書くフレーバーの言葉から振り分ける） ===== */
   /* TASTES:START（収集側の風味の辞書と食い違わないよう、tests/unit.mjs がここを読んで確かめる） */
+  // 言葉は、「=」でつないだものを同じ味とみなす（似た味をくらべるときと、キーワードで探すときに使う。先頭がその味の代表）。
+  // group は、収集側の辞書（scripts/rules.mjs の FLAVORS）での分類。書いていなければ id と同じ。
+  // alias は、キーワードに入れると、そのタイプの豆がぜんぶ当たる言葉
   const TASTES = [
-    { id: 'fruity', short: '果実', eg: 'ベリー・桃', alias: 'フルーティ フルーツ',
-      words: ['ベリー', 'カシス', 'プラム', 'すもも', 'プルーン', 'チェリー', 'さくらんぼ', 'ライチ', '桃', 'もも', 'ピーチ', 'ネクタリン', 'アプリコット', 'あんず', '杏', 'デラウェア', '巨峰', 'ぶどう',
-        'グレープ', 'マスカット', 'りんご', 'アップル', '梨', 'パイナップル', 'マンゴー', 'グアバ', 'パパイヤ', 'トロピカル', 'パッションフルーツ', 'メロン', 'スイカ', 'ウォーターメロン', 'ココナッツ',
-        'いちご', 'ストロベリー', 'ワイン', 'ワイニー', 'レーズン', 'ドライフルーツ', 'キウイ', 'いちじく', 'ザクロ', 'フルーツ', 'フルーティ'] },
-    { id: 'floral', short: '花', eg: 'ジャスミン・バラ', alias: 'フローラル 華やか',
-      words: ['フローラル', 'ジャスミン', 'キンモクセイ', '金木犀', 'ローズ', 'バラ', 'ラベンダー', 'エルダーフラワー', 'フラワー', 'オレンジブロッサム', 'ブロッサム', 'ハイビスカス', 'すみれ', 'バイオレット', 'カモミール', '桜', '花'] },
-    { id: 'citrus', short: '柑橘', eg: 'オレンジ・レモン', alias: 'シトラス さわやか 爽やか',
-      words: ['オレンジ', 'レモン', 'ライム', 'グレープフルーツ', 'シトラス', '柑橘', 'みかん', 'ゆず', '柚子', 'マンダリン', 'タンジェリン', 'ベルガモット', 'すだち', 'かぼす', '甘夏', '金柑', '文旦'] },
-    { id: 'tea', short: '紅茶', eg: '紅茶・ハーブ', alias: 'ティーライク すっきり お茶',
-      words: ['紅茶', 'ティー', '烏龍', 'ウーロン', '緑茶', '煎茶', 'ほうじ茶', 'ダージリン', 'アッサム', 'ハーブ', 'レモングラス', 'アールグレイ', 'ルイボス', 'ミント'] },
-    { id: 'choco', short: 'チョコ・ナッツ', eg: 'ココア・キャラメル', alias: 'チョコレート 香ばしい 甘い まろやか コク',
-      words: ['チョコ', 'ココア', 'カカオ', 'ナッツ', 'アーモンド', 'ピーナッツ', 'ピスタチオ', 'マカダミア', 'カシュー', 'ヘーゼル', 'くるみ', 'キャラメル', 'カラメル', 'ブラウンシュガー', '黒糖', '黒蜜', 'はちみつ', '蜂蜜',
-        'メープル', 'クッキー', 'トフィー', 'バニラ', 'ヌガー', 'プラリネ', 'ビスケット', 'モラセス'] }
+    { id: 'berry', group: 'fruity', short: 'ベリー', eg: 'いちご', alias: 'ベリー フルーティ フルーツ 果実',
+      words: ['ストロベリー=いちご=苺', 'ブルーベリー', 'ラズベリー', 'ブラックベリー', 'クランベリー', 'ベリー', 'カシス=ブラックカラント', 'レッドカラント=red currant', 'レッドフルーツ', 'ザクロ'] },
+    { id: 'stone', group: 'fruity', short: '桃・あんず', eg: 'さくらんぼ', alias: 'ストーンフルーツ フルーティ フルーツ 果実',
+      words: ['桃=もも=ピーチ', 'ネクタリン', 'アプリコット=あんず=杏', 'プラム=すもも=プルーン', 'チェリー=さくらんぼ', 'ストーンフルーツ', 'びわ', '柿'] },
+    { id: 'pome', group: 'fruity', short: 'りんご・ぶどう', eg: '梨・ワイン', alias: 'フルーティ フルーツ 果実',
+      words: ['りんご=アップル', '梨', 'ぶどう=グレープ=巨峰=デラウェア', 'マスカット', 'レーズン', 'いちじく', 'ドライフルーツ', 'ワイン=ワイニー'] },
+    { id: 'tropical', group: 'fruity', short: 'トロピカル', eg: 'マンゴー', alias: 'トロピカル 南国 フルーティ フルーツ 果実',
+      words: ['トロピカル', 'マンゴー', 'パイナップル', 'パッションフルーツ', 'ライチ', 'グアバ', 'パパイヤ', 'バナナ=banana', 'マンゴスチン=mangosteen', 'スターフルーツ=star fruit', 'キウイ', 'メロン', 'スイカ=ウォーターメロン', 'ココナッツ'] },
+    { id: 'citrus', short: '柑橘', eg: 'オレンジ', alias: '柑橘 シトラス さわやか 爽やか',
+      words: ['オレンジ', 'レモン', 'ライム', 'グレープフルーツ', 'シトラス=柑橘', 'マンダリン=みかん=タンジェリン', 'ゆず=柚子', 'ベルガモット', 'すだち', 'かぼす', '甘夏', '金柑', '文旦'] },
+    { id: 'floral', short: '花', eg: 'ジャスミン', alias: '花 フローラル 華やか',
+      words: ['フローラル', 'ジャスミン', 'キンモクセイ=金木犀', 'ローズ=バラ', 'ラベンダー', 'エルダーフラワー', 'フラワー=white flower', 'オレンジブロッサム', 'ブロッサム', 'ハイビスカス', 'バイオレット=すみれ', 'カモミール', '桜', '花'] },
+    { id: 'tea', short: '紅茶', eg: 'ハーブ', alias: '紅茶 ティーライク すっきり お茶',
+      words: ['紅茶=ティー', 'ダージリン', 'アッサム', 'アールグレイ', '烏龍=ウーロン', '緑茶=煎茶=sencha', 'ほうじ茶', 'ハーブ', 'レモングラス', 'ルイボス', 'ミント'] },
+    { id: 'choco', short: 'チョコ・ナッツ', eg: 'キャラメル', alias: 'チョコ ナッツ チョコレート 香ばしい 甘い まろやか コク',
+      words: ['チョコ', 'ココア=カカオ', 'ナッツ', 'アーモンド', 'ピーナッツ', 'ピスタチオ', 'マカダミア', 'カシュー', 'ヘーゼル', 'くるみ=ウォルナット=walnut', 'キャラメル=カラメル', 'ブラウンシュガー=黒糖', '黒蜜',
+        'さとうきび=sugar cane=cane sugar', 'はちみつ=蜂蜜=ハニー', 'メープル', 'クッキー', 'ビスケット', 'トフィー', 'バニラ=vainilla', 'ヌガー', 'プラリネ', 'モラセス', 'ブリュレ'] }
   ];
-  const NOT_TASTE = ['バランス']; // 風味の言葉に見えるが、そうではないもの（「バラ」と読まない）
+  // 風味の言葉に見えるが、どの味とも決められないもの（「バランス」を「バラ」、「フルーティー」を「ティー」と読まない）
+  const NOT_TASTE = ['バランス', 'フルーツ', 'フルーティー', 'フルーティ'];
+  const fold = (x) => toKata(String(x).normalize('NFKC').toLowerCase());
   const TASTE = {};
   const TASTE_WORDS = [];
-  TASTES.forEach((t) => { TASTE[t.id] = t; t.words.forEach((w) => TASTE_WORDS.push({ id: t.id, w: toKata(w.normalize('NFKC')) })); });
-  NOT_TASTE.forEach((w) => TASTE_WORDS.push({ id: null, w: toKata(w) }));
-  TASTE_WORDS.sort((a, b) => b.w.length - a.w.length);
+  TASTES.forEach((t) => {
+    TASTE[t.id] = t;
+    t.words.forEach((g) => { const same = g.split('='); same.forEach((w) => TASTE_WORDS.push({ id: t.id, w: fold(w), key: same[0], same })); });
+  });
+  NOT_TASTE.forEach((w) => TASTE_WORDS.push({ id: null, w: fold(w) }));
+  TASTE_WORDS.sort((x, y) => y.w.length - x.w.length);
   // 長い言葉から当てて、当てた場所は二重に数えない（グレープフルーツは柑橘だけ、ココナッツはナッツにしない）
-  function tastesOf(notes) {
-    const got = {};
-    (notes || []).forEach((n) => {
-      let s = toKata(String(n).normalize('NFKC'));
-      TASTE_WORDS.forEach((x) => {
-        for (let i = s.indexOf(x.w); i !== -1; i = s.indexOf(x.w)) {
-          if (x.id) got[x.id] = true;
-          s = s.slice(0, i) + ' ' + s.slice(i + x.w.length);
-        }
-      });
+  function readNote(note) {
+    const got = [];
+    let s = fold(note);
+    TASTE_WORDS.forEach((x) => {
+      for (let i = s.indexOf(x.w); i !== -1; i = s.indexOf(x.w)) {
+        if (x.id) got.push(x);
+        s = s.slice(0, i) + ' ' + s.slice(i + x.w.length);
+      }
     });
-    return TASTES.filter((t) => got[t.id]).map((t) => t.id);
+    return got;
   }
+  // その言葉の代表（いちご → ストロベリー）。トマトやシナモンのように、どのタイプにも入らない言葉はそのまま
+  const noteKeys = (note) => { const got = readNote(note); return got.length ? got.map((x) => x.key) : [fold(note)]; };
+  // 風味の言葉を、くらべられる形にする。words は言葉（同じ味はまとめる）、types は味のタイプごとの数
+  function flavorOf(notes) {
+    const words = new Set();
+    const types = {};
+    (notes || []).forEach((n) => {
+      noteKeys(n).forEach((k) => words.add(k));
+      new Set(readNote(n).map((x) => x.id)).forEach((id) => { types[id] = (types[id] || 0) + 1; });
+    });
+    return { words, types };
+  }
+  const tastesOf = (notes) => { const t = flavorOf(notes).types; return TASTES.filter((x) => t[x.id]).map((x) => x.id); };
+  // 風味の近さ。same は同じ言葉の数、type は味のタイプの重なり（0〜1）。score は、同じ言葉の割合と type を足したもの（0〜2）
+  function likeness(x, y) {
+    let same = 0;
+    x.words.forEach((w) => { if (y.words.has(w)) same++; });
+    let dot = 0;
+    let nx = 0;
+    let ny = 0;
+    TASTES.forEach((t) => { const p = x.types[t.id] || 0; const q = y.types[t.id] || 0; dot += p * q; nx += p * p; ny += q * q; });
+    const type = nx && ny ? dot / Math.sqrt(nx * ny) : 0;
+    return { same, type, score: (same ? same / Math.sqrt(x.words.size * y.words.size) : 0) + type };
+  }
+  // デカフェは、お店が商品名か精製の欄に書いているものだけ（カフェインを避けたい人のため、アドレスなどからは推測しない）
+  const DECAF = /デカフェ|ディカフェ|カフェインレス|ノンカフェイン|カフェインフリー|decaf|caffeine[- ]?free/i;
+  const isDecaf = (b) => DECAF.test([b.name, b.processNote].filter(Boolean).join(' ').normalize('NFKC'));
   /* TASTES:END */
 
   /* ===== 並び・表記ゆれ ===== */
@@ -520,8 +614,14 @@ html.ga .no-ga{display:none}
     'リサラルダ': 'risaralda', 'シダマ': 'sidama sidamo', 'グジ': 'guji'
   };
 
+  const BUDGETS = ['1500', '2000', '3000', '5000']; // 1袋いくらまで（円）
   const FACETS = {
     taste: { label: '風味', param: 't', values: (b) => b._tastes, show: (v) => (TASTE[v] ? TASTE[v].short : v) },
+    // one = 1つだけ選ぶ。only = リンクから受け取ってよい値。known = その項目がわかっている豆か（シートの説明に使う）
+    budget: { label: '予算', title: '1袋の予算を選ぶ', param: 'b', one: true, only: BUDGETS, help: '1袋の値段で絞ります。量は豆によってちがうので、100gあたりの値段もカードで見くらべてください。送料は入っていません。',
+      values: (b) => (b.price == null ? [] : BUDGETS.filter((n) => b.price <= Number(n))), known: (b) => b.price != null, show: (v) => yen(v) + 'まで' },
+    // flag = 選ぶ中身がなく、入れるか外すかだけの項目
+    decaf: { label: 'デカフェ', param: 'd', flag: true, only: ['1'], values: (b) => (b._decaf ? ['1'] : []), show: () => 'デカフェ' },
     country: { label: '産地', title: '産地を選ぶ', param: 'c', help: '同じ国でも、地域や標高で味わいは変わります。',
       values: (b) => (b.country ? [b.country] : []) },
     variety: { label: '品種', title: '品種を選ぶ', param: 'v', help: 'コーヒーの木の種類です。ゲイシャのように、香りの華やかさで知られる品種もあります。',
@@ -533,8 +633,8 @@ html.ga .no-ga{display:none}
     shop: { label: 'お店', title: 'お店を選ぶ', param: 's', help: '送料はお店ごとにかかります。まとめ買いするお店選びに使えます。',
       values: (b) => [b.shop], show: (v) => (SHOPS[v] ? SHOPS[v].name : v) }
   };
-  const KEYS = ['taste', 'country', 'variety', 'process', 'farm', 'shop'];
-  const REFINE = ['country', 'variety', 'process', 'farm', 'shop'];
+  const KEYS = ['taste', 'budget', 'decaf', 'country', 'variety', 'process', 'farm', 'shop'];
+  const REFINE = ['budget', 'decaf', 'country', 'variety', 'process', 'farm', 'shop'];
   const show = (k, v) => (FACETS[k].show ? FACETS[k].show(v) : v);
 
   const ICON = {
@@ -556,15 +656,40 @@ html.ga .no-ga{display:none}
       return new Set(Array.isArray(arr) ? arr : []);
     } catch (e) { return new Set(); }
   })();
+  // 「気になる」に入れた豆の控え。載らなくなっても、何の豆だったかが分かり、似た味をさがせるようにする
+  const MEMO_KEY = 'coffeeshirube.favmemo.v1';
+  let memos = (function () {
+    try {
+      const m = JSON.parse(localStorage.getItem(MEMO_KEY));
+      return m && typeof m === 'object' && !Array.isArray(m) ? m : {};
+    } catch (e) { return {}; }
+  })();
+  // 載っている豆の控えは、そのつど新しくする。seen は、載っているのを最後に確かめた日
+  const memoOf = (b) => ({ name: b.name, shopName: SHOPS[b.shop].name, url: b.url, country: b.country, processGroups: b.processGroups, notes: b.notes, decaf: b._decaf, seen: b.checkedAt || GEN_DAY });
   function saveFavs() {
-    try { localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(favs))); } catch (e) { /* 保存できなくても動作は続ける */ }
+    const next = {};
+    favs.forEach((id) => { const m = LIVE.has(id) ? memoOf(LIVE.get(id)) : memos[id]; if (m) next[id] = m; });
+    memos = next;
+    try {
+      localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(favs)));
+      localStorage.setItem(MEMO_KEY, JSON.stringify(memos));
+    } catch (e) { /* 保存できなくても動作は続ける */ }
+  }
+  // 「気になる」に入れたが、いまは載っていない豆（控えのあるものだけ。最近まで載っていたものから）
+  function goneFavs() {
+    if (UNAVAILABLE) return [];
+    return Array.from(favs).filter((id) => !LIVE.has(id) && memos[id] && memos[id].name)
+      .map((id) => { const m = memos[id]; const notes = Array.isArray(m.notes) ? m.notes : []; return Object.assign({}, m, { id, notes, _flavor: flavorOf(notes), _decaf: !!m.decaf }); })
+      .sort((a, b) => cmpStr(b.seen, a.seen));
   }
 
   function prep() {
     const gen = GENERATED ? Date.parse(GENERATED) : NaN;
     HAS_FIRST_SEEN = false;
     BEANS.forEach((b) => {
-      b._tastes = tastesOf(b.notes);
+      b._flavor = flavorOf(b.notes);
+      b._tastes = TASTES.filter((t) => b._flavor.types[t.id]).map((t) => t.id);
+      b._decaf = isDecaf(b);
       b._per = b.price && b.grams ? Math.round(b.price / b.grams * 100) : null;
       const fs = b.firstSeen ? Date.parse(b.firstSeen) : NaN;
       if (!isNaN(fs)) HAS_FIRST_SEEN = true;
@@ -578,7 +703,9 @@ html.ga .no-ga{display:none}
       const parts = [b.name, b.country, b.region, b.maker, b.producer, b.station, b.processNote, b.roast, SHOPS[b.shop].name]
         .concat(b.varieties || [], b.processGroups || [], b.notes || []);
       const extra = parts.map((p) => (p && ALIASES[p] ? ALIASES[p] : ''))
-        .concat(b._tastes.map((id) => TASTE[id].short + ' ' + TASTE[id].alias));
+        .concat(b._tastes.map((id) => TASTE[id].alias), b._decaf ? 'デカフェ ディカフェ カフェインレス ノンカフェイン decaf' : '')
+        // 同じ味の別の書き方でも当たるように（いちご・苺 → ストロベリー）。精製の名前でもある「ハニー」は、精製の豆だけに当てる
+        .concat((b.notes || []).map((n) => readNote(n).map((x) => x.same.filter((w) => PROCESS_ORDER.indexOf(w) === -1).join(' ')).join(' ')));
       b._hay = norm(parts.concat(extra).filter(Boolean).join(' '));
     });
   }
@@ -616,8 +743,34 @@ html.ga .no-ga{display:none}
       origin: (a, b) => ci(a.country) - ci(b.country) || cmpStr(a.region, b.region) || cmpStr(a.shop, b.shop) || cmpStr(a.name, b.name)
     };
     const list = BEANS.filter((b) => matches(b)).sort(by[state.sort] || by.recommend);
-    return state.sort === 'recommend' ? interleave(list) : list;
+    if (state.sort !== 'recommend') return list;
+    return hitGroups(list).reduce((out, g) => out.concat(interleave(g.beans)), []);
   }
+
+  // 風味を2つ以上選んだときは、合う数で分ける（多く合う豆が先）。1つ以下なら分けない
+  function hitGroups(list) {
+    if (state.sel.taste.size < 2) return [{ hits: 0, beans: list }];
+    const m = new Map();
+    list.forEach((b) => {
+      const h = b._tastes.filter((t) => state.sel.taste.has(t)).length;
+      if (!m.has(h)) m.set(h, []);
+      m.get(h).push(b);
+    });
+    return Array.from(m.keys()).sort((a, b) => b - a).map((hits) => ({ hits, beans: m.get(hits) }));
+  }
+
+  // 似た味の豆：風味の言葉が近い順。同じくらいなら、精製・産地が同じ豆を先にする。デカフェにはデカフェを、そうでない豆にはそうでない豆を出す
+  const LIKE_MAX = 8;
+  const LIKE_TYPE = 0.7; // 同じ言葉が1つも無いときは、味のタイプの重なりがこれ以上の豆だけ
+  function likesOf(a) {
+    const near = (b) => ((a.processGroups || []).some((p) => (b.processGroups || []).indexOf(p) !== -1) ? 2 : 0) + (a.country && a.country === b.country ? 1 : 0);
+    return BEANS.filter((b) => b.id !== a.id && b._decaf === a._decaf)
+      .map((b) => { const m = likeness(a._flavor, b._flavor); return { b, ok: m.same > 0 || m.type >= LIKE_TYPE, rank: Math.round(m.score * 10), score: m.score, near: near(b) }; })
+      .filter((x) => x.ok)
+      .sort((x, y) => y.rank - x.rank || y.near - x.near || y.score - x.score || y.b._score - x.b._score)
+      .slice(0, LIKE_MAX).map((x) => x.b);
+  }
+  const hasLikes = (b) => { if (b._like == null) b._like = likesOf(b).length > 0; return b._like; };
 
   function facetCounts(k) {
     const m = new Map();
@@ -635,6 +788,7 @@ html.ga .no-ga{display:none}
     state.sel[k].forEach((v) => { if (!first.has(v)) first.set(v, null); });
     const opts = Array.from(first.keys()).map((v) => ({ v, n: counts.get(v) || 0, sample: first.get(v) }));
     if (k === 'country') opts.sort((a, b) => ci(a.v) - ci(b.v));
+    else if (k === 'budget') opts.sort((a, b) => a.v - b.v);
     else if (k === 'process') opts.sort((a, b) => PROCESS_ORDER.indexOf(a.v) - PROCESS_ORDER.indexOf(b.v));
     else opts.sort((a, b) => b.n - a.n || cmpStr(show(k, a.v), show(k, b.v)));
     return opts;
@@ -644,7 +798,9 @@ html.ga .no-ga{display:none}
 
   function toggle(k, v) {
     const s = state.sel[k];
-    if (s.has(v)) s.delete(v); else s.add(v);
+    const had = s.has(v);
+    if (FACETS[k].one) s.clear();
+    if (had) s.delete(v); else s.add(v);
     update();
   }
 
@@ -653,8 +809,12 @@ html.ga .no-ga{display:none}
     try {
       const p = new URLSearchParams(location.search);
       KEYS.forEach((k) => {
-        const raw = p.get(FACETS[k].param);
-        if (raw) raw.split('|').forEach((v) => { if (v) state.sel[k].add(v); });
+        const F = FACETS[k];
+        let vals = (p.get(F.param) || '').split('|').filter((v) => v && (!F.only || F.only.indexOf(v) !== -1));
+        if (F.one) vals = vals.slice(0, 1);
+        // 風味の分け方を細かくする前のリンク（?t=fruity）は、いまの分け方に読みかえる
+        if (k === 'taste') vals = vals.reduce((a, v) => a.concat(TASTES.filter((t) => t.id === v || t.group === v).map((t) => t.id)), []);
+        vals.forEach((v) => state.sel[k].add(v));
       });
       state.q = p.get('q') || '';
       if (p.get('view') === 'shop') state.view = 'shop';
@@ -677,6 +837,7 @@ html.ga .no-ga{display:none}
   const els = {
     sub: $('sub'), tastes: $('tastes'), tip: $('tip'), refine: $('refine'), q: $('q'), count: $('count'), clearAll: $('clearAll'),
     list: $('list'), sort: $('sort'), share: $('share'), favOnly: $('favOnly'), favN: $('favN'), dataNote: $('dataNote'), contact: $('contact'),
+    news: $('news'), newsText: $('newsText'), newsGo: $('newsGo'), newsClose: $('newsClose'),
     rnote: $('rnote'), adRule: $('adRule'), toFilter: $('toFilter'),
     toast: $('toast'), scrim: $('scrim'), sheet: $('sheet'), sheetTitle: $('sheetTitle'), sheetSub: $('sheetSub'),
     sheetSearchWrap: $('sheetSearchWrap'), sheetSearch: $('sheetSearch'), opts: $('opts'),
@@ -715,6 +876,12 @@ html.ga .no-ga{display:none}
       els.refine.innerHTML = REFINE.map((k) => {
         const s = Array.from(state.sel[k]);
         const on = s.length > 0;
+        if (FACETS[k].flag) {
+          if (!on && !BEANS.some((b) => FACETS[k].values(b).length)) return ''; // 当てはまる豆が1つも無ければ出さない
+          const n = facetCounts(k).get('1') || 0;
+          return '<button type="button" class="rc flag' + (on ? ' on' : '') + '" data-facet="' + k + '" aria-pressed="' + on + '"' + (!on && !n ? ' disabled' : '') +
+            ' aria-label="' + esc(FACETS[k].label) + 'の豆だけにする（' + n + '件）">' + (on ? ICON.check : '') + '<span class="rl">' + esc(FACETS[k].label) + '</span></button>';
+        }
         const val = !on ? '' : s.length === 1 ? show(k, s[0]) : show(k, s[0]) + ' ほか' + (s.length - 1);
         return '<button type="button" class="rc' + (on ? ' on' : '') + '" data-facet="' + k + '" aria-haspopup="dialog" aria-label="' +
           esc(FACETS[k].label + 'を選ぶ（いまは' + (on ? s.map((v) => show(k, v)).join('、') : '指定なし') + '）') + '">' +
@@ -735,13 +902,33 @@ html.ga .no-ga{display:none}
       esc(t.short) + '」で絞り込む"><i aria-hidden="true"></i>' + esc(t.short) + '</button>';
   }
 
-  function cardHTML(b) {
-    const s = SHOPS[b.shop];
+  const badgesHTML = (b) => (b._new ? '<span class="new">NEW</span>' : '') + (b._ad ? PR_BADGE : '');
+  // same を渡すと、その味と同じ言葉に線を引く
+  const notesHTML = (notes, same) => notes.map((n, i) => {
+    const hit = same && noteKeys(n).some((k) => same.has(k));
+    return '<span class="nt">' + (hit ? '<b>' + esc(n) + '</b>' : esc(n)) + (i < notes.length - 1 ? '、' : '') + '</span>';
+  }).join('');
+  function priceHTML(b) {
+    let html;
+    if (b.price == null) html = '<p class="price"><span class="g">価格はお店のページで</span></p>';
+    else if (b.grams) html = '<p class="price">' + yen(b.price) + '<span class="g"> / ' + b.grams + 'g</span></p>' + (b.grams !== 100 ? '<p class="per">100gあたり ' + yen(b._per) + '</p>' : '');
+    else html = '<p class="price">' + yen(b.price) + (b.from ? '<span class="g">〜</span>' : '') + '</p><p class="per">容量はお店のページで</p>';
+    return html + (b._asof ? '<p class="asof">' + mdOf(b._asof) + '時点の情報です</p>' : '');
+  }
+  // 値段と、「気になる」「お店で見る」のボタン（カードと、似た味の一覧で使う）
+  function buyHTML(b) {
     const fav = favs.has(b.id);
-    const badges = (b._new ? '<span class="new">NEW</span>' : '') + (b._ad ? PR_BADGE : '');
-    const top = b._tastes.length || badges
-      ? '<div class="c-top"><div class="tps">' + b._tastes.map(tasteTok).join('') + '</div>' + (badges ? '<div class="badges">' + badges + '</div>' : '') + '</div>'
-      : '';
+    return '<div class="c-buy"><div class="buy">' + priceHTML(b) + '</div>' +
+      '<div class="acts"><button type="button" class="fav" data-fav="' + esc(b.id) + '" aria-pressed="' + fav + '" aria-label="' + (fav ? '気になるから外す' : '気になるに入れる') + '">' + ICON.heart + '</button>' +
+      '<a class="go" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(SHOPS[b.shop].name) + 'のページで「' + esc(b.name) + '」を見る（新しいタブ）">お店で見る' + ICON.ext + '</a></div></div>';
+  }
+
+  function cardHTML(b) {
+    const badges = badgesHTML(b);
+    const dcOn = state.sel.decaf.size > 0;
+    const chips = b._tastes.map(tasteTok).join('') +
+      (b._decaf ? '<button type="button" class="tp dc' + (dcOn ? ' on' : '') + '" data-k="decaf" data-v="1" aria-pressed="' + dcOn + '" aria-label="デカフェで絞り込む">デカフェ</button>' : '');
+    const top = (badges ? '<div class="badges">' + badges + '</div>' : '') + (chips ? '<div class="tps">' + chips + '</div>' : '');
     const title = b.maker ? tok('farm', b.maker) + (b.makerKind ? '<span class="kind">' + esc(b.makerKind) + '</span>' : '') : esc(b.name);
     const rows = [];
     if (b.varieties && b.varieties.length) rows.push(['品種', b.varieties.map((v) => tok('variety', v)).join('、')]);
@@ -753,21 +940,41 @@ html.ga .no-ga{display:none}
     const meta = rows.length
       ? '<dl class="meta">' + rows.map((r) => '<div><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>').join('') + '</dl>'
       : '<p class="thin">品種や精製の情報は、お店のページで見られます。</p>';
-    let price;
-    if (b.price == null) price = '<p class="price"><span class="g">価格はお店のページで</span></p>';
-    else if (b.grams) price = '<p class="price">' + yen(b.price) + '<span class="g"> / ' + b.grams + 'g</span></p>' + (b.grams !== 100 ? '<p class="per">100gあたり ' + yen(b._per) + '</p>' : '');
-    else price = '<p class="price">' + yen(b.price) + (b.from ? '<span class="g">〜</span>' : '') + '</p><p class="per">容量はお店のページで</p>';
-    if (b._asof) price += '<p class="asof">' + mdOf(b._asof) + '時点の情報です</p>';
+    const like = hasLikes(b) ? '<button type="button" class="like" data-like="' + esc(b.id) + '" aria-haspopup="dialog" aria-label="「' + esc(b.name) + '」と似た味の豆">似た味の豆</button>' : '';
     return '<li class="card"><div class="c-body">' + top +
       '<p class="origin">' + (b.country ? tok('country', b.country) : '') + (b.region ? '<span>' + esc(b.region) + '</span>' : '') + '</p>' +
       '<h3 class="c-title">' + title + '</h3>' +
       (b.maker ? '<p class="pname" lang="en">' + esc(b.name) + '</p>' : '') +
-      (b.notes && b.notes.length ? '<p class="notes">' + b.notes.map((n, i) => '<span class="nt">' + esc(n) + (i < b.notes.length - 1 ? '、' : '') + '</span>').join('') + '</p>' : '') +
+      (b.notes && b.notes.length ? '<p class="notes">' + notesHTML(b.notes) + '</p>' : '') +
       meta + '</div>' +
-      '<div class="c-foot"><p class="shopname">' + esc(s.name) + '</p><div class="c-buy"><div class="buy">' + price + '</div>' +
-      '<div class="acts"><button type="button" class="fav" data-fav="' + esc(b.id) + '" aria-pressed="' + fav + '" aria-label="' + (fav ? '気になるから外す' : '気になるに入れる') + '">' + ICON.heart + '</button>' +
-      '<a class="go" href="' + esc(b.url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(s.name) + 'のページで「' + esc(b.name) + '」を見る（新しいタブ）">お店で見る' + ICON.ext + '</a></div></div></div>' +
-      '</li>';
+      '<div class="c-foot"><div class="c-shop"><p class="shopname">' + esc(SHOPS[b.shop].name) + '</p>' + like + '</div>' + buyHTML(b) + '</div></li>';
+  }
+
+  // 「気になる」に入れたが、いまは載っていない豆の一覧
+  function goneHTML(gone) {
+    if (!gone.length) return '';
+    return '<section class="gone"><h3 class="lead" id="goneTitle" tabindex="-1">いまは載っていない豆<span class="n">' + gone.length + '件</span></h3>' +
+      '<p class="lead-s">売り切れや販売終了などで、掲載から外れた豆です。また載るようになると、上の一覧に戻ります。</p><ul class="lks">' +
+      gone.map((m) => '<li class="lk"><p class="lk-o"><span>' + esc(m.shopName || '') + '</span>' + (m.country ? '<span>' + esc(m.country) + '</span>' : '') + (m._decaf ? '<span class="dc">デカフェ</span>' : '') + '</p>' +
+        '<p class="lk-t">' + esc(m.name) + '</p>' + (m.notes.length ? '<p class="lk-n">' + notesHTML(m.notes) + '</p>' : '') +
+        (mdOf(m.seen) ? '<p class="asof">' + mdOf(m.seen) + 'の時点では載っていました</p>' : '') +
+        '<div class="g-acts">' + (hasLikes(m) ? '<button type="button" class="like" data-like="' + esc(m.id) + '" aria-haspopup="dialog" aria-label="「' + esc(m.name) + '」と似た味の豆を見る">似た味の豆を見る</button>' : '') +
+        (/^https?:\/\//i.test(m.url || '') ? '<a class="g-link" href="' + esc(m.url) + '" target="_blank" rel="noopener noreferrer">お店のページ' + ICON.ext + '</a>' : '') +
+        '<button type="button" class="g-link" data-unfav="' + esc(m.id) + '" aria-label="「' + esc(m.name) + '」を気になるから外す">外す</button></div></li>').join('') + '</ul></section>';
+  }
+
+  // 前に見に来たあとで載らなくなった「気になる」豆を、1度だけ知らせる
+  function renderNews() {
+    const fresh = goneFavs().filter((m) => !m.told);
+    els.news.hidden = !fresh.length;
+    if (fresh.length) {
+      els.newsText.textContent = (fresh.length === 1 ? '気になる豆「' + fresh[0].name + '」が、' : '気になる豆のうち' + fresh.length + '件が、') + '売り切れなどで載らなくなりました。';
+    }
+  }
+  function markTold() {
+    const fresh = goneFavs().filter((m) => !m.told);
+    fresh.forEach((m) => { memos[m.id].told = 1; });
+    if (fresh.length) saveFavs();
   }
 
   function shopInfo(s) {
@@ -782,7 +989,6 @@ html.ga .no-ga{display:none}
   let shown = PAGE;
   let viewKey = '';
   const openShops = {};
-  const liveFavs = () => BEANS.filter((b) => favs.has(b.id)).length; // いま載っている豆だけを数える
   function buildSuggestions() {
     const out = [];
     const countNow = () => BEANS.filter((b) => matches(b)).length;
@@ -830,11 +1036,14 @@ html.ga .no-ga{display:none}
     }
     const rs = results();
     renderNote(rs);
-    els.count.textContent = !rs.length ? '見つかりませんでした' : state.favOnly ? '気になる豆 ' + rs.length + '件' : rs.length + '件の豆';
+    const gone = goneFavs();
+    const onlyFavs = state.favOnly && !anyFilter();
+    els.count.innerHTML = state.favOnly && (rs.length || onlyFavs) ? '気になる豆 ' + rs.length + '件' + (gone.length ? '<span class="n">（ほかに、いまは載っていない豆 ' + gone.length + '件）</span>' : '')
+      : rs.length ? rs.length + '件の豆' : '見つかりませんでした';
     els.clearAll.hidden = !anyFilter();
     document.querySelectorAll('.seg [data-view]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === state.view)));
     els.sort.value = state.sort;
-    const favCount = liveFavs();
+    const favCount = BEANS.filter((b) => favs.has(b.id)).length + gone.length;
     els.favN.textContent = favCount;
     els.favOnly.setAttribute('aria-pressed', String(state.favOnly));
     els.favOnly.disabled = favCount === 0 && !state.favOnly;
@@ -842,11 +1051,15 @@ html.ga .no-ga{display:none}
     const key = JSON.stringify([KEYS.map((k) => Array.from(state.sel[k])), state.q, state.view, state.sort, state.favOnly]);
     if (key !== viewKey) { viewKey = key; shown = PAGE; Object.keys(openShops).forEach((k) => { delete openShops[k]; }); }
 
+    const goneList = state.favOnly ? goneHTML(gone) : '';
+    if (state.favOnly) markTold();
+    if (!rs.length && goneList && onlyFavs) { els.list.innerHTML = goneList; return; }
+
     if (!rs.length) {
       suggestions = buildSuggestions();
       const sg = suggestions.map((s, i) => '<button type="button" class="sg" data-sg="' + i + '">' + esc(s.label) + '<span class="n">' + s.n + '件</span></button>').join('');
-      els.list.innerHTML = '<div class="empty"><p class="empty-t">この組み合わせの豆は、いまの掲載分にはありません。</p>' +
-        (sg ? '<p class="empty-s">条件を1つ外すと見つかります。</p><div class="sgs">' + sg + '</div>' : '<p class="empty-s">条件を減らすか、キーワードを短くしてみてください。</p>') + '</div>';
+      els.list.innerHTML = '<div class="empty"><p class="empty-t">' + (onlyFavs ? '「気になる」に入れた豆は、いまはありません。' : 'この組み合わせの豆は、いまの掲載分にはありません。') + '</p>' +
+        (onlyFavs ? '<p class="empty-s">豆のカードのハートを押すと、ここに入ります。</p><div class="sgs">' + sg + '</div>' : sg ? '<p class="empty-s">条件を1つ外すと見つかります。</p><div class="sgs">' + sg + '</div>' : '<p class="empty-s">条件を減らすか、キーワードを短くしてみてください。</p>') + '</div>' + goneList;
       return;
     }
 
@@ -863,16 +1076,28 @@ html.ga .no-ga{display:none}
           '<a class="shop-link" href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">お店のサイトを開く' + ICON.ext + '</a>' +
           '</header><ul class="cards">' + part.map(cardHTML).join('') + '</ul>' +
           (bs.length > part.length ? '<button type="button" class="more" data-more="' + esc(id) + '">このお店の残り' + (bs.length - part.length) + '件を表示</button>' : '') + '</section>';
-      }).join('');
+      }).join('') + goneList;
     } else {
-      els.list.innerHTML = '<ul class="cards">' + rs.slice(0, shown).map(cardHTML).join('') + '</ul>' +
-        (rs.length > shown ? '<button type="button" class="more" data-more="">さらに表示（残り' + (rs.length - shown) + '件）</button>' : '');
+      const all = state.sel.taste.size;
+      const groups = state.sort === 'recommend' ? hitGroups(rs) : [{ hits: 0, beans: rs }];
+      let room = shown;
+      els.list.innerHTML = (groups[0].hits && groups[0].hits < all ? '<p class="lead-s">選んだ風味が' + all + 'つともそろう豆は、いまの掲載分にはありません。</p>' : '') +
+        groups.map((g) => {
+          const part = g.beans.slice(0, Math.max(0, room));
+          room -= part.length;
+          if (!part.length) return '';
+          const label = !g.hits ? '' : g.hits === all ? '選んだ風味が' + all + 'つともそろう豆' : all === 2 ? 'どちらか1つに合う豆' : '選んだ風味のうち' + g.hits + 'つに合う豆';
+          return (label ? '<h3 class="lead">' + label + '<span class="n">' + g.beans.length + '件</span></h3>' : '') + '<ul class="cards">' + part.map(cardHTML).join('') + '</ul>';
+        }).join('') +
+        (rs.length > shown ? '<button type="button" class="more" data-more="">さらに表示（残り' + (rs.length - shown) + '件）</button>' : '') + goneList;
     }
   }
 
-  /* ===== 候補シート ===== */
-  let sheetFacet = null;
-  let lastFocus = null;
+  /* ===== シート（候補を選ぶ・似た味の豆） ===== */
+  let sheetFacet = null; // 候補を選んでいる項目
+  let sheetLike = null; // 似た味を出しているときの、もとの豆
+  let opener = null; // 開いたボタンの探し方（選んでいるあいだにボタンは描き直されるので、閉じるときに探し直す）
+  const byData = (root, name, v) => Array.from(root.querySelectorAll('[data-' + name + ']')).filter((x) => x.getAttribute('data-' + name) === v)[0] || null;
 
   function renderSheetList() {
     const k = sheetFacet;
@@ -886,7 +1111,7 @@ html.ga .no-ga{display:none}
       if (k === 'farm' && o.sample) meta = o.sample.country + 'の' + (o.sample.makerKind || 'つくり手');
       if (k === 'shop' && SHOPS[o.v] && SHOPS[o.v].area) meta = SHOPS[o.v].area;
       return '<button type="button" class="opt" data-v="' + esc(o.v) + '" aria-pressed="' + on + '"' + (!on && !o.n ? ' disabled' : '') + '>' +
-        '<span class="ck" aria-hidden="true">' + (on ? ICON.check : '') + '</span>' +
+        '<span class="ck' + (FACETS[k].one ? ' one' : '') + '" aria-hidden="true">' + (on ? ICON.check : '') + '</span>' +
         '<span class="ol"><span>' + esc(show(k, o.v)) + '</span>' + (meta ? '<span class="meta-s">' + esc(meta) + '</span>' : '') + '</span>' +
         '<span class="n" aria-label="' + o.n + '件">' + o.n + '</span></button>';
     };
@@ -907,16 +1132,45 @@ html.ga .no-ga{display:none}
 
   function openSheet(k) {
     sheetFacet = k;
-    lastFocus = document.activeElement;
+    opener = () => byData(els.refine, 'facet', k);
     const F = FACETS[k];
-    const covered = BEANS.filter((b) => F.values(b).length).length;
+    const covered = BEANS.filter((b) => (F.known ? F.known(b) : F.values(b).length)).length;
     els.sheetTitle.textContent = F.title;
-    els.sheetSub.textContent = F.help + (covered < BEANS.length ? '（' + F.label + 'がわかっている豆は、' + BEANS.length + '件中' + covered + '件です）' : '');
+    els.sheetSub.textContent = F.help + (covered < BEANS.length ? '（' + (F.known ? '値段' : F.label) + 'がわかっている豆は、' + BEANS.length + '件中' + covered + '件です）' : '');
     els.sheetSearch.value = '';
     els.sheetSearchWrap.hidden = facetOptions(k).length <= 8;
+    els.sheetClear.hidden = false;
+    els.sheetDone.className = 'btn primary';
     renderSheetList();
+    showSheet();
+  }
+
+  // 似た味の豆を出す。もとの豆は、いま載っている豆か、「気になる」の控え
+  function openLikes(id) {
+    const a = LIVE.get(id) || goneFavs().filter((m) => m.id === id)[0];
+    if (!a) return;
+    sheetLike = a;
+    opener = () => byData(els.list, 'like', id);
+    els.sheetTitle.textContent = '似た味の豆';
+    els.sheetSearchWrap.hidden = true;
+    els.sheetClear.hidden = true;
+    els.sheetDone.className = 'btn ghost';
+    els.sheetDone.textContent = '閉じる';
+    renderLikes();
+    els.sheetSub.textContent = '「' + a.name + '」（' + a.notes.join('、') + '）に風味が近い順です。' + (a._decaf ? 'デカフェの豆から選んでいます。' : '') + (els.opts.querySelector('b') ? '線は、同じ風味の言葉です。' : '');
+    showSheet();
+  }
+  function renderLikes() {
+    const words = sheetLike._flavor.words;
+    els.opts.innerHTML = '<ul class="lks">' + likesOf(sheetLike).map((b) =>
+      '<li class="lk"><p class="lk-o"><span>' + esc(SHOPS[b.shop].name) + '</span>' + (b.country ? '<span>' + esc(b.country) + '</span>' : '') + badgesHTML(b) + '</p>' +
+      '<p class="lk-t">' + esc(b.name) + '</p><p class="lk-n">' + notesHTML(b.notes, words) + '</p>' + buyHTML(b) + '</li>').join('') + '</ul>';
+  }
+
+  function showSheet() {
     els.scrim.hidden = false;
     els.sheet.hidden = false;
+    els.opts.scrollTop = 0;
     document.documentElement.classList.add('sheet-open');
     const raf = window.requestAnimationFrame || ((f) => setTimeout(f, 16));
     raf(() => { els.scrim.classList.add('on'); els.sheet.classList.add('on'); });
@@ -927,30 +1181,42 @@ html.ga .no-ga{display:none}
   }
 
   function closeSheet() {
-    if (!sheetFacet) return;
+    if (!sheetFacet && !sheetLike) return;
     sheetFacet = null;
+    sheetLike = null;
     els.scrim.classList.remove('on');
     els.sheet.classList.remove('on');
     document.documentElement.classList.remove('sheet-open');
-    const done = () => { if (sheetFacet) return; els.scrim.hidden = true; els.sheet.hidden = true; };
+    const done = () => { if (sheetFacet || sheetLike) return; els.scrim.hidden = true; els.sheet.hidden = true; };
     if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) done(); else setTimeout(done, 240);
-    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+    const back = opener && opener();
+    if (back) back.focus();
   }
 
   let toastTimer = null;
-  function toast(msg) {
+  // label と act を渡すと、押せるボタン（「元に戻す」など）を付けて、長めに出す
+  function toast(msg, label, act) {
     els.toast.textContent = msg;
+    if (label) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = label;
+      b.addEventListener('click', () => { els.toast.hidden = true; act(); });
+      els.toast.appendChild(b);
+    }
     els.toast.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { els.toast.hidden = true; }, 2600);
+    toastTimer = setTimeout(() => { els.toast.hidden = true; }, label ? 8000 : 2600);
   }
 
   function update() {
     renderTastes();
     renderRefine();
     renderResults();
+    renderNews();
     writeURL();
     if (sheetFacet) renderSheetList();
+    if (sheetLike) renderLikes();
   }
 
   /* ===== イベント ===== */
@@ -960,20 +1226,24 @@ html.ga .no-ga{display:none}
   });
   els.refine.addEventListener('click', (e) => {
     const b = e.target.closest('[data-facet]');
-    if (b) openSheet(b.dataset.facet);
+    if (!b || b.disabled) return;
+    if (FACETS[b.dataset.facet].flag) toggle(b.dataset.facet, '1'); else openSheet(b.dataset.facet);
   });
   let qTimer = null;
   els.q.addEventListener('input', () => {
     clearTimeout(qTimer);
     qTimer = setTimeout(() => { state.q = els.q.value.trim(); update(); }, 120);
   });
+  function focusCount() {
+    els.count.setAttribute('tabindex', '-1');
+    try { els.count.focus({ preventScroll: true }); } catch (e) { els.count.focus(); }
+  }
   els.clearAll.addEventListener('click', () => {
     KEYS.forEach((k) => state.sel[k].clear());
     state.q = '';
     els.q.value = '';
     update();
-    els.count.setAttribute('tabindex', '-1');
-    try { els.count.focus({ preventScroll: true }); } catch (e) { els.count.focus(); }
+    focusCount();
   });
   document.querySelector('.seg').addEventListener('click', (e) => {
     const b = e.target.closest('[data-view]');
@@ -983,6 +1253,13 @@ html.ga .no-ga{display:none}
   });
   els.sort.addEventListener('change', () => { state.sort = els.sort.value; update(); });
   els.favOnly.addEventListener('click', () => { state.favOnly = !state.favOnly; update(); });
+  els.newsGo.addEventListener('click', () => {
+    state.favOnly = true;
+    update();
+    const t = $('goneTitle');
+    if (t) { t.scrollIntoView({ block: 'start' }); try { t.focus({ preventScroll: true }); } catch (e) { t.focus(); } }
+  });
+  els.newsClose.addEventListener('click', () => { markTold(); renderNews(); els.favOnly.focus(); });
 
   els.share.addEventListener('click', () => {
     const url = location.href;
@@ -997,6 +1274,13 @@ html.ga .no-ga{display:none}
     } else copy();
   });
 
+  function toggleFav(root, id) {
+    if (favs.has(id)) favs.delete(id); else favs.add(id);
+    saveFavs();
+    update();
+    const again = byData(root, 'fav', id);
+    if (again) again.focus();
+  }
   els.list.addEventListener('click', (e) => {
     const more = e.target.closest('[data-more]');
     if (more) {
@@ -1013,13 +1297,19 @@ html.ga .no-ga{display:none}
     const t = e.target.closest('[data-k]');
     if (t) { toggle(t.dataset.k, t.dataset.v); return; }
     const f = e.target.closest('[data-fav]');
-    if (f) {
-      const id = f.dataset.fav;
-      if (favs.has(id)) favs.delete(id); else favs.add(id);
+    if (f) { toggleFav(els.list, f.dataset.fav); return; }
+    const like = e.target.closest('[data-like]');
+    if (like) { openLikes(like.dataset.like); return; }
+    const un = e.target.closest('[data-unfav]');
+    if (un) {
+      // 載っていない豆は、外すと一覧から入れ直せないので、元に戻せるようにする
+      const id = un.dataset.unfav;
+      const memo = memos[id];
+      favs.delete(id);
       saveFavs();
       update();
-      const again = Array.from(els.list.querySelectorAll('[data-fav]')).filter((x) => x.dataset.fav === id)[0];
-      if (again) again.focus();
+      focusCount();
+      toast('「気になる」から外しました', '元に戻す', () => { favs.add(id); memos[id] = memo; saveFavs(); update(); });
       return;
     }
     const sg = e.target.closest('[data-sg]');
@@ -1030,6 +1320,8 @@ html.ga .no-ga{display:none}
   });
 
   els.opts.addEventListener('click', (e) => {
+    const f = e.target.closest('[data-fav]');
+    if (f) { toggleFav(els.opts, f.dataset.fav); return; }
     const b = e.target.closest('.opt');
     if (!b || b.disabled || !sheetFacet) return;
     const v = b.dataset.v;
@@ -1049,7 +1341,7 @@ html.ga .no-ga{display:none}
   els.sheet.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { e.preventDefault(); closeSheet(); return; }
     if (e.key !== 'Tab') return;
-    const f = Array.from(els.sheet.querySelectorAll('button:not([disabled]), input')).filter((el) => el.offsetParent !== null);
+    const f = Array.from(els.sheet.querySelectorAll('button:not([disabled]), input, a[href]')).filter((el) => el.offsetParent !== null);
     if (!f.length) return;
     const first = f[0];
     const last = f[f.length - 1];
@@ -1062,7 +1354,7 @@ html.ga .no-ga{display:none}
   function checkScroll() {
     scrollWait = false;
     const r = els.refine.closest('section').getBoundingClientRect();
-    els.toFilter.hidden = UNAVAILABLE || !!sheetFacet || r.bottom > -40;
+    els.toFilter.hidden = UNAVAILABLE || !!sheetFacet || !!sheetLike || r.bottom > -40;
   }
   window.addEventListener('scroll', () => {
     if (scrollWait) return;
@@ -1121,7 +1413,7 @@ html.ga .no-ga{display:none}
     } else if (GENERATED) {
       const md = mdOf(GEN_DAY);
       const when = new Date(GENERATED).toLocaleString('ja-JP', { timeZone: 'Asia/Tokyo', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' });
-      els.sub.textContent = '在庫のある' + BEANS.length + '銘柄を、' + shopIds.length + '店から集めています（' + md + '更新）';
+      els.sub.textContent = shopIds.length + '店の在庫' + BEANS.length + '銘柄から探せます（' + md + '更新）';
       els.dataNote.innerHTML = '<p>' + esc(when) + 'に、' + shopIds.length + '店のオンラインストアから自動で集めました。在庫のある豆だけを載せています。風味や品種が空いている豆は、お店のページに書かれていないか、読み取れなかったものです。</p>' +
         (BEANS.some((b) => b._asof) ? '<p>その日に確かめられなかった豆には、カードに確かめた日を出しています（7日を過ぎたものは載せません）。</p>' : '') + keep;
     } else {
@@ -1146,6 +1438,8 @@ html.ga .no-ga{display:none}
     GEN_TEXT = GENERATED ? new Date(GENERATED).toLocaleString('ja-JP', { timeZone: 'Asia/Tokyo', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '';
     DATA_CONTACT = typeof data.contact === 'string' ? data.contact : '';
     prep();
+    LIVE = new Map(BEANS.map((b) => [b.id, b]));
+    if (!UNAVAILABLE && favs.size) saveFavs(); // 載っている豆の控えを、いまの内容にそろえる
     buildSort();
     readURL();
     els.q.value = state.q;
