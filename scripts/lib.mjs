@@ -234,7 +234,7 @@ export function mainText(html) {
 
 /* ---------- Shopify ---------- */
 // マグ・カップは、産地の「マグダレナ」や「カップ・オブ・エクセレンス（Cup of Excellence）」を外さない書き方にする
-const GOODS_JA = /(ドリッパー|電動ミル|手動ミル|コーヒーミル|グラインダー|ケトル|マグカップ|マグ(?![ァ-ヶー])|カップ(?![・\s]*オブ)|グラス|タンブラー|ボトル|トラベラー|ブリュワー|ブリューワー|Tシャツ|トートバッグ|ギフトカード|定期便|セミナー|ツアー|ペーパーフィルター|サーバー|シロップ|クッキー|スイーツ|ドリップバッグ|コーヒーバッグ|ステッカー|スプーン|キャニスター|スケール|ワークショップ|写真集|書籍)/;
+const GOODS_JA = /(ドリッパー|電動ミル|手動ミル|コーヒーミル|グラインダー|ケトル|マグカップ|マグ(?![ァ-ヶー])|カップ(?![・\s]*オブ)|グラス|タンブラー|ボトル|トラベラー|ブリュワー|ブリューワー|Tシャツ|トートバッグ|ギフトカード|定期便|セミナー|ツアー|ペーパーフィルター|サーバー|シロップ|クッキー|スイーツ|ドリップバッグ|コーヒーバッグ|ステッカー|スプーン|キャニスター|スケール|ワークショップ|写真集|書籍|単行本|\s著(?=[\s(（]|$))/;
 const GOODS_EN = /\b(dripper|grinder|kettle|mug|cups?(?!\s+of\b)|tumbler|bottle|travell?er|brewer|t-?shirt|tee|tote|gift ?card|subscription|seminar|workshop|tour|filter paper|syrup|cookie|drip ?bags?|coffee ?bags?|sticker|spoon|canister|scale)\b/i;
 const GOODS_TYPE = /(グッズ|器具|雑貨|ドリンクウェア|食器|お酒|酒類|書籍|goods|equipment|merch|apparel|accessor|drinkware|tableware|alcohol|\bbooks?\b)/i;
 
