@@ -470,7 +470,7 @@
       "country": "エチオピア",
       "region": "グジ",
       "varieties": [
-        "エチオピア原"
+        "エチオピア原種"
       ],
       "processGroups": [
         "ウォッシュト"
@@ -595,7 +595,7 @@
       "country": "エチオピア",
       "region": "イルガチェフェ",
       "varieties": [
-        "エチオピア原"
+        "エチオピア原種"
       ],
       "processGroups": [
         "ナチュラル",
@@ -893,8 +893,7 @@
       "varieties": [
         "ルイル11",
         "SL28",
-        "バティアン",
-        "エスエル28"
+        "バティアン"
       ],
       "processGroups": [
         "ウォッシュト"
@@ -922,7 +921,7 @@
       "makerKind": "精製所",
       "producer": "約600軒の小規模農家",
       "varieties": [
-        "エチオピア原"
+        "エチオピア原種"
       ],
       "processGroups": [
         "ウォッシュト"
@@ -987,7 +986,6 @@
       "country": "エチオピア",
       "region": "シダモ",
       "varieties": [
-        "Arabica",
         "アラビカ"
       ],
       "processGroups": [
@@ -1102,7 +1100,6 @@
       "makerKind": "農園",
       "producer": "アウグスト・ボルジス・フェレイラ",
       "varieties": [
-        "Arara",
         "アララ"
       ],
       "processGroups": [
@@ -1192,7 +1189,7 @@
       "maker": "アルベゴナウォッシングステーション",
       "makerKind": "精製所",
       "varieties": [
-        "エチオピア原",
+        "エチオピア原種",
         "74110",
         "74112"
       ],
@@ -1249,7 +1246,7 @@
       "maker": "アルベゴナウォッシングステーション",
       "makerKind": "精製所",
       "varieties": [
-        "エチオピア原",
+        "エチオピア原種",
         "74110",
         "74112"
       ],
@@ -1281,8 +1278,7 @@
       "producer": "562 戸の スモールファーマーズ",
       "varieties": [
         "ウォリショ",
-        "ディガ",
-        "デガ"
+        "ディガ"
       ],
       "processGroups": [
         "ウォッシュト"
@@ -1311,7 +1307,7 @@
       "makerKind": "農園",
       "producer": "Small Farmers",
       "varieties": [
-        "エチオピア原"
+        "エチオピア原種"
       ],
       "processGroups": [
         "ナチュラル"
@@ -1636,8 +1632,7 @@
       "makerKind": "生産者",
       "varieties": [
         "SL28",
-        "SL34",
-        "ケニアの王道"
+        "SL34"
       ],
       "processGroups": [
         "ウォッシュト"
@@ -1667,7 +1662,7 @@
       "maker": "タスファイ・デガガ",
       "makerKind": "生産者",
       "varieties": [
-        "エチオピア原",
+        "エチオピア原種",
         "クルミ"
       ],
       "processNote": "マウンテンウォータープロセス",
@@ -1969,7 +1964,7 @@
       "country": "エチオピア",
       "region": "グジ、Shakisso",
       "varieties": [
-        "エチオピア原"
+        "エチオピア原種"
       ],
       "processGroups": [
         "ナチュラル"
@@ -2083,7 +2078,7 @@
       "maker": "ARDENT COFFEE / アシェナフィ・アーガウ",
       "makerKind": "生産者",
       "varieties": [
-        "在来"
+        "在来種"
       ],
       "processGroups": [
         "ウォッシュト"
@@ -2107,7 +2102,7 @@
       "url": "https://rec-coffee.com/products/decaf-ethiopia",
       "country": "エチオピア",
       "varieties": [
-        "在来"
+        "在来種"
       ],
       "roast": "中深煎り",
       "notes": [
@@ -2176,7 +2171,7 @@
       "country": "エチオピア",
       "region": "Gedeb、イルガチェフェ",
       "varieties": [
-        "エチオピア原"
+        "エチオピア原種"
       ],
       "processGroups": [
         "ウォッシュト"

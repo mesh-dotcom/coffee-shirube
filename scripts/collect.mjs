@@ -223,9 +223,13 @@ async function extract(input) {
 /* ---------- 表記ゆれをそろえる ---------- */
 const SYNONYMS = {
   'ゲシャ': 'ゲイシャ', 'gesha': 'ゲイシャ', 'geisha': 'ゲイシャ', 'sl28': 'SL28', 'sl34': 'SL34', 'ruiru11': 'ルイル11',
+  'エスエル28': 'SL28', 'エスエル34': 'SL34', 'デガ': 'ディガ', 'arara': 'アララ', 'arabica': 'アラビカ',
   'グァテマラ': 'グアテマラ', 'ホンデュラス': 'ホンジュラス', 'エルサルバトール': 'エルサルバドル',
 };
 const key = (s) => String(s).normalize('NFKC').toLowerCase().replace(/[\s・･\-‐–—_.()（）]/g, '').replace(/種$/, '');
+// 品種の末尾の「種」は、カタカナ・英数字のあとだけ外す（ゲイシャ種 → ゲイシャ、SL28種 → SL28）。
+// 「エチオピア原種」「在来種」の「種」は名前の一部なので残す（scripts/rules.mjs の読み取りと同じ決まり）
+const VARIETY_SUFFIX = /(?<=[ァ-ヶーA-Za-z0-9])種$/;
 function tidy(s, { stripSuffix } = {}) {
   if (s == null) return null;
   let t = String(s).normalize('NFKC').trim();
@@ -261,6 +265,8 @@ export function cleanName(name) {
 // 長い文字列は説明文の写しになりうるので、項目ごとの上限を超えたら載せない
 const LIMITS = { name: 80, country: 20, region: 30, maker: 40, producer: 60, station: 40, processNote: 24, altitude: 24, note: 16 };
 const clip = (s, n) => (s && [...s].length <= n ? s : null);
+// 同じ品種が2回出ないようにし（SL28 と エスエル28 など）、「ケニアの王道」のような説明の言葉は品種として載せない
+export const uniqueVarieties = (list) => [...new Set(list)].filter((v) => !/の/.test(v));
 
 // 読み取った結果を、短い事実の項目だけにする（キャッシュに残す前に通す。長い文や想定外の値はここで落とす）
 function sanitize(x) {
@@ -292,7 +298,7 @@ function toBean(shop, item, x, price) {
     makerKind: x.maker ? x.maker_kind : null,
     producer: clip(tidy(x.producer), LIMITS.producer),
     station: clip(tidy(x.station), LIMITS.station),
-    varieties: (x.varieties || []).map((v) => clip(tidy(v, { stripSuffix: /種$/ }), 30)).filter(Boolean),
+    varieties: (x.varieties || []).map((v) => clip(tidy(v, { stripSuffix: VARIETY_SUFFIX }), 30)).filter(Boolean),
     processGroups: (x.process_groups || []).filter((p) => PROCESS.includes(p)),
     processNote: clip(tidy(x.process_note), LIMITS.processNote),
     altitude: clip(tidy(x.altitude), LIMITS.altitude),
@@ -304,6 +310,7 @@ function toBean(shop, item, x, price) {
     ad: shop.ad || undefined,
   };
   if (!bean.maker) bean.makerKind = null;
+  bean.varieties = uniqueVarieties(bean.varieties);
   for (const [k, v] of Object.entries(bean)) {
     if (v == null || v === false || (Array.isArray(v) && !v.length)) delete bean[k];
   }

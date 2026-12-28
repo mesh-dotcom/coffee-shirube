@@ -3,15 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-90 16 16)'%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C2364F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-0.00'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%238460B9' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-12.57'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C78A0A' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-25.13'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23A9672F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-37.70'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%236A4029' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-50.26'/%3E%3C/g%3E%3C/svg%3E">
 <title>珈琲しるべ｜好きな味のコーヒー豆を、お店をまたいで探せる</title>
 <meta name="description" content="好きな味のスペシャルティコーヒー豆を、お店をまたいで探せるサイト。風味・予算・産地・品種・精製から絞り込んで、そのままお店のページへ。似た味の豆もさがせます。">
+<!-- このサイトのアドレス。入口のページ（beans/）とサイトマップも、これをもとに作る。アドレスを変えるときは、ここと下の og:url・og:image・"url" を直してから npm run pages を動かす -->
+<link rel="canonical" href="https://mesh-dotcom.github.io/coffee-shirube/">
 <meta property="og:title" content="珈琲しるべ">
 <meta property="og:description" content="好きな味の豆を、お店をまたいで探せる。スペシャルティコーヒーの横断検索サイトです。">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://mesh-dotcom.github.io/coffee-shirube/">
+<meta property="og:site_name" content="珈琲しるべ">
+<meta property="og:image" content="https://mesh-dotcom.github.io/coffee-shirube/og.png">
 <meta property="og:locale" content="ja_JP">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="google-site-verification" content="Cf6_f-Fe8cqWX1425-pQ9hIyjNotkK1cIqCtOVNPwC4">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"珈琲しるべ","alternateName":"コーヒーしるべ","url":"https://mesh-dotcom.github.io/coffee-shirube/"}</script>
+<!-- HEAD:START（入口のページにも同じものを入れるので、scripts/pages.mjs がここを写す） -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-90 16 16)'%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C2364F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-0.00'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%238460B9' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-12.57'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C78A0A' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-25.13'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23A9672F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-37.70'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%236A4029' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-50.26'/%3E%3C/g%3E%3C/svg%3E">
 <script>
   // Google アナリティクス。測定 ID（G- で始まる）を入れると動き、フッターの「外部送信について」にも送り先が出る。
   // 空のあいだは何も読み込まず、何も送らない。
@@ -35,6 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&family=Klee+One:wght@600&display=swap" rel="stylesheet" referrerpolicy="no-referrer">
+<!-- HEAD:END -->
 <style>
 /* Layout: phone-first single column. Flavor-wheel mark and wordmark, the headline, the taste picker as the main control,
    a quiet refine row, then bean cards that open to two columns on wide screens. */
@@ -281,6 +289,17 @@ html.sheet-open body{overflow:hidden}
 .sg .n{color:var(--muted);font-variant-numeric:tabular-nums}
 .loading{margin:0;color:var(--muted);font-size:14px}
 
+/* 味や産地のページへのリンク（入口のページの下にも、同じものが出る） */
+.entry{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.entry h2{margin:0 0 12px;font-size:15px;font-weight:600}
+.entry dl{margin:0;display:grid;gap:14px}
+.entry div{display:grid;gap:6px 12px}
+@media (min-width:720px){.entry div{grid-template-columns:4.6em minmax(0,1fr);align-items:baseline}}
+.entry dt{font-size:13px;color:var(--muted)}
+.entry dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.entry a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:13.5px;color:var(--ink);text-decoration:none}
+.entry a:hover{border-color:var(--dash)}
+
 /* フッター */
 .foot{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:grid;gap:26px;font-size:13.5px;color:var(--muted)}
 @media (min-width:860px){.foot{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:48px}}
@@ -396,6 +415,17 @@ html.ga .no-ga{display:none}
     <div id="list"><p class="loading">豆の情報を読み込んでいます。</p></div>
   </section>
 
+  <!-- 入口のページ（beans/）へのリンク。ページの一覧は scripts/pages-list.mjs で、食い違っていないかは npm test が確かめる -->
+  <nav class="entry" aria-labelledby="entryTitle">
+    <h2 id="entryTitle">味や産地ごとに見る</h2>
+    <dl>
+      <div><dt>味</dt><dd><a href="beans/fruity/">フルーティー</a><a href="beans/berry/">ベリー</a><a href="beans/stone-fruit/">桃・あんず</a><a href="beans/apple-grape/">りんご・ぶどう</a><a href="beans/tropical/">トロピカル</a><a href="beans/citrus/">柑橘</a><a href="beans/floral/">花</a><a href="beans/tea/">紅茶</a><a href="beans/chocolate-nuts/">チョコ・ナッツ</a></dd></div>
+      <div><dt>産地</dt><dd><a href="beans/ethiopia/">エチオピア</a><a href="beans/colombia/">コロンビア</a><a href="beans/kenya/">ケニア</a><a href="beans/honduras/">ホンジュラス</a><a href="beans/costa-rica/">コスタリカ</a><a href="beans/guatemala/">グアテマラ</a></dd></div>
+      <div><dt>精製</dt><dd><a href="beans/washed/">ウォッシュト</a><a href="beans/natural/">ナチュラル</a><a href="beans/honey/">ハニー</a><a href="beans/anaerobic/">アナエロビック</a></dd></div>
+      <div><dt>そのほか</dt><dd><a href="beans/geisha/">ゲイシャ</a><a href="beans/decaf/">デカフェ</a><a href="beans/new/">新着</a></dd></div>
+    </dl>
+  </nav>
+
   <footer class="foot">
     <section>
       <h2>珈琲しるべについて</h2>
@@ -429,7 +459,7 @@ html.ga .no-ga{display:none}
         <li>掲載の停止を求められたお店は、確認しだい掲載をやめます。</li>
       </ul>
     </section>
-    <section>
+    <section id="external">
       <h2>外部送信について</h2>
       <p>文字の表示に Google Fonts を使っています。このページを開くと、お使いのブラウザから Google のサーバーへ、次の情報が送られます。</p>
       <dl class="xmit">
@@ -683,6 +713,21 @@ html.ga .no-ga{display:none}
       .sort((a, b) => cmpStr(b.seen, a.seen));
   }
 
+  /* RANK:START（入口のページも同じ順に並べるよう、scripts/pages.mjs がここを読む） */
+  // おすすめ順の点数：情報のそろい具合と新着だけで決める（掲載料やアフィリエイトの有無は使わない）
+  const scoreOf = (b) => (b.notes && b.notes.length ? 3 : 0) + (b.varieties && b.varieties.length ? 1 : 0) + (b.processGroups && b.processGroups.length ? 1 : 0) +
+    (b.altitude ? 0.5 : 0) + (b.maker ? 0.5 : 0) + (b._per != null ? 0.5 : 0) + (b._new ? 2 : 0);
+  // 同じお店が続かないように、上位から1店ずつ順番に並べる
+  function interleave(list) {
+    const groups = new Map();
+    list.forEach((b) => { if (!groups.has(b.shop)) groups.set(b.shop, []); groups.get(b.shop).push(b); });
+    const qs = Array.from(groups.values());
+    const out = [];
+    for (let i = 0; out.length < list.length; i++) qs.forEach((q) => { if (q[i]) out.push(q[i]); });
+    return out;
+  }
+  /* RANK:END */
+
   function prep() {
     const gen = GENERATED ? Date.parse(GENERATED) : NaN;
     HAS_FIRST_SEEN = false;
@@ -697,9 +742,7 @@ html.ga .no-ga{display:none}
       b._ad = isAd(b.ad) || isAd(SHOPS[b.shop].ad);
       // その日に確かめられず、前回までの情報を出している豆（収集側で7日を過ぎたものは外している）
       b._asof = b.checkedAt && GEN_DAY && b.checkedAt < GEN_DAY ? b.checkedAt : null;
-      // おすすめ順：情報のそろい具合と新着だけで決める（掲載料やアフィリエイトの有無は使わない）
-      b._score = (b.notes && b.notes.length ? 3 : 0) + (b.varieties && b.varieties.length ? 1 : 0) + (b.processGroups && b.processGroups.length ? 1 : 0) +
-        (b.altitude ? 0.5 : 0) + (b.maker ? 0.5 : 0) + (b._per != null ? 0.5 : 0) + (b._new ? 2 : 0);
+      b._score = scoreOf(b);
       const parts = [b.name, b.country, b.region, b.maker, b.producer, b.station, b.processNote, b.roast, SHOPS[b.shop].name]
         .concat(b.varieties || [], b.processGroups || [], b.notes || []);
       const extra = parts.map((p) => (p && ALIASES[p] ? ALIASES[p] : ''))
@@ -722,16 +765,6 @@ html.ga .no-ga{display:none}
     }
     if (state.favOnly && !favs.has(b.id)) return false;
     return true;
-  }
-
-  // 同じお店が続かないように、上位から1店ずつ順番に並べる
-  function interleave(list) {
-    const groups = new Map();
-    list.forEach((b) => { if (!groups.has(b.shop)) groups.set(b.shop, []); groups.get(b.shop).push(b); });
-    const qs = Array.from(groups.values());
-    const out = [];
-    for (let i = 0; out.length < list.length; i++) qs.forEach((q) => { if (q[i]) out.push(q[i]); });
-    return out;
   }
 
   function results() {
@@ -1448,8 +1481,10 @@ html.ga .no-ga{display:none}
       [els.tastes, els.refine].forEach((el) => { el.closest('section').hidden = true; });
       document.querySelector('.bar').hidden = true;
     }
+    const goTo = $(location.hash.slice(1)); // 入口のページの「外部送信について」から来たとき（update() でアドレスが書きかわる前に見る）
     renderStatic();
     update();
+    if (goTo) goTo.scrollIntoView();
   }
 
   let started = false;

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- このページは scripts/pages.mjs が毎日作りなおします。直すときは、ここではなく scripts/pages-list.mjs（文章）か index.html（見た目）を直してください -->
+<title>ホンジュラスのコーヒー豆を味と値段で比較｜珈琲しるべ</title>
+<meta name="description" content="ホンジュラスの豆を、在庫のあるものだけ7件（5店）くらべられます。100gあたり¥1,340〜¥12,400（12月28日時点）。風味・産地・精製と値段を見て、そのままお店のページへ。毎日更新。">
+<link rel="canonical" href="https://mesh-dotcom.github.io/coffee-shirube/beans/honduras/">
+<meta property="og:title" content="ホンジュラスのコーヒー豆を味と値段で比較｜珈琲しるべ">
+<meta property="og:description" content="ホンジュラスの豆を、在庫のあるものだけ7件（5店）くらべられます。100gあたり¥1,340〜¥12,400（12月28日時点）。風味・産地・精製と値段を見て、そのままお店のページへ。毎日更新。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mesh-dotcom.github.io/coffee-shirube/beans/honduras/">
+<meta property="og:site_name" content="珈琲しるべ">
+<meta property="og:image" content="https://mesh-dotcom.github.io/coffee-shirube/og.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"珈琲しるべ","item":"https://mesh-dotcom.github.io/coffee-shirube/"},{"@type":"ListItem","position":2,"name":"ホンジュラスのコーヒー豆","item":"https://mesh-dotcom.github.io/coffee-shirube/beans/honduras/"}]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-90 16 16)'%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C2364F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-0.00'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%238460B9' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-12.57'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C78A0A' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-25.13'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23A9672F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-37.70'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%236A4029' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-50.26'/%3E%3C/g%3E%3C/svg%3E">
+<script>
+  // Google アナリティクス。測定 ID（G- で始まる）を入れると動き、フッターの「外部送信について」にも送り先が出る。
+  // 空のあいだは何も読み込まず、何も送らない。
+  (function () {
+    var GA_ID = 'G-KY56CP4PPK';
+    if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
+    document.documentElement.classList.add('ga');
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    // 広告向けの機能（Google シグナル・広告のパーソナライズ）は使わない
+    window.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  })();
+</script>
+<meta name="theme-color" content="#F1F3EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&family=Klee+One:wght@600&display=swap" rel="stylesheet" referrerpolicy="no-referrer">
+<style>
+:root{--bg:#F1F3EE;
+  --surface:#FFFFFF;
+  --surface-2:#E5E9E0;
+  --ink:#2B211A;
+  --muted:#65635A;
+  --line:#D6DBCF;
+  --dash:#A3A995;
+  --accent:#A52A31;
+  --on-accent:#FFF8F5;
+  --accent-soft:rgba(165,42,49,.08);
+  --scrim:rgba(24,18,14,.45);
+  --t-berry:#C2364F;
+  --t-stone:#DB6E48;
+  --t-pome:#5E8A3A;
+  --t-tropical:#1F8A86;
+  --t-floral:#8460B9;
+  --t-citrus:#C78A0A;
+  --t-tea:#A9672F;
+  --t-choco:#6A4029;
+  --hand:"Klee One","Hiragino Maru Gothic ProN","BIZ UDPGothic","Yu Gothic",sans-serif;
+  --ui:"IBM Plex Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic","Meiryo",system-ui,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);}
+@media (prefers-color-scheme: dark){
+:root:not([data-theme="light"]){--bg:#16130F; --surface:#201B16; --surface-2:#2B251F; --ink:#EEE7DA; --muted:#AAA08D; --line:#3A322A; --dash:#62594D;
+    --accent:#E3626A; --on-accent:#1B0F0F; --accent-soft:rgba(227,98,106,.14); --scrim:rgba(0,0,0,.62);
+    --t-berry:#EF7389; --t-stone:#F2A07E; --t-pome:#A6CB7C; --t-tropical:#69C7C1; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
+    color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#16130F; --surface:#201B16; --surface-2:#2B251F; --ink:#EEE7DA; --muted:#AAA08D; --line:#3A322A; --dash:#62594D;
+  --accent:#E3626A; --on-accent:#1B0F0F; --accent-soft:rgba(227,98,106,.14); --scrim:rgba(0,0,0,.62);
+  --t-berry:#EF7389; --t-stone:#F2A07E; --t-pome:#A6CB7C; --t-tropical:#69C7C1; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
+  color-scheme:dark;}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);font-size:15px;line-height:1.7}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.t-berry{--tc:var(--t-berry)}
+.t-stone{--tc:var(--t-stone)}
+.t-pome{--tc:var(--t-pome)}
+.t-floral{--tc:var(--t-floral)}
+.t-citrus{--tc:var(--t-citrus)}
+.t-tea{--tc:var(--t-tea)}
+.t-choco{--tc:var(--t-choco)}
+.app{max-width:1040px;margin:0 auto;padding-inline:16px;padding-block:12px 56px}
+@media (min-width:720px){
+.app{padding-inline:28px;padding-block:20px 72px}
+body{font-size:15.5px}
+}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.brand{display:inline-flex;align-items:center;gap:9px}
+.logo{width:24px;height:24px;flex:none;border-radius:50%;
+  background:conic-gradient(var(--t-berry) 0 72deg,var(--t-floral) 0 144deg,var(--t-citrus) 0 216deg,var(--t-tea) 0 288deg,var(--t-choco) 0 360deg);
+  -webkit-mask:radial-gradient(circle,transparent 0 4.5px,#000 5px);mask:radial-gradient(circle,transparent 0 4.5px,#000 5px)}
+.wordmark{font-family:var(--hand);font-weight:600;font-size:23px;letter-spacing:.06em;line-height:1}
+.favbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;cursor:pointer;white-space:nowrap}
+.favbtn .n{font-variant-numeric:tabular-nums;font-weight:600}
+.favbtn[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.favbtn[aria-pressed="true"] svg path{fill:currentColor}
+.favbtn:disabled{opacity:.55;cursor:default}
+.hero{padding-block:22px 0}
+.hero h1{font-family:var(--hand);font-weight:600;font-size:clamp(25px,7vw,42px);line-height:1.42;letter-spacing:.02em;margin:0}
+.ph{display:inline-block}
+.sub{margin:8px 0 0;color:var(--muted);font-size:13.5px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-block:26px 10px}
+.sh h2{margin:0;font-size:15px;font-weight:600}
+.results{margin-top:30px}
+.rnote{margin:-2px 0 14px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.card{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px}
+.c-body{flex:1;min-width:0}
+.tps{margin-bottom:10px;display:flex;flex-wrap:wrap;gap:5px}
+.tp{display:inline-flex;align-items:center;gap:5px;border:1px solid transparent;border-radius:999px;padding:1px 9px 1px 7px;font-size:12px;line-height:1.8;cursor:pointer;
+  background:var(--surface-2);background:color-mix(in srgb,var(--tc) 13%,var(--surface))}
+.tp i{width:8px;height:8px;border-radius:50%;background:var(--tc)}
+.badges{position:absolute;top:-10px;right:14px;display:flex;align-items:center;gap:6px}
+.badges .new{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 9px;line-height:18px}
+.new{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--accent)}
+.origin{margin:0;font-size:13px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.c-title{margin:2px 0 0;font-size:19px;font-weight:600;line-height:1.45;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.kind{font-weight:500;font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;line-height:1.7}
+.pname{margin:2px 0 0;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.notes{margin:10px 0 0;font-family:var(--hand);font-weight:600;font-size:16px;line-height:1.6}
+.nt{display:inline-block;max-width:100%}
+.meta{margin:10px 0 0;display:grid;gap:2px;font-size:13.5px}
+.meta div{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:10px}
+.meta dt{color:var(--muted)}
+.meta dd{margin:0;min-width:0}
+.c-foot{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.c-buy{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-top:2px}
+.buy{min-width:0}
+.c-shop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-block:-5px 6px}
+.shopname{margin:0;min-width:0;font-size:12.5px;font-weight:600;letter-spacing:.02em}
+.price{margin:1px 0 0;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.price .g{font-weight:400;font-size:13px;color:var(--muted)}
+.per{margin:0;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.acts{display:flex;gap:8px;align-items:center;flex:none}
+.go{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:14px;border-radius:999px;padding:10px 16px;min-height:42px;white-space:nowrap}
+.go:hover{filter:brightness(1.07)}
+.shop-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;color:var(--accent);font-size:13.5px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.sg{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:8px 14px;font-size:13.5px;cursor:pointer}
+.sg .n{color:var(--muted);font-variant-numeric:tabular-nums}
+.entry{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.entry h2{margin:0 0 12px;font-size:15px;font-weight:600}
+.entry dl{margin:0;display:grid;gap:14px}
+.entry div{display:grid;gap:6px 12px}
+@media (min-width:720px){
+.entry div{grid-template-columns:4.6em minmax(0,1fr);align-items:baseline}
+}
+.entry dt{font-size:13px;color:var(--muted)}
+.entry dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.entry a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:13.5px;color:var(--ink);text-decoration:none}
+.entry a:hover{border-color:var(--dash)}
+.foot{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:grid;gap:26px;font-size:13.5px;color:var(--muted)}
+@media (min-width:860px){
+.foot{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:48px}
+}
+.foot h2{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--ink)}
+.foot h2.next{margin-top:22px}
+.foot p{margin:0 0 8px;max-width:40em}
+.foot a{color:var(--ink);text-underline-offset:3px}
+.foot .shop-link{color:var(--accent);margin-top:2px;overflow-wrap:anywhere}
+.btn{flex:1;min-height:46px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer}
+.btn.primary{background:var(--accent);border:0;color:var(--on-accent)}
+.brand,a.favbtn{color:inherit;text-decoration:none}
+.crumb{margin-top:16px;font-size:12.5px;color:var(--muted)}
+.crumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.crumb li+li::before{content:"›";margin-inline:7px}
+.crumb a{color:inherit;text-underline-offset:3px}
+.hero{padding-top:8px}
+.intro{margin-top:14px;max-width:44em}
+.intro p{margin:0 0 8px;text-wrap:pretty}
+.facts{margin:16px 0 0;padding:2px 0 2px 14px;border-left:3px solid var(--tc,var(--accent));display:grid;gap:3px}
+.facts div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;align-items:baseline}
+.facts dt{font-size:13px;color:var(--muted)}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.facts dd span{display:inline-block;font-weight:400;font-size:13px;color:var(--muted)}
+a.tc{color:inherit;text-decoration:none}
+.fcs{margin:0;display:grid;gap:8px}
+.fcs div{display:grid;grid-template-columns:4.4em minmax(0,1fr);align-items:center;gap:6px}
+.fcs dt{font-size:13px;line-height:1.45;color:var(--muted)}
+.fcs dd{margin:0 -16px 0 0;padding:2px 16px 2px 2px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.fcs dd::-webkit-scrollbar{display:none}
+@media (min-width:720px){.fcs dd{flex-wrap:wrap;overflow:visible;margin:0;padding:0}}
+.sg{flex:none;color:inherit;text-decoration:none;white-space:nowrap}
+.sg:hover{border-color:var(--dash)}
+.sg i{width:9px;height:9px;border-radius:50%;background:var(--tc)}
+.tp{cursor:default}
+.results .sh{margin-top:0}
+.sh h2 .n{margin-left:8px;font-weight:400;font-size:13px;color:var(--muted)}
+.day{margin:26px 0 14px;font-size:14.5px;font-weight:600}
+.day .n{margin-left:8px;font-weight:400;font-size:13px;color:var(--muted)}
+.cta{margin:22px 0 0;display:flex}
+a.btn{flex:1;display:flex;align-items:center;justify-content:center;padding:8px 18px;text-align:center;text-decoration:none}
+@media (min-width:720px){a.btn{flex:none;padding-inline:34px}}
+.entry a[aria-current]{border-color:var(--accent);background:var(--accent-soft);font-weight:600}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><a class="brand" href="../../"><span class="logo" aria-hidden="true"></span><span class="wordmark">珈琲しるべ</span></a><a class="favbtn" href="../../">豆を探す</a></header>
+<nav class="crumb" aria-label="いまの場所"><ol><li><a href="../../">珈琲しるべ</a></li><li><span aria-current="page">ホンジュラスのコーヒー豆</span></li></ol></nav>
+<main>
+<section class="hero">
+<h1><span class="ph">ホンジュラスの</span><span class="ph">コーヒー豆</span></h1>
+<p class="sub">5店でいま買える7件（<time datetime="2026-12-28">12月28日</time>更新）</p>
+<div class="intro"><p>中米でいちばん多くコーヒーを作っている国です。コパンやモンテシージョスなど、大きく6つの産地に分けられています。</p></div>
+<dl class="facts"><div><dt>100gあたり</dt><dd>¥1,340〜¥12,400 <span></span></dd></div><div><dt>1袋の値段</dt><dd>¥1,340〜¥6,200</dd></div></dl>
+</section>
+<section aria-labelledby="narrowTitle">
+<div class="sh"><h2 id="narrowTitle">この中から絞り込む</h2></div>
+<dl class="fcs">
+<div><dt>風味</dt><dd><a class="sg t-choco" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;t=choco"><i aria-hidden="true"></i>チョコ・ナッツ<span class="n">6件</span></a><a class="sg t-tea" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;t=tea"><i aria-hidden="true"></i>紅茶<span class="n">5件</span></a><a class="sg t-pome" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;t=pome"><i aria-hidden="true"></i>りんご・ぶどう<span class="n">4件</span></a><a class="sg t-stone" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;t=stone"><i aria-hidden="true"></i>桃・あんず<span class="n">3件</span></a><a class="sg t-citrus" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;t=citrus"><i aria-hidden="true"></i>柑橘<span class="n">2件</span></a><a class="sg t-berry" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;t=berry"><i aria-hidden="true"></i>ベリー<span class="n">1件</span></a></dd></div>
+<div><dt>お店</dt><dd><a class="sg" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;s=akito">AKITO COFFEE<span class="n">2件</span></a><a class="sg" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;s=fuglen">FUGLEN COFFEE ROASTERS TOKYO<span class="n">2件</span></a><a class="sg" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;s=glitch">GLITCH COFFEE &amp; ROASTERS<span class="n">1件</span></a><a class="sg" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;s=lightup">LIGHT UP COFFEE<span class="n">1件</span></a><a class="sg" rel="nofollow" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9&amp;s=onibus">ONIBUS COFFEE<span class="n">1件</span></a></dd></div>
+</dl>
+</section>
+<section class="results" aria-labelledby="listTitle">
+<div class="sh"><h2 id="listTitle">在庫のある豆<span class="n">7件</span></h2></div>
+<p class="rnote">価格・在庫は<time datetime="2026-12-27T16:42:14.693Z">12月28日 1:42</time>時点のもので、送料は別です。最新の情報は各販売店でご確認ください。並びは、情報のそろった豆と新しい豆が先です。</p>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>Chinacla、Malcala</span></p><h3 class="c-title">Caballero Jr<span class="kind">農園</span></h3><p class="pname">CABALLERO JR - HONDURAS</p><p class="notes"><span class="nt">カシューナッツ、</span><span class="nt">キャラメル</span></p><dl class="meta"><div><dt>品種</dt><dd>カトゥアイ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,600m</dd></div><div><dt>生産者</dt><dd>Marysabel Caballero, Moises Herrera</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">LIGHT UP COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,100<span class="g"> / 150g</span></p><p class="per">100gあたり ¥1,400</p></div><div class="acts"><a class="go" href="https://lightupcoffee.com/products/caballero-jr-honduras" target="_blank" rel="noopener noreferrer" aria-label="LIGHT UP COFFEEのページで「CABALLERO JR - HONDURAS」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>エル・ドラド、サンタ・バルバラ</span></p><h3 class="c-title">ラ・アグハ<span class="kind">農園</span></h3><p class="pname">ホンジュラス / エイビス・サガストゥメ[パカス]</p><p class="notes"><span class="nt">赤ぶどう、</span><span class="nt">梨、</span><span class="nt">さとうきび、</span><span class="nt">紅茶のような味わい</span></p><dl class="meta"><div><dt>品種</dt><dd>パカス</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,500m</dd></div><div><dt>生産者</dt><dd>エイビス・サガストゥメ</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">ONIBUS COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,458<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://www.onibuscoffee.com/products/honduras-heyvis-sagastume-pacas" target="_blank" rel="noopener noreferrer" aria-label="ONIBUS COFFEEのページで「ホンジュラス / エイビス・サガストゥメ[パカス]」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-floral"><i aria-hidden="true"></i>花</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>マルカラ</span></p><h3 class="c-title">El Puente<span class="kind">農園</span></h3><p class="pname">Holiday Special Coffee：Marysabel Caballero &amp; Moises Herrera</p><p class="notes"><span class="nt">タンジェリン、</span><span class="nt">アプリコット、</span><span class="nt">はちみつ、</span><span class="nt">ローズ、</span><span class="nt">紅茶</span></p><dl class="meta"><div><dt>品種</dt><dd>ゲイシャ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,600m</dd></div><div><dt>生産者</dt><dd>Marysabel Caballero &amp; Moises Herrera</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">FUGLEN COFFEE ROASTERS TOKYO</p></div><div class="c-buy"><div class="buy"><p class="price">¥5,940<span class="g"> / 200g</span></p><p class="per">100gあたり ¥2,970</p></div><div class="acts"><a class="go" href="https://fuglencoffee.jp/products/holiday-holiday-special-coffee-marysabel-caballero-moises-herrera" target="_blank" rel="noopener noreferrer" aria-label="FUGLEN COFFEE ROASTERS TOKYOのページで「Holiday Special Coffee：Marysabel Caballero &amp; Moises Herrera」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>Los Andes、サンタバルバラ</span></p><h3 class="c-title">El Pinabete<span class="kind">農園</span></h3><p class="pname">Norman Castellanos  ノルマン・カステジャノス (Honduras)</p><p class="notes"><span class="nt">洋梨、</span><span class="nt">アプリコット、</span><span class="nt">バニラ、</span><span class="nt">ナッツ</span></p><dl class="meta"><div><dt>品種</dt><dd>パカス</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,800m</dd></div><div><dt>焙煎</dt><dd>浅煎り</dd></div><div><dt>生産者</dt><dd>Norman Castellanos</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">AKITO COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,600<span class="g"> / 150g</span></p><p class="per">100gあたり ¥1,733</p></div><div class="acts"><a class="go" href="https://www.akitocoffee.com/products/中深煎り-birhanu-dido-ビルハヌ-ディド-ethiopia-コピー" target="_blank" rel="noopener noreferrer" aria-label="AKITO COFFEEのページで「Norman Castellanos  ノルマン・カステジャノス (Honduras)」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="tps"><span class="tp t-berry"><i aria-hidden="true"></i>ベリー</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span></div><p class="origin"><span>ホンジュラス</span></p><h3 class="c-title">Honduras Lempira La Cascada (COE#1)</h3><p class="notes"><span class="nt">オレンジ、</span><span class="nt">Red Currant、</span><span class="nt">ハーブ</span></p><dl class="meta"><div><dt>品種</dt><dd>ティピカ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,700m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥6,200<span class="g"> / 50g</span></p><p class="per">100gあたり ¥12,400</p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/honduras-lempira-la-cascada-coe-1" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Honduras Lempira La Cascada (COE#1)」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="tps"><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>マルカラ</span></p><h3 class="c-title">フィンカ エル プエンテ<span class="kind">農園</span></h3><p class="pname">MARYSABEL CABALLERO &amp; MOISES HERRERA /  HONDURAS</p><p class="notes"><span class="nt">ドライフルーツ、</span><span class="nt">緑茶、</span><span class="nt">ミルクチョコレート、</span><span class="nt">Walnut</span></p><dl class="meta"><div><dt>品種</dt><dd>カトゥアイ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,600m</dd></div><div><dt>生産者</dt><dd>マリザベル・キャバレロ,モイセス・エレラ</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">FUGLEN COFFEE ROASTERS TOKYO</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,340<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://fuglencoffee.jp/products/marysabel-caballero-moises-herrera-honduras" target="_blank" rel="noopener noreferrer" aria-label="FUGLEN COFFEE ROASTERS TOKYOのページで「MARYSABEL CABALLERO &amp; MOISES HERRERA /  HONDURAS」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>Chinacla、ラパス</span></p><h3 class="c-title">Los Cipreses<span class="kind">農園</span></h3><p class="pname">Marysabel Caballero y Moises Herrera Catuai マリーサベル・カバジェロ＆モイセス・エレーラ(Honduras)</p><p class="notes"><span class="nt">ベイクドりんご、</span><span class="nt">アプリコット、</span><span class="nt">キャラメル、</span><span class="nt">Sencha</span></p><dl class="meta"><div><dt>品種</dt><dd>カトゥアイ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,580m</dd></div><div><dt>焙煎</dt><dd>中深煎り</dd></div><div><dt>生産者</dt><dd>Marysabel Caballero y Moises Herrera</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">AKITO COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,110<span class="g"> / 150g</span></p><p class="per">100gあたり ¥1,407</p></div><div class="acts"><a class="go" href="https://www.akitocoffee.com/products/中深煎り-carlos-andres-soto-castilloカルロス-アンドレス-ソトcolombia-コピー" target="_blank" rel="noopener noreferrer" aria-label="AKITO COFFEEのページで「Marysabel Caballero y Moises Herrera Catuai マリーサベル・カバジェロ＆モイセス・エレーラ(Honduras)」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<p class="cta"><a class="btn primary" href="../../?c=%E3%83%9B%E3%83%B3%E3%82%B8%E3%83%A5%E3%83%A9%E3%82%B9">予算や品種も選んで、さらに絞り込む</a></p>
+</section>
+</main>
+<nav class="entry" aria-labelledby="entryTitle">
+<h2 id="entryTitle">ほかの味や産地も見る</h2>
+<dl>
+<div><dt>味</dt><dd><a href="../fruity/">フルーティー</a><a href="../berry/">ベリー</a><a href="../stone-fruit/">桃・あんず</a><a href="../apple-grape/">りんご・ぶどう</a><a href="../tropical/">トロピカル</a><a href="../citrus/">柑橘</a><a href="../floral/">花</a><a href="../tea/">紅茶</a><a href="../chocolate-nuts/">チョコ・ナッツ</a></dd></div>
+<div><dt>産地</dt><dd><a href="../ethiopia/">エチオピア</a><a href="../colombia/">コロンビア</a><a href="../kenya/">ケニア</a><a href="../honduras/" aria-current="page">ホンジュラス</a><a href="../costa-rica/">コスタリカ</a><a href="../guatemala/">グアテマラ</a></dd></div>
+<div><dt>精製</dt><dd><a href="../washed/">ウォッシュト</a><a href="../natural/">ナチュラル</a><a href="../honey/">ハニー</a><a href="../anaerobic/">アナエロビック</a></dd></div>
+<div><dt>そのほか</dt><dd><a href="../geisha/">ゲイシャ</a><a href="../decaf/">デカフェ</a><a href="../new/">新着</a></dd></div>
+</dl>
+</nav>
+<footer class="foot">
+<section>
+<h2>珈琲しるべについて</h2>
+<p>好きな味のスペシャルティコーヒー豆を、お店をまたいで探せるサイトです。産地・精製・風味などの事実と値段だけを載せていて、買うのはそれぞれのお店のサイトです。</p>
+<p><a href="../../">トップページで、味や予算から探す</a></p>
+</section>
+<section>
+<h2>お問い合わせ・掲載の停止</h2>
+<p>掲載の停止や情報の修正のご依頼、ご意見はこちらへどうぞ。</p>
+<p><a class="shop-link" href="https://github.com/mesh-dotcom/coffee-shirube/issues" target="_blank" rel="noopener noreferrer">GitHub の Issues で連絡する<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
+<h2 class="next">外部送信について</h2>
+<p>文字の表示に Google Fonts、サイトの使われ方を知るために Google アナリティクスを使っています。送られる情報・送り先・目的と、止め方は、<a href="../../#external">外部送信について</a>にまとめています。</p>
+</section>
+</footer>
+</div>
+</body>
+</html>

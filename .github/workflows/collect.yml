@@ -110,8 +110,15 @@ jobs:
           MAX_NEW_EXTRACTIONS: '150'
           DB_OBSERVE: ${{ steps.db.outputs.observe }}   # 空なら観測を書かない。書くのは一時フォルダで、公開されない
 
+      # 入口のページ（beans/）とサイトマップ。いま集めたデータだけから作り、お店にはアクセスしない。
+      # 失敗しても、データの保存は続ける（この実行は失敗になり、下の「点検の結果を Issue で知らせる」で気づける）
+      - name: 入口のページを作りなおす
+        id: pages
+        run: node scripts/pages.mjs
+
       - name: 変更を保存する
         id: save
+        if: ${{ !cancelled() && steps.collect.outcome == 'success' }}
         # 1店だけの更新は名前を変える（予定の実行が、今日の全店の収集は済んだと取り違えないように）
         run: bash .github/save-data.sh "豆データを更新${SHOP:+（${SHOP} だけ）}"
         env:
@@ -160,5 +167,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           HEALTH_OUT: ${{ runner.temp }}/health.md
           HEALTH_OK: ${{ steps.health.outcome == 'success' }}
-          COLLECT_OK: ${{ steps.terms.outcome == 'success' && steps.collect.outcome == 'success' && steps.save.outcome == 'success' }}
+          COLLECT_OK: ${{ steps.terms.outcome == 'success' && steps.collect.outcome == 'success' && steps.pages.outcome == 'success' && steps.save.outcome == 'success' }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
