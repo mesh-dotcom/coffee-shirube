@@ -79,11 +79,17 @@ jobs:
         run: node scripts/terms.mjs
 
       - name: そのお店の豆をサイトに反映する
+        id: collect
         run: node scripts/collect.mjs
         env:
           ONLY_SHOP: ${{ steps.manage.outputs.shop }}
 
+      # 止めたお店の豆が、入口のページ（beans/）からもすぐ消えるように。失敗しても、データの保存は続ける（この実行は失敗になる）
+      - name: 入口のページを作りなおす
+        run: node scripts/pages.mjs
+
       - name: 変更を保存する
+        if: ${{ !cancelled() && steps.collect.outcome == 'success' }}
         run: bash .github/save-data.sh "お店の管理（${SHOP}）"
         env:
           SHOP: ${{ steps.manage.outputs.shop }}

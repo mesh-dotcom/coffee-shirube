@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- このページは scripts/pages.mjs が毎日作りなおします。直すときは、ここではなく scripts/pages-list.mjs（文章）か index.html（見た目）を直してください -->
+<title>新着のスペシャルティコーヒー豆｜珈琲しるべ</title>
+<meta name="description" content="この2週間に新しく載った豆24件（8店）を、見つけた日ごとにまとめています。産地・精製・風味と値段を見くらべて、そのままお店のページへ。毎日更新。">
+<link rel="canonical" href="https://mesh-dotcom.github.io/coffee-shirube/beans/new/">
+<meta property="og:title" content="新着のスペシャルティコーヒー豆｜珈琲しるべ">
+<meta property="og:description" content="この2週間に新しく載った豆24件（8店）を、見つけた日ごとにまとめています。産地・精製・風味と値段を見くらべて、そのままお店のページへ。毎日更新。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mesh-dotcom.github.io/coffee-shirube/beans/new/">
+<meta property="og:site_name" content="珈琲しるべ">
+<meta property="og:image" content="https://mesh-dotcom.github.io/coffee-shirube/og.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"珈琲しるべ","item":"https://mesh-dotcom.github.io/coffee-shirube/"},{"@type":"ListItem","position":2,"name":"新着のコーヒー豆","item":"https://mesh-dotcom.github.io/coffee-shirube/beans/new/"}]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg transform='rotate(-90 16 16)'%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C2364F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-0.00'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%238460B9' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-12.57'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C78A0A' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-25.13'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23A9672F' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-37.70'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%236A4029' stroke-width='7' stroke-dasharray='12.57 50.27' stroke-dashoffset='-50.26'/%3E%3C/g%3E%3C/svg%3E">
+<script>
+  // Google アナリティクス。測定 ID（G- で始まる）を入れると動き、フッターの「外部送信について」にも送り先が出る。
+  // 空のあいだは何も読み込まず、何も送らない。
+  (function () {
+    var GA_ID = 'G-KY56CP4PPK';
+    if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
+    document.documentElement.classList.add('ga');
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    // 広告向けの機能（Google シグナル・広告のパーソナライズ）は使わない
+    window.gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  })();
+</script>
+<meta name="theme-color" content="#F1F3EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16130F" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;600&family=Klee+One:wght@600&display=swap" rel="stylesheet" referrerpolicy="no-referrer">
+<style>
+:root{--bg:#F1F3EE;
+  --surface:#FFFFFF;
+  --surface-2:#E5E9E0;
+  --ink:#2B211A;
+  --muted:#65635A;
+  --line:#D6DBCF;
+  --dash:#A3A995;
+  --accent:#A52A31;
+  --on-accent:#FFF8F5;
+  --accent-soft:rgba(165,42,49,.08);
+  --scrim:rgba(24,18,14,.45);
+  --t-berry:#C2364F;
+  --t-stone:#DB6E48;
+  --t-pome:#5E8A3A;
+  --t-tropical:#1F8A86;
+  --t-floral:#8460B9;
+  --t-citrus:#C78A0A;
+  --t-tea:#A9672F;
+  --t-choco:#6A4029;
+  --hand:"Klee One","Hiragino Maru Gothic ProN","BIZ UDPGothic","Yu Gothic",sans-serif;
+  --ui:"IBM Plex Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","YuGothic","Meiryo",system-ui,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);}
+@media (prefers-color-scheme: dark){
+:root:not([data-theme="light"]){--bg:#16130F; --surface:#201B16; --surface-2:#2B251F; --ink:#EEE7DA; --muted:#AAA08D; --line:#3A322A; --dash:#62594D;
+    --accent:#E3626A; --on-accent:#1B0F0F; --accent-soft:rgba(227,98,106,.14); --scrim:rgba(0,0,0,.62);
+    --t-berry:#EF7389; --t-stone:#F2A07E; --t-pome:#A6CB7C; --t-tropical:#69C7C1; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
+    color-scheme:dark;}
+}
+:root[data-theme="dark"]{--bg:#16130F; --surface:#201B16; --surface-2:#2B251F; --ink:#EEE7DA; --muted:#AAA08D; --line:#3A322A; --dash:#62594D;
+  --accent:#E3626A; --on-accent:#1B0F0F; --accent-soft:rgba(227,98,106,.14); --scrim:rgba(0,0,0,.62);
+  --t-berry:#EF7389; --t-stone:#F2A07E; --t-pome:#A6CB7C; --t-tropical:#69C7C1; --t-floral:#B89CE8; --t-citrus:#EDBE4A; --t-tea:#D9A06A; --t-choco:#C29878;
+  color-scheme:dark;}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);font-size:15px;line-height:1.7}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:8px}
+.t-berry{--tc:var(--t-berry)}
+.t-stone{--tc:var(--t-stone)}
+.t-pome{--tc:var(--t-pome)}
+.t-tropical{--tc:var(--t-tropical)}
+.t-floral{--tc:var(--t-floral)}
+.t-citrus{--tc:var(--t-citrus)}
+.t-tea{--tc:var(--t-tea)}
+.t-choco{--tc:var(--t-choco)}
+.app{max-width:1040px;margin:0 auto;padding-inline:16px;padding-block:12px 56px}
+@media (min-width:720px){
+.app{padding-inline:28px;padding-block:20px 72px}
+body{font-size:15.5px}
+}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.brand{display:inline-flex;align-items:center;gap:9px}
+.logo{width:24px;height:24px;flex:none;border-radius:50%;
+  background:conic-gradient(var(--t-berry) 0 72deg,var(--t-floral) 0 144deg,var(--t-citrus) 0 216deg,var(--t-tea) 0 288deg,var(--t-choco) 0 360deg);
+  -webkit-mask:radial-gradient(circle,transparent 0 4.5px,#000 5px);mask:radial-gradient(circle,transparent 0 4.5px,#000 5px)}
+.wordmark{font-family:var(--hand);font-weight:600;font-size:23px;letter-spacing:.06em;line-height:1}
+.favbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 13px;font-size:13px;cursor:pointer;white-space:nowrap}
+.favbtn .n{font-variant-numeric:tabular-nums;font-weight:600}
+.favbtn[aria-pressed="true"]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.favbtn[aria-pressed="true"] svg path{fill:currentColor}
+.favbtn:disabled{opacity:.55;cursor:default}
+.hero{padding-block:22px 0}
+.hero h1{font-family:var(--hand);font-weight:600;font-size:clamp(25px,7vw,42px);line-height:1.42;letter-spacing:.02em;margin:0}
+.ph{display:inline-block}
+.sub{margin:8px 0 0;color:var(--muted);font-size:13.5px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;margin-block:26px 10px}
+.sh h2{margin:0;font-size:15px;font-weight:600}
+.results{margin-top:30px}
+.rnote{margin:-2px 0 14px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:860px){
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.card{position:relative;display:flex;flex-direction:column;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px}
+.c-body{flex:1;min-width:0}
+.tps{margin-bottom:10px;display:flex;flex-wrap:wrap;gap:5px}
+.tp{display:inline-flex;align-items:center;gap:5px;border:1px solid transparent;border-radius:999px;padding:1px 9px 1px 7px;font-size:12px;line-height:1.8;cursor:pointer;
+  background:var(--surface-2);background:color-mix(in srgb,var(--tc) 13%,var(--surface))}
+.tp i{width:8px;height:8px;border-radius:50%;background:var(--tc)}
+.dc{font-size:11.5px;font-weight:600;line-height:1.7;color:var(--ink);border:1px solid var(--dash);border-radius:999px;padding:0 8px;white-space:nowrap}
+.tp.dc{padding:1px 10px;font-weight:500;line-height:1.8;background:transparent;border-color:var(--dash)}
+.badges{position:absolute;top:-10px;right:14px;display:flex;align-items:center;gap:6px}
+.badges .new{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 9px;line-height:18px}
+.new{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--accent)}
+.origin{margin:0;font-size:13px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+.c-title{margin:2px 0 0;font-size:19px;font-weight:600;line-height:1.45;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.kind{font-weight:500;font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;line-height:1.7}
+.pname{margin:2px 0 0;font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.notes{margin:10px 0 0;font-family:var(--hand);font-weight:600;font-size:16px;line-height:1.6}
+.nt{display:inline-block;max-width:100%}
+.meta{margin:10px 0 0;display:grid;gap:2px;font-size:13.5px}
+.meta div{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:10px}
+.meta dt{color:var(--muted)}
+.meta dd{margin:0;min-width:0}
+.pnote{color:var(--muted)}
+.thin{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.c-foot{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.c-buy{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-top:2px}
+.buy{min-width:0}
+.c-shop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-block:-5px 6px}
+.shopname{margin:0;min-width:0;font-size:12.5px;font-weight:600;letter-spacing:.02em}
+.price{margin:1px 0 0;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.price .g{font-weight:400;font-size:13px;color:var(--muted)}
+.per{margin:0;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.acts{display:flex;gap:8px;align-items:center;flex:none}
+.go{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:14px;border-radius:999px;padding:10px 16px;min-height:42px;white-space:nowrap}
+.go:hover{filter:brightness(1.07)}
+.shop-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;color:var(--accent);font-size:13.5px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.entry{margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.entry h2{margin:0 0 12px;font-size:15px;font-weight:600}
+.entry dl{margin:0;display:grid;gap:14px}
+.entry div{display:grid;gap:6px 12px}
+@media (min-width:720px){
+.entry div{grid-template-columns:4.6em minmax(0,1fr);align-items:baseline}
+}
+.entry dt{font-size:13px;color:var(--muted)}
+.entry dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.entry a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:13.5px;color:var(--ink);text-decoration:none}
+.entry a:hover{border-color:var(--dash)}
+.foot{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);display:grid;gap:26px;font-size:13.5px;color:var(--muted)}
+@media (min-width:860px){
+.foot{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);column-gap:48px}
+}
+.foot h2{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--ink)}
+.foot h2.next{margin-top:22px}
+.foot p{margin:0 0 8px;max-width:40em}
+.foot a{color:var(--ink);text-underline-offset:3px}
+.foot .shop-link{color:var(--accent);margin-top:2px;overflow-wrap:anywhere}
+.btn{flex:1;min-height:46px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer}
+.btn.primary{background:var(--accent);border:0;color:var(--on-accent)}
+.brand,a.favbtn{color:inherit;text-decoration:none}
+.crumb{margin-top:16px;font-size:12.5px;color:var(--muted)}
+.crumb ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.crumb li+li::before{content:"›";margin-inline:7px}
+.crumb a{color:inherit;text-underline-offset:3px}
+.hero{padding-top:8px}
+.intro{margin-top:14px;max-width:44em}
+.intro p{margin:0 0 8px;text-wrap:pretty}
+.facts{margin:16px 0 0;padding:2px 0 2px 14px;border-left:3px solid var(--tc,var(--accent));display:grid;gap:3px}
+.facts div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px;align-items:baseline}
+.facts dt{font-size:13px;color:var(--muted)}
+.facts dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.facts dd span{display:inline-block;font-weight:400;font-size:13px;color:var(--muted)}
+a.tc{color:inherit;text-decoration:none}
+.fcs{margin:0;display:grid;gap:8px}
+.fcs div{display:grid;grid-template-columns:4.4em minmax(0,1fr);align-items:center;gap:6px}
+.fcs dt{font-size:13px;line-height:1.45;color:var(--muted)}
+.fcs dd{margin:0 -16px 0 0;padding:2px 16px 2px 2px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.fcs dd::-webkit-scrollbar{display:none}
+@media (min-width:720px){.fcs dd{flex-wrap:wrap;overflow:visible;margin:0;padding:0}}
+.sg{flex:none;color:inherit;text-decoration:none;white-space:nowrap}
+.sg:hover{border-color:var(--dash)}
+.sg i{width:9px;height:9px;border-radius:50%;background:var(--tc)}
+.tp{cursor:default}
+.results .sh{margin-top:0}
+.sh h2 .n{margin-left:8px;font-weight:400;font-size:13px;color:var(--muted)}
+.day{margin:26px 0 14px;font-size:14.5px;font-weight:600}
+.day .n{margin-left:8px;font-weight:400;font-size:13px;color:var(--muted)}
+.cta{margin:22px 0 0;display:flex}
+a.btn{flex:1;display:flex;align-items:center;justify-content:center;padding:8px 18px;text-align:center;text-decoration:none}
+@media (min-width:720px){a.btn{flex:none;padding-inline:34px}}
+.entry a[aria-current]{border-color:var(--accent);background:var(--accent-soft);font-weight:600}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><a class="brand" href="../../"><span class="logo" aria-hidden="true"></span><span class="wordmark">珈琲しるべ</span></a><a class="favbtn" href="../../">豆を探す</a></header>
+<nav class="crumb" aria-label="いまの場所"><ol><li><a href="../../">珈琲しるべ</a></li><li><span aria-current="page">新着のコーヒー豆</span></li></ol></nav>
+<main>
+<section class="hero">
+<h1><span class="ph">新着の</span><span class="ph">コーヒー豆</span></h1>
+<p class="sub">8店でいま買える24件（<time datetime="2026-12-28">12月28日</time>更新）</p>
+<div class="intro"><p>この2週間に、新しく載った豆です。毎日1回、10店のオンラインストアを確かめて、見つけた日ごとに並べています（お店の発売日とは、ちがうことがあります）。</p></div>
+<dl class="facts"><div><dt>100gあたり</dt><dd>¥1,400〜¥37,400 <span>（半分は¥2,500以下）</span></dd></div><div><dt>1袋の値段</dt><dd>¥1,458〜¥18,700</dd></div></dl>
+</section>
+
+<section class="results" aria-labelledby="listTitle">
+<div class="sh"><h2 id="listTitle">新しく載った豆<span class="n">24件</span></h2></div>
+<p class="rnote">価格・在庫は<time datetime="2026-12-27T16:42:14.693Z">12月28日 1:42</time>時点のもので、送料は別です。最新の情報は各販売店でご確認ください。</p>
+<h3 class="day">12月26日に載った豆<span class="n">5件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>エル・ドラド、サンタ・バルバラ</span></p><h4 class="c-title">ラ・アグハ<span class="kind">農園</span></h4><p class="pname">ホンジュラス / エイビス・サガストゥメ[パカス]</p><p class="notes"><span class="nt">赤ぶどう、</span><span class="nt">梨、</span><span class="nt">さとうきび、</span><span class="nt">紅茶のような味わい</span></p><dl class="meta"><div><dt>品種</dt><dd>パカス</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,500m</dd></div><div><dt>生産者</dt><dd>エイビス・サガストゥメ</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">ONIBUS COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,458<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://www.onibuscoffee.com/products/honduras-heyvis-sagastume-pacas" target="_blank" rel="noopener noreferrer" aria-label="ONIBUS COFFEEのページで「ホンジュラス / エイビス・サガストゥメ[パカス]」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-floral"><i aria-hidden="true"></i>花</span></div><p class="origin"><span>エチオピア</span><span>ハンベラ・ワメナ</span></p><h4 class="c-title">ハンベラ<span class="kind">農園</span></h4><p class="pname">エチオピア ハンベラ ナチュラル</p><p class="notes"><span class="nt">フローラル、</span><span class="nt">オレンジ、</span><span class="nt">アプリコット</span></p><dl class="meta"><div><dt>品種</dt><dd>エチオピア原種</dd></div><div><dt>精製</dt><dd>ナチュラル</dd></div><div><dt>標高</dt><dd>1,950–2,300m</dd></div><div><dt>焙煎</dt><dd>浅煎り</dd></div><div><dt>生産者</dt><dd>Small Farmers</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">WOODBERRY COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,512<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://woodberrycoffee.com/products/hambela_n" target="_blank" rel="noopener noreferrer" aria-label="WOODBERRY COFFEEのページで「エチオピア ハンベラ ナチュラル」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>グアテマラ</span><span>ウェウェテナンゴ、アルデア チバカベ</span></p><h4 class="c-title">エル ナランホ<span class="kind">農園</span></h4><p class="pname">グアテマラ / ダビッド・メンデス  [カトゥーラ]</p><p class="notes"><span class="nt">さくらんぼ、</span><span class="nt">柑橘、</span><span class="nt">メープル、</span><span class="nt">複雑に重なる味わい</span></p><dl class="meta"><div><dt>品種</dt><dd>カトゥーラ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,920m</dd></div><div><dt>生産者</dt><dd>ダビッド・メンデス</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">ONIBUS COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,728<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://www.onibuscoffee.com/products/guatemara-david-mendez-cattura" target="_blank" rel="noopener noreferrer" aria-label="ONIBUS COFFEEのページで「グアテマラ / ダビッド・メンデス  [カトゥーラ]」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span></div><p class="origin"><span>コロンビア</span><span>アンティオキア県 ウラオ</span></p><h4 class="c-title">ラ・プリマヴェーラ<span class="kind">農園</span></h4><p class="pname">コロンビア ラ・プリマヴェーラ チロソ ウォッシュド</p><p class="notes"><span class="nt">りんご、</span><span class="nt">アプリコット</span></p><dl class="meta"><div><dt>品種</dt><dd>チロソ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>2,000m</dd></div><div><dt>生産者</dt><dd>マウリシオ・モントーヤ</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">WOODBERRY COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,944<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://woodberrycoffee.com/products/la-primavera_c_w" target="_blank" rel="noopener noreferrer" aria-label="WOODBERRY COFFEEのページで「コロンビア ラ・プリマヴェーラ チロソ ウォッシュド」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-berry"><i aria-hidden="true"></i>ベリー</span><span class="tp t-tropical"><i aria-hidden="true"></i>トロピカル</span><span class="tp t-floral"><i aria-hidden="true"></i>花</span></div><p class="origin"><span>エチオピア</span><span>シダモ、ムラゴ</span></p><h4 class="c-title">ムラゴ<span class="kind">精製所</span></h4><p class="pname">エチオピア / ベケレ・カチャラ[74158/ナチュラル]</p><p class="notes"><span class="nt">ストロベリー、</span><span class="nt">パッションフルーツ、</span><span class="nt">ライチ、</span><span class="nt">フローラルな香り</span></p><dl class="meta"><div><dt>品種</dt><dd>74158</dd></div><div><dt>精製</dt><dd>ナチュラル</dd></div><div><dt>標高</dt><dd>2,450m</dd></div><div><dt>生産者</dt><dd>ベケレ・カチャラ</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">ONIBUS COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,944<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://www.onibuscoffee.com/products/ethiopia-bekele-kachara-74158-natural" target="_blank" rel="noopener noreferrer" aria-label="ONIBUS COFFEEのページで「エチオピア / ベケレ・カチャラ[74158/ナチュラル]」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月25日に載った豆<span class="n">1件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><p class="origin"><span>エチオピア</span></p><h4 class="c-title">Ethiopia Gesha Village Auction GVA.12</h4><dl class="meta"><div><dt>品種</dt><dd>ゲイシャ</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">Leaves Coffee Roasters</p></div><div class="c-buy"><div class="buy"><p class="price">¥18,700<span class="g"> / 50g</span></p><p class="per">100gあたり ¥37,400</p></div><div class="acts"><a class="go" href="https://shop.leavescoffee.jp/products/ethiopia-gesha-village-auction-gva-12" target="_blank" rel="noopener noreferrer" aria-label="Leaves Coffee Roastersのページで「Ethiopia Gesha Village Auction GVA.12」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月24日に載った豆<span class="n">1件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-tropical"><i aria-hidden="true"></i>トロピカル</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span></div><p class="origin"><span>エクアドル</span><span>ロハ</span></p><h4 class="c-title">クララ・ラス<span class="kind">農園</span></h4><p class="pname">エクアドル クララ・ラス農園 シドラ ナチュラル</p><p class="notes"><span class="nt">オレンジ、</span><span class="nt">グレープ、</span><span class="nt">ライチ</span></p><dl class="meta"><div><dt>品種</dt><dd>シドラ</dd></div><div><dt>精製</dt><dd>ナチュラル</dd></div><div><dt>標高</dt><dd>1,700m</dd></div><div><dt>焙煎</dt><dd>浅煎り</dd></div><div><dt>生産者</dt><dd>セルビオ・ゴンザレス</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">WOODBERRY COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,700<span class="g"> / 50g</span></p><p class="per">100gあたり ¥5,400</p></div><div class="acts"><a class="go" href="https://woodberrycoffee.com/products/clara-luz_s" target="_blank" rel="noopener noreferrer" aria-label="WOODBERRY COFFEEのページで「エクアドル クララ・ラス農園 シドラ ナチュラル」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月23日に載った豆<span class="n">6件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-floral"><i aria-hidden="true"></i>花</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>コスタリカ</span><span>コスタリカ、タラス</span></p><h4 class="c-title">モンタノ<span class="kind">農園</span></h4><p class="pname">ブルマス SL-28  ウォッシュト / コスタリカ</p><p class="notes"><span class="nt">フローラル、</span><span class="nt">はちみつ、</span><span class="nt">シトラス、</span><span class="nt">オレンジ</span></p><dl class="meta"><div><dt>品種</dt><dd>SL28</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,800m</dd></div><div><dt>焙煎</dt><dd>中煎り</dd></div><div><dt>生産者</dt><dd>ファン・ラモン・アルヴァラド・ロドリゲス</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">REC COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,180<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://rec-coffee.com/products/ffty-5-brumas-sl28-w-costarica" target="_blank" rel="noopener noreferrer" aria-label="REC COFFEEのページで「ブルマス SL-28  ウォッシュト / コスタリカ」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-tropical"><i aria-hidden="true"></i>トロピカル</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span></div><p class="origin"><span>中国</span></p><h4 class="c-title">China Dehong Yuan Yi Yuan</h4><p class="notes"><span class="nt">烏龍茶、</span><span class="nt">紅茶、</span><span class="nt">ライチ、</span><span class="nt">ピーチ</span></p><dl class="meta"><div><dt>品種</dt><dd>カティモール、7963</dd></div><div><dt>精製</dt><dd>ハニー＋特殊発酵<span class="pnote">（Yeast Fermentation Honey）</span></dd></div><div><dt>標高</dt><dd>1,400–1,580m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥4,200<span class="g"> / 150g</span></p><p class="per">100gあたり ¥2,800</p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/new-china-dehong-yuan-yin-yuan-150g" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「China Dehong Yuan Yi Yuan」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>コスタリカ</span><span>タラス</span></p><h4 class="c-title">Costa Rica Tarrazu La Montaña</h4><p class="notes"><span class="nt">シナモン、</span><span class="nt">ミルクチョコレート、</span><span class="nt">ドライオレンジ</span></p><dl class="meta"><div><dt>品種</dt><dd>Esperanza</dd></div><div><dt>精製</dt><dd>ナチュラル＋アナエロビック<span class="pnote">（アナエロビックナチュラル）</span></dd></div><div><dt>標高</dt><dd>1,900m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥4,700<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/costa-rica-tarrazu-la-montana" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Costa Rica Tarrazu La Montaña」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-berry"><i aria-hidden="true"></i>ベリー</span><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span></div><p class="origin"><span>コロンビア</span><span>キンディオ</span></p><h4 class="c-title">Colombia Quindio Las Marias (GLITCH LOT)</h4><p class="notes"><span class="nt">グリーンプラム、</span><span class="nt">Red Currant、</span><span class="nt">ベリー、</span><span class="nt">ハーブ</span></p><dl class="meta"><div><dt>品種</dt><dd>ゲイシャ</dd></div><div><dt>精製</dt><dd>ナチュラル</dd></div><div><dt>標高</dt><dd>2,000m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥5,700<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/colombia-quindio-las-marias-glitch-lot" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Colombia Quindio Las Marias (GLITCH LOT)」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span></div><p class="origin"><span>ケニア</span><span>キアンブ</span></p><h4 class="c-title">Kenya Kiambu Gititu</h4><p class="notes"><span class="nt">マンダリン、</span><span class="nt">チェリー、</span><span class="nt">トマト、</span><span class="nt">レーズン、</span><span class="nt">ハーブ</span></p><dl class="meta"><div><dt>品種</dt><dd>SL28、ルイル11、バティアン</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,300m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,700<span class="g"> / 150g</span></p><p class="per">100gあたり ¥1,800</p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/kenya-kiambu-gititu" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Kenya Kiambu Gititu」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-tropical"><i aria-hidden="true"></i>トロピカル</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span></div><p class="origin"><span>コロンビア</span></p><h4 class="c-title">Colombia Pitalito Aroma Nativo</h4><p class="notes"><span class="nt">マンダリン、</span><span class="nt">パッションフルーツ、</span><span class="nt">アールグレイ</span></p><dl class="meta"><div><dt>品種</dt><dd>ピンクブルボン</dd></div><div><dt>標高</dt><dd>1,700–1,750m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥5,700<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/new-colombia-pitalito-aroma-nativo-100g-1" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Colombia Pitalito Aroma Nativo」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月22日に載った豆<span class="n">1件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-tropical"><i aria-hidden="true"></i>トロピカル</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>コスタリカ</span></p><h4 class="c-title">フィンカ・ラ・エスメラルダ<span class="kind">農園</span></h4><p class="pname">IVAN GUTIÉRREZ / COSTA RICA</p><p class="notes"><span class="nt">タンジェリン、</span><span class="nt">パパイヤ、</span><span class="nt">緑茶、</span><span class="nt">モラセス</span></p><dl class="meta"><div><dt>品種</dt><dd>カトゥアイ</dd></div><div><dt>精製</dt><dd>ハニー</dd></div><div><dt>標高</dt><dd>1,600–1,700m</dd></div><div><dt>生産者</dt><dd>イバン・グティエレス</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">FUGLEN COFFEE ROASTERS TOKYO</p></div><div class="c-buy"><div class="buy"><p class="price">¥1,560<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://fuglencoffee.jp/products/ivan-gutierrez-costa-rica" target="_blank" rel="noopener noreferrer" aria-label="FUGLEN COFFEE ROASTERS TOKYOのページで「IVAN GUTIÉRREZ / COSTA RICA」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月21日に載った豆<span class="n">1件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>ホンジュラス</span><span>Chinacla、Malcala</span></p><h4 class="c-title">Caballero Jr<span class="kind">農園</span></h4><p class="pname">CABALLERO JR - HONDURAS</p><p class="notes"><span class="nt">カシューナッツ、</span><span class="nt">キャラメル</span></p><dl class="meta"><div><dt>品種</dt><dd>カトゥアイ</dd></div><div><dt>精製</dt><dd>ウォッシュト</dd></div><div><dt>標高</dt><dd>1,600m</dd></div><div><dt>生産者</dt><dd>Marysabel Caballero, Moises Herrera</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">LIGHT UP COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,100<span class="g"> / 150g</span></p><p class="per">100gあたり ¥1,400</p></div><div class="acts"><a class="go" href="https://lightupcoffee.com/products/caballero-jr-honduras" target="_blank" rel="noopener noreferrer" aria-label="LIGHT UP COFFEEのページで「CABALLERO JR - HONDURAS」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月20日に載った豆<span class="n">2件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><p class="origin"><span>コスタリカ</span></p><h4 class="c-title">Costa Rica Don Eli</h4><p class="thin">品種や精製の情報は、お店のページで見られます。</p></div><div class="c-foot"><div class="c-shop"><p class="shopname">Leaves Coffee Roasters</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,200<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.leavescoffee.jp/products/costa-rica-don-eli-2" target="_blank" rel="noopener noreferrer" aria-label="Leaves Coffee Roastersのページで「Costa Rica Don Eli」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-tropical"><i aria-hidden="true"></i>トロピカル</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span></div><p class="origin"><span>エルサルバドル</span></p><h4 class="c-title">El Salvador Santa Ana San Andres (COE#1)</h4><p class="notes"><span class="nt">グアバ、</span><span class="nt">マンダリン、</span><span class="nt">赤りんご</span></p><dl class="meta"><div><dt>品種</dt><dd>ゲイシャ</dd></div><div><dt>精製</dt><dd>ナチュラル＋アナエロビック<span class="pnote">（アナエロビックナチュラル）</span></dd></div><div><dt>標高</dt><dd>1,600m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥7,200<span class="g"> / 50g</span></p><p class="per">100gあたり ¥14,400</p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/el-salvador" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「El Salvador Santa Ana San Andres (COE#1)」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月19日に載った豆<span class="n">1件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-berry"><i aria-hidden="true"></i>ベリー</span><span class="tp t-floral"><i aria-hidden="true"></i>花</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>エチオピア</span><span>ハンベラ</span></p><h4 class="c-title">ウィンター シングルオリジン エチオピア・ハンベラ・メタド・ナチュラル</h4><p class="notes"><span class="nt">ブルーベリージャム、</span><span class="nt">ハニー、</span><span class="nt">ラベンダー</span></p><dl class="meta"><div><dt>精製</dt><dd>ナチュラル</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">BLUE BOTTLE COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,800</p><p class="per">容量はお店のページで</p></div><div class="acts"><a class="go" href="https://store.bluebottlecoffee.jp/products/c231296" target="_blank" rel="noopener noreferrer" aria-label="BLUE BOTTLE COFFEEのページで「ウィンター シングルオリジン エチオピア・ハンベラ・メタド・ナチュラル」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月18日に載った豆<span class="n">3件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-pome"><i aria-hidden="true"></i>りんご・ぶどう</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span></div><p class="origin"><span>パナマ</span><span>ボケテ</span></p><h4 class="c-title">Panama Boquete Abu (GWHY-4139)</h4><p class="notes"><span class="nt">タンジェリン、</span><span class="nt">赤りんご、</span><span class="nt">トマト、</span><span class="nt">紅茶</span></p><dl class="meta"><div><dt>品種</dt><dd>ゲイシャ</dd></div><div><dt>精製</dt><dd>ハニー</dd></div><div><dt>標高</dt><dd>1,550m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥7,200<span class="g"> / 50g</span></p><p class="per">100gあたり ¥14,400</p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/new-panama-boquete-abu-gwhy-4139" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Panama Boquete Abu (GWHY-4139)」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>コロンビア</span><span>ウイラ</span></p><h4 class="c-title">Colombia Huila La Loma &quot;Rum Barrel&quot;</h4><p class="notes"><span class="nt">Rum、</span><span class="nt">ミルクチョコレート、</span><span class="nt">Vainilla</span></p><dl class="meta"><div><dt>品種</dt><dd>カトゥーラ、ブルボン</dd></div><div><dt>精製</dt><dd>ウォッシュト＋特殊発酵<span class="pnote">（X.O Rum Barrel Washed）</span></dd></div><div><dt>標高</dt><dd>1,650m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥4,200<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/colombia-huila-la-loma-rum-barrel" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Colombia Huila La Loma &quot;Rum Barrel&quot;」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-stone"><i aria-hidden="true"></i>桃・あんず</span><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>コロンビア</span><span>バジェ・デル・カウカ</span></p><h4 class="c-title">Colombia Valle del Cauca CGLE Potosi</h4><p class="notes"><span class="nt">アプリコット、</span><span class="nt">ブラッドオレンジ、</span><span class="nt">はちみつ</span></p><dl class="meta"><div><dt>品種</dt><dd>ピンクブルボン</dd></div><div><dt>精製</dt><dd>ナチュラル</dd></div><div><dt>標高</dt><dd>1,502–1,835m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥4,200<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/new-colombia-valle-del-cauca-cgle-potosi" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Colombia Valle del Cauca CGLE Potosi」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月17日に載った豆<span class="n">2件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span><span class="tp dc">デカフェ</span></div><p class="origin"><span>メキシコ</span></p><h4 class="c-title">ナイトライト・ディカフェ</h4><p class="notes"><span class="nt">クリームブリュレ、</span><span class="nt">バニラ、</span><span class="nt">キーライム</span></p><p class="thin">品種や精製の情報は、お店のページで見られます。</p></div><div class="c-foot"><div class="c-shop"><p class="shopname">BLUE BOTTLE COFFEE</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,150</p><p class="per">容量はお店のページで</p></div><div class="acts"><a class="go" href="https://store.bluebottlecoffee.jp/products/c076" target="_blank" rel="noopener noreferrer" aria-label="BLUE BOTTLE COFFEEのページで「ナイトライト・ディカフェ」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><div class="tps"><span class="tp t-citrus"><i aria-hidden="true"></i>柑橘</span><span class="tp t-floral"><i aria-hidden="true"></i>花</span><span class="tp t-tea"><i aria-hidden="true"></i>紅茶</span><span class="tp t-choco"><i aria-hidden="true"></i>チョコ・ナッツ</span></div><p class="origin"><span>コロンビア</span></p><h4 class="c-title">Colombia Hula Bella Alejandria</h4><p class="notes"><span class="nt">タンジェリン、</span><span class="nt">はちみつ、</span><span class="nt">White Flowers、</span><span class="nt">紅茶</span></p><dl class="meta"><div><dt>品種</dt><dd>ゲイシャ</dd></div><div><dt>精製</dt><dd>ハニー<span class="pnote">（レッドハニー）</span></dd></div><div><dt>標高</dt><dd>1,400–2,000m</dd></div></dl></div><div class="c-foot"><div class="c-shop"><p class="shopname">GLITCH COFFEE &amp; ROASTERS</p></div><div class="c-buy"><div class="buy"><p class="price">¥4,700<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.glitchcoffee.com/products/colombia-hula-bella-alejandria" target="_blank" rel="noopener noreferrer" aria-label="GLITCH COFFEE &amp; ROASTERSのページで「Colombia Hula Bella Alejandria」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<h3 class="day">12月14日に載った豆<span class="n">1件</span></h3>
+<ul class="cards">
+<li class="card"><div class="c-body"><div class="badges"><span class="new">NEW</span></div><p class="origin"><span>ケニア</span></p><h4 class="c-title">Kenya Karindundu AA</h4><p class="thin">品種や精製の情報は、お店のページで見られます。</p></div><div class="c-foot"><div class="c-shop"><p class="shopname">Leaves Coffee Roasters</p></div><div class="c-buy"><div class="buy"><p class="price">¥2,200<span class="g"> / 100g</span></p></div><div class="acts"><a class="go" href="https://shop.leavescoffee.jp/products/kenya-karindundu-aa" target="_blank" rel="noopener noreferrer" aria-label="Leaves Coffee Roastersのページで「Kenya Karindundu AA」を見る（新しいタブ）">お店で見る<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div></div></div></li>
+</ul>
+<p class="cta"><a class="btn primary" href="../../?sort=new">すべての豆を、新着順で見る</a></p>
+</section>
+</main>
+<nav class="entry" aria-labelledby="entryTitle">
+<h2 id="entryTitle">ほかの味や産地も見る</h2>
+<dl>
+<div><dt>味</dt><dd><a href="../fruity/">フルーティー</a><a href="../berry/">ベリー</a><a href="../stone-fruit/">桃・あんず</a><a href="../apple-grape/">りんご・ぶどう</a><a href="../tropical/">トロピカル</a><a href="../citrus/">柑橘</a><a href="../floral/">花</a><a href="../tea/">紅茶</a><a href="../chocolate-nuts/">チョコ・ナッツ</a></dd></div>
+<div><dt>産地</dt><dd><a href="../ethiopia/">エチオピア</a><a href="../colombia/">コロンビア</a><a href="../kenya/">ケニア</a><a href="../honduras/">ホンジュラス</a><a href="../costa-rica/">コスタリカ</a><a href="../guatemala/">グアテマラ</a></dd></div>
+<div><dt>精製</dt><dd><a href="../washed/">ウォッシュト</a><a href="../natural/">ナチュラル</a><a href="../honey/">ハニー</a><a href="../anaerobic/">アナエロビック</a></dd></div>
+<div><dt>そのほか</dt><dd><a href="../geisha/">ゲイシャ</a><a href="../decaf/">デカフェ</a><a href="../new/" aria-current="page">新着</a></dd></div>
+</dl>
+</nav>
+<footer class="foot">
+<section>
+<h2>珈琲しるべについて</h2>
+<p>好きな味のスペシャルティコーヒー豆を、お店をまたいで探せるサイトです。産地・精製・風味などの事実と値段だけを載せていて、買うのはそれぞれのお店のサイトです。</p>
+<p><a href="../../">トップページで、味や予算から探す</a></p>
+</section>
+<section>
+<h2>お問い合わせ・掲載の停止</h2>
+<p>掲載の停止や情報の修正のご依頼、ご意見はこちらへどうぞ。</p>
+<p><a class="shop-link" href="https://github.com/mesh-dotcom/coffee-shirube/issues" target="_blank" rel="noopener noreferrer">GitHub の Issues で連絡する<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
+<h2 class="next">外部送信について</h2>
+<p>文字の表示に Google Fonts、サイトの使われ方を知るために Google アナリティクスを使っています。送られる情報・送り先・目的と、止め方は、<a href="../../#external">外部送信について</a>にまとめています。</p>
+</section>
+</footer>
+</div>
+</body>
+</html>

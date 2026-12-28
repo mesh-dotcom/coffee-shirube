@@ -137,6 +137,11 @@ assert.equal(R('Santa Ana', '<p>品種: ブルボン</p>').region, null, '農園
 assert.equal(cleanName('【NEW】【浅煎り】Panama Sample (Lot#1)'), 'Panama Sample (Lot#1)');
 assert.equal(cleanName('ペルー / ブエナ［ゲイシャ］'), 'ペルー / ブエナ［ゲイシャ］', '飾りでない括弧は残す');
 assert.equal(cleanName('【NEW】'), '【NEW】');
+
+// 同じ品種が2回出ないようにし、「ケニアの王道」のような説明の言葉は品種として載せない
+const { uniqueVarieties } = await import('../scripts/collect.mjs');
+assert.deepEqual(uniqueVarieties(['SL28', 'バティアン', 'SL28', 'ケニアの王道', 'エチオピア原種']), ['SL28', 'バティアン', 'エチオピア原種']);
+assert.deepEqual(uniqueVarieties([]), []);
 assert.deepEqual([slug('www.example-coffee.jp'), slug('shop.sample.com'), slug('sample.base.shop')], ['example-coffee', 'shop-sample', 'sample-base']);
 assert.equal(htmlToText('<table><tr><th>品種</th><td>ゲイシャ</td></tr></table><p>a&nbsp;b &yen;100</p>'), '品種\tゲイシャ\na b ¥100', '表のセルはタブで区切る');
 
